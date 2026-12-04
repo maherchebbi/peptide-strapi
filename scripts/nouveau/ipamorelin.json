@@ -1,0 +1,700 @@
+{
+  "id": 44,
+  "documentId": "l28lyc3yx3ldxvryb0oka64w",
+  "slug": "ipamorelin",
+  "name": "Ipamorelin",
+  "description": "Peptide mimétique de la ghréline étudié pour sa capacité à stimuler la sécrétion d’hormone de croissance et ses effets physiologiques associés.",
+  "short": null,
+  "price": 50,
+  "featured": true,
+  "subtitle": "Ipamorelin — peptide agoniste du récepteur GHS-R",
+  "status": null,
+  "intro": "L’Ipamorelin est un peptide qui agit sur le récepteur de la ghréline (GHS-R), impliqué dans la régulation de la sécrétion d’hormone de croissance par l’hypophyse. Les études précliniques ont décrit une stimulation relativement sélective de la GH, avec des variations moins marquées de certains autres paramètres hormonaux que celles observées avec des peptides plus anciens de la même famille. Les recherches portent sur l’axe GH, le sommeil et différents aspects de la récupération. Composé destiné à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Ipamorelin acts on the ghrelin receptor (GHS-R), which is involved in regulating growth-hormone release from the pituitary gland. Preclinical studies have described a relatively selective GH response, with smaller changes in certain other hormonal markers than those reported for some earlier peptides in the same class. Research has focused on the GH axis, sleep and aspects of recovery. For laboratory research only.",
+      "dosage": {
+        "notes": [],
+        "timing": "Before bedtime (on an empty stomach or after a light meal), 1 to 3 injections a day",
+        "halfLife": "Short plasma half-life, approximately 2 hours; almost complete elimination within 4 to 6 hours following subcutaneous injection.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- 1 ml of BAC → 10 mg/ml → 100 mcg per unit.\n- 2 ml of BAC → 5 mg/ml → 50 mcg per unit.\n- 3 ml of BAC → 3.33 mg/ml → 33 mcg per unit.",
+            "title": "Recommended dilution (10 mg vial, U-100 syringe)"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: human safety data are insufficient; exposure should be avoided."
+        },
+        {
+          "text": "A history of cancer or an active tumour, particularly where the GH/IGF-1 pathway is relevant, requires medical assessment."
+        },
+        {
+          "text": "Diabetes or insulin resistance: blood-glucose monitoring may be necessary because of possible effects involving the GH pathway."
+        },
+        {
+          "text": "Proliferative diabetic retinopathy warrants caution because of concerns associated with elevated GH."
+        },
+        {
+          "text": "Avoid in cases of known hypersensitivity. Use in children and adolescents is not recommended; the compound is not approved by the FDA or EMA."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "This combination pairs a GHRH analogue, tesamorelin, with Ipamorelin, a peptide from the GHRP family. They act on distinct receptors involved in GH secretion. The combined response and its clinical relevance have not been established; metabolic parameters and tolerability remain important considerations.",
+          "title": "GH axis and body composition"
+        },
+        {
+          "text": "DSIP is investigated in sleep research, while Ipamorelin is studied for its effects on GH secretion. Their combination is sometimes discussed in relation to sleep and recovery, but reliable clinical synergy has not been demonstrated.",
+          "title": "Deep sleep and hormonal signalling"
+        }
+      ],
+      "history": [
+        {
+          "text": "Raun and colleagues at Novo Nordisk described ipamorelin, a pentapeptide derived from GHRP-1, in the European Journal of Endocrinology.",
+          "title": "First selective GH secretagogue"
+        },
+        {
+          "text": "Preclinical studies highlighted GH stimulation without a substantial rise in ACTH, cortisol or prolactin in the models examined.",
+          "title": "Demonstrated pharmacological selectivity"
+        },
+        {
+          "text": "The compound was also evaluated in phase 2 trials for effects on gastrointestinal motility, including postoperative ileus, but this did not lead to approval.",
+          "title": "Clinical gastrointestinal investigations"
+        },
+        {
+          "text": "Ipamorelin remains investigational and is not approved as a medicine by the FDA or EMA.",
+          "title": "Current status"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Keep the lyophilised powder refrigerated (2–8 °C), protected from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "After reconstitution, refrigerate (2–8 °C) and follow the stability conditions established for the preparation.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution; protect it from light and avoid leaving it at room temperature.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Timing and experimental conditions should be specified by a research protocol and should not be extrapolated to personal use."
+        },
+        {
+          "text": "A regular sleep routine is an important physiological factor when studying nocturnal hormone secretion."
+        },
+        {
+          "text": "Nutritional intake, including protein, can influence parameters examined in recovery research."
+        },
+        {
+          "text": "Tolerability data and observations should be recorded systematically."
+        },
+        {
+          "text": "Avoid unassessed experimental combinations; potential interactions should be evaluated in an appropriate setting."
+        }
+      ],
+      "subtitle": "Ipamorelin — GHS-R receptor agonist peptide",
+      "timeline": [
+        {
+          "text": "Early reports concern sleep and hormonal parameters, but individual experiences do not establish a proven effect.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Research examines relationships between GH, muscle recovery and sleep; findings vary across models and protocols.",
+          "period": "Weeks 3–6"
+        },
+        {
+          "text": "Medium-term effects on sleep, recovery or performance still require confirmation in robust clinical studies.",
+          "period": "Weeks 6–12"
+        },
+        {
+          "text": "Available evidence does not establish durable outcomes or long-term benefits.",
+          "period": "12 weeks and over"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "711.9 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Ipamorelin activates GHS-R receptors, including those in the pituitary, and stimulates pulsatile GH release in the models studied."
+        },
+        {
+          "text": "GH signalling can subsequently influence IGF-1 production, which is involved in several growth and protein-metabolism processes."
+        },
+        {
+          "text": "Hormonal pathways associated with GH and IGF-1 are investigated in models of cell growth and muscle physiology."
+        },
+        {
+          "text": "Nocturnal GH secretion is physiologically associated with certain sleep stages; Ipamorelin’s specific effects on sleep remain to be established."
+        },
+        {
+          "text": "The ghrelin pathway contributes to appetite regulation and energy metabolism; Ipamorelin-related effects must be interpreted in light of the available evidence."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "CJC-1295 acts on the GHRH pathway; its combination with Ipamorelin is discussed in research on GH regulation. See the product page."
+        },
+        {
+          "text": "GHRP-6 also belongs to the peptide group investigated for interactions with growth-hormone secretion."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Ipamorelin is studied for its action on GHS-R and the release of growth hormone.",
+          "title": "GH secretion"
+        },
+        {
+          "text": "Studies explore the relationship between nocturnal GH secretion and different stages of sleep.",
+          "title": "Sleep-cycle research"
+        },
+        {
+          "text": "GH/IGF-1 signalling is investigated for its role in muscle metabolism and repair.",
+          "title": "Muscle-recovery pathways"
+        },
+        {
+          "text": "Research examines hormonal mechanisms associated with growth and tissue renewal.",
+          "title": "Cellular signalling"
+        },
+        {
+          "text": "The ghrelin pathway is also studied for its interactions with appetite and energy-substrate use.",
+          "title": "Energy metabolism"
+        },
+        {
+          "text": "Preclinical work has examined Ipamorelin’s selectivity compared with other secretagogues.",
+          "title": "Pharmacological profile"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A ghrelin-mimetic peptide investigated for its ability to stimulate growth-hormone secretion and for related physiological pathways.",
+      "sideEffects": [
+        {
+          "text": "Fluid retention or mild oedema has been reported with some GH secretagogues; its frequency and direct relationship to Ipamorelin require further clarification."
+        },
+        {
+          "text": "Tingling or numbness in the extremities may be observed in the context of increased GH-axis activity."
+        },
+        {
+          "text": "Fatigue or drowsiness may occur, including in reports associated with evening use."
+        },
+        {
+          "text": "Appetite changes are theoretically possible because of interaction with the ghrelin pathway."
+        },
+        {
+          "text": "Redness or local tenderness may develop at the administration site."
+        },
+        {
+          "text": "Changes in insulin sensitivity and blood glucose are potential monitoring considerations for GH secretagogues."
+        },
+        {
+          "text": "Pregnancy, breastfeeding and a history of GH-sensitive tumours require particular caution and medical advice."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "- It is not an anabolic steroid.\n- Its effectiveness as a direct fat burner has not been established.\n- It does not replace balanced nutrition or appropriate physical activity.\n- It remains an investigational compound; proposed benefits should not be treated as proven.",
+          "title": "What Ipamorelin is not"
+        },
+        {
+          "text": "Research on this peptide has mainly addressed GH secretion, sleep, recovery and selected metabolic parameters. These are areas of investigation, not approved indications or recommendations for a particular group of people.",
+          "title": "Research context for Ipamorelin"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:21.578Z",
+  "updatedAt": "2026-11-24T19:57:16.612Z",
+  "publishedAt": "2026-11-24T19:57:16.260Z",
+  "image": {
+    "id": 88,
+    "documentId": "dwe223grbsabxk0q115ibpiv",
+    "name": "7CC65560-6E9D-4CC9-9EEF-8A04640F77E0.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067.png",
+        "hash": "large_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067",
+        "mime": "image/png",
+        "name": "large_7CC65560-6E9D-4CC9-9EEF-8A04640F77E0.png",
+        "path": null,
+        "size": 1785.2,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1785195
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067.png",
+        "hash": "small_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067",
+        "mime": "image/png",
+        "name": "small_7CC65560-6E9D-4CC9-9EEF-8A04640F77E0.png",
+        "path": null,
+        "size": 508.75,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 508752
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067.png",
+        "hash": "medium_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067",
+        "mime": "image/png",
+        "name": "medium_7CC65560-6E9D-4CC9-9EEF-8A04640F77E0.png",
+        "path": null,
+        "size": 1066.05,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1066050
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067.png",
+        "hash": "thumbnail_7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067",
+        "mime": "image/png",
+        "name": "thumbnail_7CC65560-6E9D-4CC9-9EEF-8A04640F77E0.png",
+        "path": null,
+        "size": 60.88,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60875
+      }
+    },
+    "hash": "7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 616.27,
+    "url": "/uploads/7_CC_65560_6_E9_D_4_CC_9_9_EEF_8_A04640_F77_E0_7c20e35067.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:27:08.523Z",
+    "updatedAt": "2026-11-16T22:27:08.523Z",
+    "publishedAt": "2026-11-16T22:27:08.524Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 48,
+      "label": "Séquence",
+      "value": "Aib-His-D-2-Nal-D-Phe-Lys-NH2"
+    },
+    {
+      "id": 49,
+      "label": "Formule moléculaire",
+      "value": "C38H49N9O5"
+    },
+    {
+      "id": 50,
+      "label": "Poids moléculaire",
+      "value": "711.9 g/mol"
+    },
+    {
+      "id": 51,
+      "label": "N° CAS",
+      "value": "170851-70-4"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 113,
+      "title": "Sécrétion de GH",
+      "text": "L’Ipamorelin est étudié pour son action sur le récepteur GHS-R et la libération d’hormone de croissance."
+    },
+    {
+      "id": 114,
+      "title": "Rythme du sommeil",
+      "text": "Les recherches explorent les liens entre la sécrétion nocturne de GH et les différentes phases du sommeil."
+    },
+    {
+      "id": 115,
+      "title": "Récupération musculaire",
+      "text": "Les voies GH/IGF-1 sont étudiées pour leur rôle dans le métabolisme et la réparation musculaires."
+    },
+    {
+      "id": 116,
+      "title": "Signalisation cellulaire",
+      "text": "Les travaux portent sur les mécanismes hormonaux associés à la croissance et au renouvellement tissulaire."
+    },
+    {
+      "id": 117,
+      "title": "Métabolisme énergétique",
+      "text": "La voie de la ghréline est également étudiée pour ses interactions avec l’appétit et l’utilisation des substrats énergétiques."
+    },
+    {
+      "id": 118,
+      "title": "Profil pharmacologique",
+      "text": "Les données précliniques ont examiné la sélectivité de l’Ipamorelin par rapport à d’autres sécrétagogues."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 283,
+      "text": "L’Ipamorelin active les récepteurs GHS-R, notamment au niveau hypophysaire, et stimule la libération pulsatile de GH dans les modèles étudiés."
+    },
+    {
+      "id": 284,
+      "text": "La signalisation de la GH peut ensuite influencer la production d’IGF-1, impliqué dans plusieurs processus de croissance et de métabolisme protéique."
+    },
+    {
+      "id": 285,
+      "text": "Les voies hormonales associées à la GH et à l’IGF-1 sont étudiées dans les modèles de croissance cellulaire et de physiologie musculaire."
+    },
+    {
+      "id": 286,
+      "text": "La sécrétion nocturne de GH présente un lien physiologique avec certaines phases du sommeil ; les effets propres de l’Ipamorelin sur le sommeil restent à établir."
+    },
+    {
+      "id": 287,
+      "text": "La voie de la ghréline intervient dans la régulation de l’appétit et du métabolisme énergétique ; les effets de l’Ipamorelin doivent être interprétés à la lumière des données disponibles."
+    }
+  ],
+  "history": [
+    {
+      "id": 53,
+      "year": "1998",
+      "title": "Premier sécrétagogue GH sélectif",
+      "text": "Raun et ses collaborateurs de Novo Nordisk publient la description de l’ipamoréline, un pentapeptide dérivé du GHRP-1, dans l’European Journal of Endocrinology."
+    },
+    {
+      "id": 54,
+      "year": "1998",
+      "title": "Sélectivité pharmacologique démontrée",
+      "text": "Les études précliniques mettent en avant une stimulation de la GH sans hausse importante de l’ACTH, du cortisol ou de la prolactine dans les modèles étudiés."
+    },
+    {
+      "id": 55,
+      "year": "Années 2000",
+      "title": "Exploration clinique digestive",
+      "text": "La molécule a aussi été évaluée dans des essais de phase 2 pour ses effets sur la motilité digestive, notamment dans l’iléus postopératoire, sans déboucher sur une autorisation."
+    },
+    {
+      "id": 56,
+      "year": "2026",
+      "title": "Statut actuel",
+      "text": "À ce jour, l’Ipamorelin demeure un composé expérimental et n’est pas approuvé comme médicament par la FDA ou l’EMA."
+    }
+  ],
+  "handling": [
+    {
+      "id": 288,
+      "text": "Les horaires et conditions expérimentales doivent être définis par un protocole de recherche et non extrapolés à une utilisation personnelle."
+    },
+    {
+      "id": 289,
+      "text": "Une routine de sommeil régulière constitue un facteur physiologique important dans l’étude de la sécrétion hormonale nocturne."
+    },
+    {
+      "id": 290,
+      "text": "Les apports nutritionnels, notamment protéiques, peuvent influencer les paramètres étudiés dans les recherches sur la récupération."
+    },
+    {
+      "id": 291,
+      "text": "Les données de tolérance et les observations doivent être consignées de manière structurée."
+    },
+    {
+      "id": 292,
+      "text": "Éviter toute association expérimentale non évaluée ; les interactions potentielles doivent être examinées dans un cadre approprié."
+    }
+  ],
+  "storage": [
+    {
+      "id": 43,
+      "label": "Avant reconstitution",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2–8 °C), à l’abri de la lumière et de l’humidité."
+    },
+    {
+      "id": 44,
+      "label": "Après reconstitution",
+      "text": "Après reconstitution, garder au réfrigérateur (2–8 °C) et respecter les conditions de stabilité définies pour la préparation."
+    },
+    {
+      "id": 45,
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée ; la protéger de la lumière et éviter son maintien à température ambiante."
+    }
+  ],
+  "safety": [
+    {
+      "id": 293,
+      "text": "Grossesse et allaitement : les données humaines sont insuffisantes ; éviter l’exposition."
+    },
+    {
+      "id": 294,
+      "text": "Antécédent de cancer ou tumeur active, en particulier lorsque la voie GH/IGF-1 est concernée : avis médical indispensable."
+    },
+    {
+      "id": 295,
+      "text": "Diabète ou insulinorésistance : une surveillance de la glycémie peut être nécessaire en raison des effets possibles de la voie GH."
+    },
+    {
+      "id": 296,
+      "text": "Rétinopathie diabétique proliférative : prudence en raison des préoccupations liées à l’élévation de la GH."
+    },
+    {
+      "id": 297,
+      "text": "Éviter en cas d’hypersensibilité connue. L’utilisation chez l’enfant et l’adolescent n’est pas recommandée ; le composé n’est pas approuvé par la FDA ou l’EMA."
+    }
+  ],
+  "references": [
+    {
+      "id": 41,
+      "label": "Ipamoréline — pharmacocinétique (recherche PubMed)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=ipamorelin+pharmacokinetics"
+    },
+    {
+      "id": 42,
+      "label": "Ipamorelin — recherche PubMed",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=ipamorelin"
+    },
+    {
+      "id": 43,
+      "label": "Ipamorelin — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Ipamorelin"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 46,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Les premières observations rapportées concernent le sommeil et les paramètres hormonaux, mais les ressentis individuels ne permettent pas de conclure à un effet établi."
+    },
+    {
+      "id": 47,
+      "number": "02",
+      "period": "Semaines 3-6",
+      "text": "Les travaux s’intéressent aux relations entre GH, récupération musculaire et sommeil ; les résultats varient selon les modèles et les protocoles."
+    },
+    {
+      "id": 48,
+      "number": "03",
+      "period": "Semaines 6-12",
+      "text": "Les effets à moyen terme sur le sommeil, la récupération ou la performance restent à confirmer par des données cliniques robustes."
+    },
+    {
+      "id": 49,
+      "number": "04",
+      "period": "12 semaines et +",
+      "text": "Les données disponibles ne permettent pas d’affirmer l’existence de résultats durables ni d’un bénéfice à long terme."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 119,
+      "title": "CJC-1295",
+      "text": "Le CJC-1295 agit sur la voie GHRH ; son association à l’Ipamorelin est étudiée dans le contexte de la régulation de la GH. Voir la fiche produit."
+    },
+    {
+      "id": 120,
+      "title": "GHRP-6",
+      "text": "Le GHRP-6 appartient également à la famille des peptides étudiés pour leur interaction avec la sécrétion de l’hormone de croissance."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 121,
+      "title": "Axe GH et composition corporelle",
+      "text": "Cette association combine un analogue de GHRH, la tésamoréline, et un peptide de la famille GHRP, l’Ipamorelin. Ils agissent sur des récepteurs distincts impliqués dans la sécrétion de GH. La réponse combinée et sa pertinence clinique ne sont pas établies ; les paramètres métaboliques et la tolérance constituent des points de vigilance."
+    },
+    {
+      "id": 122,
+      "title": "Sommeil profond et axe hormonal",
+      "text": "Le DSIP fait l’objet de recherches sur le sommeil, tandis que l’Ipamorelin est étudié pour son action sur la sécrétion de GH. Leur association est parfois évoquée autour du sommeil et de la récupération, mais aucune synergie clinique fiable n’est démontrée."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 298,
+      "text": "Des rétentions hydriques ou un œdème léger ont été rapportés avec certains sécrétagogues de GH ; leur fréquence et leur lien direct avec l’Ipamorelin restent à préciser."
+    },
+    {
+      "id": 299,
+      "text": "Des fourmillements ou engourdissements des extrémités peuvent être observés dans le contexte d’une activité accrue de l’axe GH."
+    },
+    {
+      "id": 300,
+      "text": "Une fatigue ou une somnolence peut survenir, notamment dans les observations associées à une prise en soirée."
+    },
+    {
+      "id": 301,
+      "text": "Une modification de l’appétit est théoriquement possible du fait de l’interaction avec la voie de la ghréline."
+    },
+    {
+      "id": 302,
+      "text": "Une rougeur ou une sensibilité locale peut apparaître au site d’administration."
+    },
+    {
+      "id": 303,
+      "text": "Des modifications de la sensibilité à l’insuline et de la glycémie constituent des points de surveillance potentiels pour les sécrétagogues de GH."
+    },
+    {
+      "id": 304,
+      "text": "Grossesse, allaitement et antécédents de tumeurs sensibles à la GH nécessitent une prudence particulière et un avis médical."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 20,
+      "title": "Ce que l’Ipamorelin n’est pas",
+      "level": 2,
+      "position": 1,
+      "text": "- Ce n’est pas un stéroïde anabolisant.\n- Ce n’est pas un produit dont l’efficacité comme brûleur de graisse est démontrée.\n- Il ne remplace ni une alimentation équilibrée ni une activité physique adaptée.\n- Il reste un composé expérimental : les bénéfices évoqués ne doivent pas être considérés comme acquis."
+    },
+    {
+      "id": 21,
+      "title": "Cadre des recherches sur l’Ipamorelin",
+      "level": 2,
+      "position": 2,
+      "text": "Les travaux autour de ce peptide concernent principalement la sécrétion de GH, le sommeil, la récupération et certains paramètres métaboliques. Ces axes décrivent des domaines d’étude et ne constituent pas des indications d’utilisation ni une recommandation pour un public particulier."
+    }
+  ],
+  "sourceInfo": {
+    "id": 14,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/ipamorelin",
+    "sourceSlug": "ipamorelin",
+    "sourceSku": "IP10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Croissance & Performance",
+    "editorialCategory": "Récupération & Composition",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 14,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "Avant le coucher (à jeun ou léger repas), 1 à 3 injections par jour",
+    "halfLife": "Demi-vie plasmatique courte, d'environ 2 heures ; élimination quasi complète en 4 à 6 heures après l'injection sous-cutanée.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n100 mcg\nUsage courant\nDosage le plus utilisé\n100–300 mcg\nÉlevé\nUtilisateurs expérimentés\n300 mcg\nCycle 12 sem. + 4 pause\nTiming Avant le coucher (à jeun ou léger repas), 1 à 3 injections par jour\nDemi-vie Demi-vie plasmatique courte, d'environ 2 heures ; élimination quasi complète en 4 à 6 heures après l'injection sous-cutanée.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/ipamorelin#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 40,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "100 mcg",
+        "valueMin": 100,
+        "valueMax": 100,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 41,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "100–300 mcg",
+        "valueMin": 100,
+        "valueMax": 300,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 42,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "300 mcg",
+        "valueMin": 300,
+        "valueMax": 300,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 8,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=ipamorelin",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 27,
+        "title": "Dilution recommandée (fiole 10 mg, seringue U-100)",
+        "text": "- 1 ml de BAC → 10 mg/ml → 100 mcg par unité.\n- 2 ml de BAC → 5 mg/ml → 50 mcg par unité.\n- 3 ml de BAC → 3,33 mg/ml → 33 mcg par unité."
+      }
+    ],
+    "extraStats": []
+  }
+}

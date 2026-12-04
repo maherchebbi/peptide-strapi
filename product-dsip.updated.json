@@ -1,0 +1,633 @@
+{
+  "id": 46,
+  "documentId": "sis8zpj684dg3qwmupkayizh",
+  "slug": "dsip",
+  "name": "DSIP (Delta Sleep Inducing Peptide)",
+  "description": "Nonapeptide expérimental étudié dans le cadre du sommeil à ondes lentes, des réponses au stress et des interactions neuroendocriniennes.",
+  "short": null,
+  "price": 45,
+  "featured": false,
+  "subtitle": "Delta Sleep Inducing Peptide",
+  "status": null,
+  "intro": "Le DSIP (Delta Sleep-Inducing Peptide) est un peptide court dont l'identification est liée à des observations historiques sur l'activité cérébrale pendant le sommeil profond. Les recherches ont ensuite exploré l'architecture du sommeil, les réponses physiologiques au stress, la perception de la douleur et les interactions entre systèmes nerveux et endocrinien. Son rôle biologique précis demeure incertain et les données cliniques restent limitées.",
+  "purityNote": "La pureté mesurée par HPLC correspond à la proportion relative du peptide cible parmi les composés détectés. Elle ne représente pas nécessairement la quantité nette de peptide dans le flacon, car des sels et contre-ions (par exemple acétate ou TFA) peuvent contribuer à la masse totale. Cette distinction compte lors de l'interprétation des données de pureté et du calcul de la concentration après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Reconstitution",
+          "value": "10 mg + 2 ml = 5 mg/ml"
+        },
+        {
+          "label": "Usual dose",
+          "value": "200–300 mcg Most commonly used dosage"
+        },
+        {
+          "label": "Cycle",
+          "value": "6 weeks + 3 weeks’ break"
+        },
+        {
+          "label": "Timing",
+          "value": "30 to 60 minutes before bedtime"
+        }
+      ],
+      "intro": "DSIP (Delta Sleep-Inducing Peptide) is a short peptide whose identification is historically linked to observations of brain activity during deep sleep. Research later explored sleep architecture, physiological stress responses, pain perception and interactions between the nervous and endocrine systems. Its precise biological role remains uncertain, and clinical evidence is limited.",
+      "dosage": {
+        "notes": [],
+        "timing": "30 to 60 minutes before bedtime",
+        "halfLife": "Very short plasma half-life (in the order of a few minutes, ~15 to 25 minutes) due to rapid enzymatic breakdown; the effects on sleep persist well beyond this.",
+        "cycleLabel": "6 weeks + 3 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: to be avoided as a precaution (no human data available)."
+        },
+        {
+          "text": "Concomitant use with sedatives, hypnotics, anxiolytics or alcohol: use with caution (risk of increased drowsiness)."
+        },
+        {
+          "text": "Uncontrolled neurological or psychiatric conditions: seek medical advice before use."
+        },
+        {
+          "text": "Known hypersensitivity to the active substance or to any of the excipients; not recommended for use in children."
+        },
+        {
+          "text": "An experimental research compound, not approved as a medicinal product (FDA/EMA)."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "Deep Sleep Support (DSIP) combined with overall recovery via the nocturnal GH axis (Ipamorelin).\nDSIP: Delta sleep quality, nervous system relaxation; Ipamorelin: Nocturnal GH peak — recovery during sleep\nWhy it works: DSIP has been investigated for its possible role in entry into deep sleep, the phase during which the GH peak naturally occurs and which Ipamorelin amplifies: the combination aims to promote more restorative sleep.\nTake 30–60 minutes before bedtime.\nAvoid stimulants later in the day so as not to counteract the effect.",
+          "title": "Deep sleep & nervous system recovery"
+        }
+      ],
+      "history": [
+        {
+          "text": "In Basel, Monnier and Schoenenberger observed that cerebral venous blood from a sleeping rabbit induced delta EEG activity in a wakeful animal.",
+          "title": "Hypothesis regarding a sleep factor"
+        },
+        {
+          "text": "The team isolated, characterised and synthesised the delta sleep-inducing peptide (DSIP), a nonapeptide with the sequence Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu.",
+          "title": "Isolation and sequencing"
+        },
+        {
+          "text": "A great deal of research is exploring observations beyond sleep: the regulation of stress, pain and neuroendocrine rhythms.",
+          "title": "Multifunctional studies"
+        },
+        {
+          "text": "DSIP remains an experimental peptide; there is no approved medicine for it, nor is there a clear consensus on its physiological role.",
+          "title": "Search status"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8 °C), away from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C) and use within ~28 days.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution; protect it from light and do not leave it at room temperature.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Establish a consistent sleep routine."
+        },
+        {
+          "text": "Limit screen time and blue light in the evening."
+        },
+        {
+          "text": "Avoid caffeine and stimulants later in the day."
+        },
+        {
+          "text": "Ensure a cool, dark and quiet environment."
+        },
+        {
+          "text": "Combine the DSIP with a healthy lifestyle for the best results."
+        }
+      ],
+      "subtitle": "Delta Sleep-Inducing Peptide",
+      "timeline": [
+        {
+          "text": "Early signs of improvement in the ability to fall asleep and in the depth of sleep.",
+          "period": "A few days"
+        },
+        {
+          "text": "A marked improvement in sleep quality and nervous system recovery.",
+          "period": "1 to 2 weeks"
+        },
+        {
+          "text": "The observations continue to improve with appropriate use.",
+          "period": "Regular use"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "848.8 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "A peptide that occurs naturally in the body and is involved in numerous physiological processes."
+        },
+        {
+          "text": "Has been investigated for its possible role in deep sleep (delta stage), the most restorative phase for the body and the brain."
+        },
+        {
+          "text": "It works by supporting the body’s natural processes — it is not a sleeping pill."
+        },
+        {
+          "text": "Contributes to neuroendocrine homeostasis and the balance of the nervous system."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Comprehensive support for sleep, recovery and longevity. View product details & add to basket →"
+        },
+        {
+          "text": "May contribute to relax the muscles and improve the quality of sleep."
+        },
+        {
+          "text": "In small doses if necessary, depending on individual sensitivity."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "DSIP has been investigated for a possible influence on slow-wave sleep and delta activity.",
+          "title": "Slow-wave sleep"
+        },
+        {
+          "text": "Research explores possible interactions between neural signalling and hormonal regulation.",
+          "title": "Neuroendocrine rhythms"
+        },
+        {
+          "text": "Its potential involvement in physiological stress pathways has been examined experimentally.",
+          "title": "Stress response"
+        },
+        {
+          "text": "Studies have considered possible effects on nervous-system functions, without an established consensus.",
+          "title": "Neurophysiology"
+        },
+        {
+          "text": "Preliminary work has explored a possible role in pain-modulation mechanisms.",
+          "title": "Pain perception"
+        },
+        {
+          "title": "Recovery research",
+          "text": "The relationship between sleep and recovery is an area of investigation, not a proven clinical benefit."
+        }
+      ],
+      "purityNote": "HPLC purity indicates the relative proportion of the target peptide among detected compounds. It does not necessarily represent the net peptide amount in the vial, because salts and counter-ions (for example acetate or TFA) may contribute to total mass. This distinction is important when interpreting purity data and calculating concentration after reconstitution.",
+      "description": "An experimental nonapeptide investigated in relation to slow-wave sleep, stress responses and neuroendocrine interactions.",
+      "sideEffects": [
+        {
+          "text": "The studies report that daytime drowsiness or a feeling of grogginess (a ‘morning hangover’) may occur following administration."
+        },
+        {
+          "text": "The following may occur: mild headaches and temporary mood swings."
+        },
+        {
+          "text": "Poorly characterised neurohormonal observations are described, whilst human data remain limited and not well established."
+        },
+        {
+          "text": "Local reactions at the injection site (redness, discomfort) when the subcutaneous route is used."
+        },
+        {
+          "text": "Known hypersensitivity to the active substance or to any of the excipients: avoid use. Consult a healthcare professional if in doubt."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "- People experiencing high levels of daily stress\n- Those engaged in intensive intellectual work or study\n- Non-restorative sleep\n- Athletes during recovery periods\n- Jet lag & disrupted circadian rhythms\n- People seeking a better nervous system balance",
+          "title": "Profiles examined in the literature"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:22.166Z",
+  "updatedAt": "2026-11-24T19:53:43.768Z",
+  "publishedAt": "2026-11-24T19:53:43.172Z",
+  "image": {
+    "id": 90,
+    "documentId": "gsbxvvbyvc71rn6i1xjlga6d",
+    "name": "743F635C-B86E-4D46-9989-A89E1BEE4516.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc.png",
+        "hash": "large_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc",
+        "mime": "image/png",
+        "name": "large_743F635C-B86E-4D46-9989-A89E1BEE4516.png",
+        "path": null,
+        "size": 1784.68,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1784682
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc.png",
+        "hash": "small_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc",
+        "mime": "image/png",
+        "name": "small_743F635C-B86E-4D46-9989-A89E1BEE4516.png",
+        "path": null,
+        "size": 506.91,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 506910
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc.png",
+        "hash": "medium_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc",
+        "mime": "image/png",
+        "name": "medium_743F635C-B86E-4D46-9989-A89E1BEE4516.png",
+        "path": null,
+        "size": 1065.6,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1065599
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc.png",
+        "hash": "thumbnail_743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc",
+        "mime": "image/png",
+        "name": "thumbnail_743F635C-B86E-4D46-9989-A89E1BEE4516.png",
+        "path": null,
+        "size": 60.54,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60540
+      }
+    },
+    "hash": "743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 634.14,
+    "url": "/uploads/743_F635_C_B86_E_4_D46_9989_A89_E1_BEE_4516_055400f0dc.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:30:40.934Z",
+    "updatedAt": "2026-11-16T22:30:40.934Z",
+    "publishedAt": "2026-11-16T22:30:40.935Z"
+  },
+  "variants": [],
+  "facts": [
+    {
+      "label": "Reconstitution",
+      "value": "10 mg + 2 ml = 5 mg/ml"
+    },
+    {
+      "label": "Dose usuelle",
+      "value": "200–300 mcg Dosage le plus utilisé"
+    },
+    {
+      "label": "Cycle",
+      "value": "6 sem. + 3 pause"
+    },
+    {
+      "label": "Timing",
+      "value": "30 à 60 min avant le coucher"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "WAGGDASGE"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C35H48N10O15"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "848.8 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "62568-57-4"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Sommeil lent",
+      "text": "Le DSIP a été étudié pour une éventuelle influence sur le sommeil à ondes lentes et l'activité delta."
+    },
+    {
+      "title": "Rythmes neuroendocriniens",
+      "text": "Les recherches explorent des interactions possibles entre signaux nerveux et régulation hormonale."
+    },
+    {
+      "title": "Réponse au stress",
+      "text": "Son implication potentielle dans certains mécanismes physiologiques du stress a été examinée en laboratoire."
+    },
+    {
+      "title": "Neurophysiologie",
+      "text": "Des travaux ont évalué ses effets possibles sur plusieurs fonctions nerveuses, sans consensus établi."
+    },
+    {
+      "title": "Perception de la douleur",
+      "text": "Des études préliminaires ont exploré une éventuelle participation à la modulation de la douleur."
+    },
+    {
+      "title": "Récupération",
+      "text": "Le lien entre sommeil et récupération constitue un axe de recherche, pas un bénéfice clinique démontré."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "Peptide naturellement présent dans l'organisme, impliqué dans de nombreux processus physiologiques."
+    },
+    {
+      "text": "Est étudié pour son rôle dans l'accès au sommeil profond (stade delta), la phase la plus réparatrice pour le corps et le cerveau."
+    },
+    {
+      "text": "Agit en soutenant les mécanismes naturels du corps — ce n'est pas un somnifère."
+    },
+    {
+      "text": "Participe à l'homéostasie neuroendocrinienne et à l'équilibre du système nerveux."
+    }
+  ],
+  "history": [
+    {
+      "year": "1963",
+      "title": "Hypothèse d'un facteur du sommeil",
+      "text": "À Bâle, Monnier et Schoenenberger observent qu'un sang veineux cérébral de lapin en sommeil induit une activité EEG delta chez un animal éveillé."
+    },
+    {
+      "year": "1977",
+      "title": "Isolement et séquençage",
+      "text": "L'équipe isole, caractérise et synthétise le peptide inducteur du sommeil delta (Le DSIP), un nonapeptide de séquence Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu."
+    },
+    {
+      "year": "Années 1980",
+      "title": "Études multifonctionnelles",
+      "text": "De nombreux travaux explorent des observations au-delà du sommeil : modulation du stress, de la douleur et des rythmes neuroendocriniens."
+    },
+    {
+      "year": "2026",
+      "title": "Statut de recherche",
+      "text": "Le DSIP demeure un peptide expérimental, sans médicament approuvé ni consensus clair sur son rôle physiologique."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Installer une routine de sommeil cohérente."
+    },
+    {
+      "text": "Limiter les écrans et la lumière bleue le soir."
+    },
+    {
+      "text": "Éviter la caféine et les stimulants en fin de journée."
+    },
+    {
+      "text": "Est étudié pour son rôle dansr un environnement frais, sombre et calme."
+    },
+    {
+      "text": "Associer le Le DSIP à une bonne hygiène de vie pour des résultats optimaux."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Avant reconstitution",
+      "text": "conserver la poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière et de l'humidité."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C) et utiliser sous ~28 jours."
+    },
+    {
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée ; la protéger de la lumière et ne pas la laisser à température ambiante."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Grossesse et allaitement : à éviter par précaution (données humaines absentes)."
+    },
+    {
+      "text": "Association aux sédatifs, hypnotiques, anxiolytiques ou à l'alcool : prudence (risque de somnolence additive)."
+    },
+    {
+      "text": "Troubles neurologiques ou psychiatriques non stabilisés : demander un avis médical avant usage."
+    },
+    {
+      "text": "Hypersensibilité connue au composé ou à un excipient ; usage déconseillé chez l'enfant."
+    },
+    {
+      "text": "Composé de recherche expérimental, non approuvé comme médicament (FDA/EMA)."
+    }
+  ],
+  "references": [
+    {
+      "label": "DSIP — revue (PubMed)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/6145137/"
+    },
+    {
+      "label": "Recherche PubMed : delta sleep inducing peptide",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=delta+sleep+inducing+peptide"
+    },
+    {
+      "label": "Delta-sleep-inducing peptide — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Delta-sleep-inducing_peptide"
+    }
+  ],
+  "timeline": [
+    {
+      "number": "01",
+      "period": "Quelques jours",
+      "text": "Début d'amélioration de l'endormissement et de la profondeur du sommeil."
+    },
+    {
+      "number": "02",
+      "period": "1 à 2 semaines",
+      "text": "Amélioration notable de la qualité du sommeil et de la récupération nerveuse."
+    },
+    {
+      "number": "03",
+      "period": "Usage régulier",
+      "text": "Les observations continuent de s'optimiser avec une utilisation adaptée."
+    }
+  ],
+  "synergies": [
+    {
+      "title": "Epitalon",
+      "text": "Soutien global du sommeil, de la récupération et de la longévité. Voir la fiche & ajouter →"
+    },
+    {
+      "title": "Magnésium",
+      "text": "Est étudié pour son rôle dans la détente musculaire et la qualité du sommeil."
+    },
+    {
+      "title": "Mélatonine",
+      "text": "À faibles doses si nécessaire, selon la sensibilité individuelle."
+    }
+  ],
+  "stacks": [
+    {
+      "title": "Sommeil profond & récupération nerveuse",
+      "text": "Soutien du sommeil profond (Le DSIP) associé à une récupération globale via l'axe GH nocturne (Ipamorelin).\nLe DSIP Qualité du sommeil delta, détente nerveuse Ipamorelin Pic de GH nocturne — récupération pendant le sommeil\nPourquoi ça marche Le DSIP est étudié pour son rôle dans l'accès au sommeil profond, phase où survient naturellement le pic de GH que l'Ipamorelin amplifie : l'association vise un sommeil plus réparateur.\nPrendre 30–60 min avant le coucher.\nÉviter les stimulants en fin de journée pour ne pas contrer l'effet."
+    }
+  ],
+  "sideEffects": [
+    {
+      "text": "Les travaux rapportent une somnolence diurne ou une sensation de grogginess (« gueule de bois » matinale) possible après administration."
+    },
+    {
+      "text": "Peuvent être observés : céphalées légères et variations d'humeur transitoires."
+    },
+    {
+      "text": "Des observations neuro-hormonaux mal caractérisés sont décrits, les données humaines restant limitées et peu consolidées."
+    },
+    {
+      "text": "Réactions locales au point d'injection (rougeur, gêne) lorsque la voie sous-cutanée est utilisée."
+    },
+    {
+      "text": "Hypersensibilité connue au composé ou à l'un des excipients : à éviter. Consulter un professionnel de santé en cas de doute."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Profils étudiés dans la littérature",
+      "level": 2,
+      "position": 1,
+      "text": "- Personnes soumises à un stress quotidien élevé\n- Travail intellectuel intense ou études\n- Sommeil non récupérateur\n- Sportifs en période de récupération\n- Décalages horaires & rythmes perturbés\n- Personnes en quête d'un meilleur équilibre nerveux"
+    }
+  ],
+  "sourceInfo": {
+    "id": 16,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/dsip",
+    "sourceSlug": "dsip",
+    "sourceSku": "DS",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Cerveau & Cognition",
+    "editorialCategory": "Sommeil & Récupération",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 12,
+    "documentId": "nn7ewl5k4il4ndnsawppx1t2",
+    "slug": "sommeil-recuperation",
+    "label": "Sommeil & récupération",
+    "icon": "moon",
+    "translations": {
+      "en": {
+        "label": "Sleep & recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.773Z",
+    "updatedAt": "2026-11-16T17:36:16.773Z",
+    "publishedAt": "2026-11-16T17:36:16.764Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 16,
+    "cycleLabel": "6 sem. + 3 pause",
+    "cycleWeeks": 6,
+    "pauseWeeks": 3,
+    "timing": "30 à 60 min avant le coucher",
+    "halfLife": "Demi-vie plasmatique très courte (de l'ordre de quelques minutes, ~15 à 25 min) en raison d'une dégradation enzymatique rapide ; les effets sur le sommeil persistent bien au-delà.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n100 mcg\nUsage courant\nDosage le plus utilisé\n200–300 mcg\nÉlevé\nUtilisateurs expérimentés\n500 mcg\nCycle 6 sem. + 3 pause\nTiming 30 à 60 min avant le coucher\nDemi-vie Demi-vie plasmatique très courte (de l'ordre de quelques minutes, ~15 à 25 min) en raison d'une dégradation enzymatique rapide ; les effets sur le sommeil persistent bien au-delà.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/dsip#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 46,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "100 mcg",
+        "valueMin": 100,
+        "valueMax": 100,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 47,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "200–300 mcg",
+        "valueMin": 200,
+        "valueMax": 300,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 48,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "500 mcg",
+        "valueMin": 500,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 9,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=dsip",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [],
+    "extraStats": []
+  }
+}

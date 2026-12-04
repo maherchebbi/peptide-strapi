@@ -1,0 +1,877 @@
+{
+  "id": 45,
+  "documentId": "jnucjwhk1drffvvyovt5r87w",
+  "slug": "tb-500",
+  "name": "TB-500",
+  "description": "Version synthétique d'un fragment de la thymosine bêta-4, étudiée pour la régénération cellulaire et l'inflammation.",
+  "short": null,
+  "price": 64.99,
+  "featured": true,
+  "subtitle": "fragment synthétique de la Thymosine Bêta-4",
+  "status": null,
+  "intro": "La thymosine bêta-4 est une protéine naturellement présente dans l'organisme, et le TB-500 en reproduit un fragment fabriqué par synthèse. La recherche l'étudie pour son rôle dans la migration des cellules, la réparation des tissus et la modulation de l'inflammation. On le retrouve dans la littérature sur la récupération tissulaire et la mobilité. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "TB 500 (a synthetic fragment of Thymosin Beta-4) is a peptide that occurs naturally in the human body. It plays a key role in cell regeneration, tissue repair, reducing inflammation and improving mobility. It is a synthetic fragment of Thymosin Beta-4, a protein naturally present in the body, widely used to speed up recovery, reduce inflammation and improve mobility. The literature describes it as supporting recovery and performance.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "We stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "After training or before going to bed",
+        "halfLife": "Short plasma half-life (estimated at 30–60 minutes in animals); the effects on tissues persist for several days, hence the need for spaced-out injections.",
+        "cycleLabel": "6 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "- Start with the lowest effective dose, adjusted according to the individual’s response.\n- General recovery: 2 mg, 2 to 3 times a week for 4 to 6 weeks.\n- Acute injuries or post-operative recovery: 2 to 2.5 mg, 2 to 3 times a week for 6 to 12 weeks.\n- Standard cycle: 4 to 6 weeks’ use followed by a 2 to 4-week break.\n- Consistency is more important than high frequency.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Acute injuries (acute phase)",
+            "durationLabel": "8 weeks"
+          },
+          {
+            "periodLabel": "Maintenance / General recovery (reduction dose)",
+            "durationLabel": "6 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding (insufficient safety data)."
+        },
+        {
+          "text": "History of cancer or active cancer: exercise caution, as the pro-angiogenic/proliferative effect has not been evaluated in this context."
+        },
+        {
+          "text": "Known hypersensitivity to the compound."
+        },
+        {
+          "text": "Substance prohibited in competition (WADA list): must not be used by athletes subject to anti-doping testing."
+        },
+        {
+          "text": "Unapproved compound (for research purposes only): this is not a substitute for medical advice."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "The go-to combination for soft tissue repair: the rapid local action of BPC-157 and the prolonged systemic action of TB-500.\nBPC-157 Local repair, tendons/ligaments, digestive comfort TB-500 Systemic recovery, flexibility, regeneration\nWhy it works: BPC-157 and TB-500 act via complementary mechanisms (local angiogenesis vs systemic cell migration) — this combination is the most widely cited for accelerating recovery following injury or overexertion.\nResearch findings: no clinically validated dosage in humans.\nStart with low doses of each peptide and assess tolerance.",
+          "title": "Tissue recovery & repair"
+        }
+      ],
+      "history": [
+        {
+          "text": "Allan Goldstein and his colleagues isolated thymosin fractions from thymus extracts, which contained what would later be known as Thymosin Beta-4.",
+          "title": "Isolation of thymosin"
+        },
+        {
+          "text": "Low, Hu and Goldstein have published the complete sequence of Thymosin Beta-4, a 43-amino-acid peptide, in PNAS.",
+          "title": "Full sequence of Tβ4"
+        },
+        {
+          "text": "Safer, Goldstein and colleagues have identified Tβ4 as the main agent responsible for sequestering G-actin, thereby explaining its role in cell repair.",
+          "title": "Role in the cytoskeleton"
+        },
+        {
+          "text": "RegeneRx’s clinical development of Tβ4 is accompanied by the use of the synthetic fragment TB-500 (sequence LKKTETQ) in research.",
+          "title": "The emergence of the TB-500 fragment"
+        },
+        {
+          "text": "Esposito and colleagues formally characterise TB-500 as a well-defined synthetic compound, distinct from full-length Tβ4.",
+          "title": "Analytical characterisation"
+        },
+        {
+          "text": "Tβ4 (RGN-259) has reached Phase 2/3 trials for dry eye and neurotrophic keratopathy, whilst TB-500 has yet to enter human clinical trials.",
+          "title": "Clinical trials of Tβ4"
+        }
+      ],
+      "storage": [
+        {
+          "text": "freeze-dried powder that remains stable for months at room temperature; can be stored for longer in the fridge (2–8 °C), protected from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C), away from light; use within ~28 days.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Avoid cycles of freezing and thawing; do not mix with other peptides in the same syringe.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "The protocols describe starting treatment at the lowest effective dose, adjusted according to the individual’s response."
+        },
+        {
+          "text": "The literature describes treatment cycles with breaks of 4 to 6 weeks."
+        },
+        {
+          "text": "Consistency is more important than high frequency."
+        },
+        {
+          "text": "A good night’s sleep (7 to 9 hours a night), an anti-inflammatory diet and staying well hydrated are essential for maximising results."
+        },
+        {
+          "text": "The peptide acts as a catalyst; a healthy lifestyle acts as a multiplier."
+        },
+        {
+          "text": "Things to avoid: excessive alcohol consumption, excessive use of non-steroidal anti-inflammatory drugs (NSAIDs), and mixing with other peptides in the same syringe."
+        }
+      ],
+      "subtitle": "synthetic fragment of Thymosin Beta-4",
+      "timeline": [
+        {
+          "text": "Reduced inflammation and pain. A slight improvement in mobility.",
+          "period": "24–72 hours"
+        },
+        {
+          "text": "Improved mobility and the onset of tissue repair.",
+          "period": "1–2 weeks"
+        },
+        {
+          "text": "Visible tissue regeneration and improved performance. A marked reduction in pain.",
+          "period": "3–6 weeks"
+        },
+        {
+          "text": "Optimal recovery and strengthening of tissues and tendons. Greater resilience to injury.",
+          "period": "6–12 weeks"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "LKKTETQ (Ac-LKKTETQ, thymosin β4 amino acids 17–23)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "889.02 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Cell migration: promotes the movement of cells (fibroblasts, endothelial cells, stem cells) to areas of injury or damage."
+        },
+        {
+          "text": "Angiogenesis: stimulates the formation of new blood vessels to improve the supply of oxygen and nutrients."
+        },
+        {
+          "text": "Reduction of inflammation: reduces the production of inflammatory cytokines and accelerates resolution."
+        },
+        {
+          "text": "Tissue repair: accelerates the regeneration of muscles, tendons, ligaments, skin and organs."
+        },
+        {
+          "text": "Cell protection: protects cells against oxidative stress, apoptosis and damage caused by free radicals."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Powerful synergistic effect for complete and accelerated recovery: repair of the gastrointestinal tract and intestinal lining, healing of deep tissues and bones, protection and regeneration of nerves, and reduction of systemic inflammation. Use TB 500 for soft tissue repair and BPC-157 for deep wounds and healing. View product details & add to basket →"
+        },
+        {
+          "text": "Wound healing, skin, tendons, anti-inflammatory. View details & add →"
+        },
+        {
+          "text": "Recovery, growth, sleep. View details & add →"
+        },
+        {
+          "text": "Support for tissues and tendons (10–20 g per day)."
+        },
+        {
+          "text": "Collagen synthesis, wound healing (500–1000 mg per day)."
+        },
+        {
+          "text": "Reduction in inflammation."
+        },
+        {
+          "text": "Muscle recovery."
+        },
+        {
+          "text": "Joint support and anti-inflammatory treatment to aid full recovery and mobility."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Speeds up the healing of injuries (to muscles, tendons, ligaments and bones).",
+          "title": "Wound healing"
+        },
+        {
+          "text": "Reduces pain and inflammation.",
+          "title": "Anti-inflammatory"
+        },
+        {
+          "text": "Improves joint mobility and flexibility.",
+          "title": "Joint mobility"
+        },
+        {
+          "text": "Helps with recovery after an intense workout or an injury.",
+          "title": "Recovery"
+        },
+        {
+          "text": "Supports tendon and joint health, and tissue healing.",
+          "title": "Tendon health"
+        },
+        {
+          "text": "May help prevent injuries and improve physical performance.",
+          "title": "Prevention & performance"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A synthetic fragment of thymosin beta-4. It is described as having been studied in the fields of cell regeneration, tissue repair, inflammation and mobility.",
+      "sideEffects": [
+        {
+          "text": "Redness or irritation at the injection site"
+        },
+        {
+          "text": "Mild headaches"
+        },
+        {
+          "text": "Temporary fatigue"
+        },
+        {
+          "text": "Nausea (rare)"
+        },
+        {
+          "text": "Side effects are generally well tolerated; these effects are rare and usually temporary."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "TB-500 is a synthetic fragment of Thymosin Beta-4, a protein naturally present in the human body that is involved in tissue repair and regeneration.\n- Origin: fragment of a natural human protein (Thymosin Beta-4).\n- Main function: tissue repair and regeneration.\n- Form: freeze-dried (powder).\n- Molecular weight: ~ 4966 Da.\n- Sequence: AcSDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEEQKQAGES.",
+          "title": "What is TB-500?"
+        },
+        {
+          "text": "The TB 500 acts on a wide range of tissues and systems.\n- Musculoskeletal system: muscles, tendons, ligaments, fasciae and joints (shoulders, knees, ankles, back).\n- Skin and soft tissues: improves the healing of wounds, burns and skin lesions.\n- Cardiovascular system: formation of new blood vessels and tissue repair.\n- Nervous system: promotes nerve regeneration and recovery following injury.\n- Common applications: sports injuries, post-operative recovery, tendinitis, rehabilitation.\n- General health: improves resilience to physical and inflammatory stress.",
+          "title": "Areas and targets for action"
+        },
+        {
+          "text": "The effects of TB 500 are described as being optimised through a holistic approach.\n- Good-quality sleep: 7 to 9 hours per night to optimise tissue regeneration.\n- Appropriate nutrition: protein, collagen, omega-3, vitamins and minerals.\n- Optimal hydration to support tissue healing and elasticity.\n- Appropriate training: progressive loading, stretching and targeted strength training.\n- Stress management: reducing cortisol levels to promote regeneration.",
+          "title": "Optimising recovery"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:21.858Z",
+  "updatedAt": "2026-11-24T20:03:51.169Z",
+  "publishedAt": "2026-11-24T20:03:50.696Z",
+  "image": {
+    "id": 89,
+    "documentId": "n6879aqqjv8e911keine587x",
+    "name": "711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "large_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "large_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 1782.25,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1782248
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "small_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "small_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 507.56,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 507556
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "medium_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "medium_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 1064.47,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1064466
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "thumbnail_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "thumbnail_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 60.29,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60288
+      }
+    },
+    "hash": "711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 636.22,
+    "url": "/uploads/711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:28:56.694Z",
+    "updatedAt": "2026-11-16T22:28:56.694Z",
+    "publishedAt": "2026-11-16T22:28:56.694Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 52,
+      "label": "Séquence",
+      "value": "LKKTETQ (Ac-LKKTETQ, AA 17-23 de la thymosine β4)"
+    },
+    {
+      "id": 53,
+      "label": "Formule moléculaire",
+      "value": "C38H68N10O14"
+    },
+    {
+      "id": 54,
+      "label": "Poids moléculaire",
+      "value": "889.02 g/mol"
+    },
+    {
+      "id": 55,
+      "label": "N° CAS",
+      "value": "885340-08-9"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 123,
+      "title": "Guérison des blessures",
+      "text": "Accélère la guérison des blessures (musculaires, tendineuses, ligamentaires, os)."
+    },
+    {
+      "id": 124,
+      "title": "Anti-inflammatoire",
+      "text": "Réduit la douleur et l'inflammation."
+    },
+    {
+      "id": 125,
+      "title": "Mobilité articulaire",
+      "text": "Améliore la mobilité et la souplesse articulaire."
+    },
+    {
+      "id": 126,
+      "title": "Récupération",
+      "text": "Favorise la récupération après un entraînement intense ou une blessure."
+    },
+    {
+      "id": 127,
+      "title": "Santé des tendons",
+      "text": "Soutient la santé des tendons et des articulations, et la cicatrisation des tissus."
+    },
+    {
+      "id": 128,
+      "title": "Prévention & performance",
+      "text": "Peut aider à prévenir les blessures et améliore la performance physique."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 305,
+      "text": "Migration cellulaire : favorise le déplacement des cellules (fibroblastes, cellules endothéliales, cellules souches) vers les zones de blessure/endommagées."
+    },
+    {
+      "id": 306,
+      "text": "Angiogenèse : stimule la formation de nouveaux vaisseaux sanguins pour améliorer l'apport en oxygène et nutriments."
+    },
+    {
+      "id": 307,
+      "text": "Réduction de l'inflammation : diminue la production de cytokines inflammatoires et accélère la résolution."
+    },
+    {
+      "id": 308,
+      "text": "Réparation des tissus : accélère la régénération des muscles, tendons, ligaments, peau et organes."
+    },
+    {
+      "id": 309,
+      "text": "Protection cellulaire : protège les cellules contre le stress oxydatif, l'apoptose et les dommages causés par les radicaux libres."
+    }
+  ],
+  "history": [
+    {
+      "id": 57,
+      "year": "Années 1960",
+      "title": "Isolement de la thymosine",
+      "text": "Allan Goldstein et ses collègues isolent des fractions de thymosine à partir d'extraits de thymus, contenant la future Thymosine Bêta-4."
+    },
+    {
+      "id": 58,
+      "year": "1981",
+      "title": "Séquence complète de la Tβ4",
+      "text": "Low, Hu et Goldstein publient dans PNAS la séquence complète de la Thymosine Bêta-4, un peptide de 43 acides aminés."
+    },
+    {
+      "id": 59,
+      "year": "Années 1990",
+      "title": "Rôle sur le cytosquelette",
+      "text": "Safer, Goldstein et collègues identifient la Tβ4 comme principal agent séquestrant l'actine-G, expliquant son rôle dans la réparation cellulaire."
+    },
+    {
+      "id": 60,
+      "year": "Années 2000",
+      "title": "Émergence du fragment TB-500",
+      "text": "Le développement clinique de la Tβ4 par RegeneRx s'accompagne de l'usage en recherche du fragment synthétique TB-500 (séquence LKKTETQ)."
+    },
+    {
+      "id": 61,
+      "year": "2012",
+      "title": "Caractérisation analytique",
+      "text": "Esposito et collègues caractérisent formellement le TB-500 comme composé synthétique défini, distinct de la Tβ4 pleine longueur."
+    },
+    {
+      "id": 62,
+      "year": "Années 2010-2020",
+      "title": "Essais cliniques de la Tβ4",
+      "text": "La Tβ4 (RGN-259) atteint des essais de phase 2/3 pour l'œil sec et la kératopathie neurotrophique, tandis que le TB-500 reste sans essai clinique humain."
+    }
+  ],
+  "handling": [
+    {
+      "id": 310,
+      "text": "Les protocoles décrivent un début à la dose la plus basse efficace, ajustée selon la réponse individuelle."
+    },
+    {
+      "id": 311,
+      "text": "Faire des cycles avec des pauses de 4 à 6 semaines est décrit dans la littérature."
+    },
+    {
+      "id": 312,
+      "text": "La régularité est plus importante que la fréquence élevée."
+    },
+    {
+      "id": 313,
+      "text": "Un bon sommeil (7 à 9h par nuit), une alimentation anti-inflammatoire et une hydratation optimale sont essentiels pour maximiser les résultats."
+    },
+    {
+      "id": 314,
+      "text": "Le peptide est un catalyseur : l'hygiène de vie en est le multiplicateur."
+    },
+    {
+      "id": 315,
+      "text": "À éviter : alcool excessif, anti-inflammatoires non stéroïdiens (AINS) en excès, mélanger avec d'autres peptides dans la même seringue."
+    }
+  ],
+  "storage": [
+    {
+      "id": 46,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée stable des mois à température ambiante ; conservation prolongée au réfrigérateur (2-8 °C), à l'abri de la lumière."
+    },
+    {
+      "id": 47,
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser sous ~28 jours."
+    },
+    {
+      "id": 48,
+      "label": "Note",
+      "text": "Éviter les cycles de congélation/décongélation ; ne pas mélanger dans la même seringue avec d'autres peptides."
+    }
+  ],
+  "safety": [
+    {
+      "id": 316,
+      "text": "Grossesse et allaitement (données de sécurité insuffisantes)."
+    },
+    {
+      "id": 317,
+      "text": "Antécédent ou cancer actif : prudence, l'action pro-angiogénique/proliférative n'est pas évaluée dans ce contexte."
+    },
+    {
+      "id": 318,
+      "text": "Hypersensibilité connue au composé."
+    },
+    {
+      "id": 319,
+      "text": "Substance interdite en compétition (liste AMA/WADA) : à proscrire chez le sportif soumis au contrôle antidopage."
+    },
+    {
+      "id": 320,
+      "text": "Composé non approuvé (usage recherche) : ne remplace pas un avis médical."
+    }
+  ],
+  "references": [
+    {
+      "id": 44,
+      "label": "Recherche PubMed : Thymosin beta-4 / TB-500",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=thymosin+beta-4+TB-500"
+    },
+    {
+      "id": 45,
+      "label": "TB-500 — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/TB-500"
+    },
+    {
+      "id": 46,
+      "label": "Thymosin beta-4 (RGN-259) — ClinicalTrials.gov",
+      "href": "https://clinicaltrials.gov/search?term=thymosin%20beta-4"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 50,
+      "number": "01",
+      "period": "24 – 72 heures",
+      "text": "Réduction de l'inflammation et de la douleur. Sensation de mobilité légèrement améliorée."
+    },
+    {
+      "id": 51,
+      "number": "02",
+      "period": "1 – 2 semaines",
+      "text": "Amélioration de la mobilité et début de la réparation tissulaire."
+    },
+    {
+      "id": 52,
+      "number": "03",
+      "period": "3 – 6 semaines",
+      "text": "Régénération visible des tissus et amélioration des performances. Nette réduction des douleurs."
+    },
+    {
+      "id": 53,
+      "number": "04",
+      "period": "6 – 12 semaines",
+      "text": "Récupération optimale et renforcement des tissus et tendons. Meilleure résilience aux blessures."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 129,
+      "title": "BPC-157",
+      "text": "Effet synergique puissant pour une récupération complète et accélérée : réparation gastro-intestinale et de la paroi intestinale, cicatrisation des tissus profonds et osseux, protection et régénération des nerfs, réduction de l'inflammation systémique. Utilisez TB 500 pour la réparation des tissus mous et BPC-157 pour les blessures profondes et la cicatrisation. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 130,
+      "title": "GHK-Cu",
+      "text": "Cicatrisation, peau, tendons, anti-inflammatoire. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 131,
+      "title": "CJC-1295 / Ipamorelin",
+      "text": "Récupération, croissance, sommeil. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 132,
+      "title": "Collagène (type I & III)",
+      "text": "Soutien des tissus et tendons (10–20 g / jour)."
+    },
+    {
+      "id": 133,
+      "title": "Vitamine C",
+      "text": "Synthèse du collagène, cicatrisation (500–1000 mg / jour)."
+    },
+    {
+      "id": 134,
+      "title": "Oméga-3",
+      "text": "Réduction de l'inflammation."
+    },
+    {
+      "id": 135,
+      "title": "Magnésium & Zinc",
+      "text": "Récupération musculaire."
+    },
+    {
+      "id": 136,
+      "title": "Glucosamine / MSM",
+      "text": "Support articulaire et anti-inflammatoire pour une récupération complète et la mobilité."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 137,
+      "title": "Récupération & réparation tissulaire",
+      "text": "Le duo de référence pour la réparation des tissus mous : action locale rapide du BPC-157 et action systémique prolongée du TB-500.\nBPC-157 Réparation locale, tendons/ligaments, confort digestif TB-500 Récupération systémique, souplesse, régénération\nPourquoi ça marche BPC-157 et TB-500 agissent par des voies complémentaires (angiogenèse locale vs migration cellulaire systémique) — l'association est la plus citée pour accélérer la récupération après blessure ou surmenage.\nContenu de recherche : aucune posologie validée cliniquement chez l'humain.\nCommencer par les doses basses de chaque peptide et évaluer la tolérance."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 322,
+      "text": "Rougeur ou irritation au site d'injection"
+    },
+    {
+      "id": 323,
+      "text": "Maux de tête légers"
+    },
+    {
+      "id": 324,
+      "text": "Fatigue passagère"
+    },
+    {
+      "id": 325,
+      "text": "Nausées (rare)"
+    },
+    {
+      "id": 326,
+      "text": "Effets généralement bien tolérés ; ces effets sont rares et généralement temporaires."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 22,
+      "title": "Qu'est-ce que le TB-500 ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le TB-500 est un fragment synthétique de la Thymosine Bêta-4, une protéine naturellement présente dans le corps humain, impliquée dans la réparation et la régénération des tissus.\n- Origine : fragment d'une protéine naturelle humaine (Thymosine Beta-4).\n- Fonction principale : réparation et régénération des tissus.\n- Forme : lyophilisé (poudre).\n- Poids moléculaire : ~ 4966 Da.\n- Séquence : AcSDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEEQKQAGES."
+    },
+    {
+      "id": 23,
+      "title": "Domaines et cibles d'action",
+      "level": 2,
+      "position": 2,
+      "text": "Le TB 500 agit sur de nombreux tissus et systèmes.\n- Système musculo-squelettique : muscles, tendons, ligaments, fascias et articulations (épaules, genoux, chevilles, dos).\n- Peau & tissus souples : améliore la cicatrisation des plaies, brûlures et lésions cutanées.\n- Système cardiovasculaire : formation de nouveaux vaisseaux et réparation tissulaire.\n- Système nerveux : favorise la régénération nerveuse et la récupération après lésions.\n- Applications courantes : blessures sportives, récupération post-opératoire, tendinites, rééducation.\n- Santé générale : améliore la résilience face au stress physique et inflammatoire."
+    },
+    {
+      "id": 24,
+      "title": "Optimiser la récupération",
+      "level": 2,
+      "position": 3,
+      "text": "Les effets du TB 500 sont décrits comme optimisés par une approche globale.\n- Sommeil de qualité : 7 à 9h par nuit pour optimiser la régénération tissulaire.\n- Nutrition adaptée : protéines, collagène, oméga-3, vitamines et minéraux.\n- Hydratation optimale pour soutenir la cicatrisation et l'élasticité des tissus.\n- Entraînement adapté : charge progressive, étirements et renforcement ciblé.\n- Gestion du stress : réduction du cortisol pour favoriser la régénération."
+    }
+  ],
+  "sourceInfo": {
+    "id": 15,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tb-500",
+    "sourceSlug": "tb-500",
+    "sourceSku": "BT500",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Réparation & Régénération",
+    "editorialCategory": "Réparation & Récupération",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 37,
+      "label": "10 mg",
+      "price": 64.99,
+      "image": {
+        "id": 127,
+        "documentId": "lo04iboqdq10d0hegoc722lz",
+        "name": "WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "large_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "large_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 165.94,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 165940
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "small_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "small_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 58.85,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 58846
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "medium_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "medium_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 108.25,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 108245
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "thumbnail_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "thumbnail_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 9.98,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9978
+          }
+        },
+        "hash": "Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 214.52,
+        "url": "/uploads/Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:54:46.307Z",
+        "updatedAt": "2026-11-18T12:54:46.307Z",
+        "publishedAt": "2026-11-18T12:54:46.308Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 15,
+    "cycleLabel": "6 sem. + 4 pause",
+    "cycleWeeks": 6,
+    "pauseWeeks": 4,
+    "timing": "Après l'entraînement ou avant le coucher",
+    "halfLife": "Demi-vie plasmatique courte (estimée à 30-60 min chez l'animal) ; les effets tissulaires persistent plusieurs jours, d'où un rythme d'injection espacé.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n2 mg\nUsage courant\nDosage le plus utilisé\n2–2.5 mg\nÉlevé\nUtilisateurs expérimentés\n2.5 mg\nCycle 6 sem. + 4 pause\nTiming Après l'entraînement ou avant le coucher\nDemi-vie Demi-vie plasmatique courte (estimée à 30-60 min chez l'animal) ; les effets tissulaires persistent plusieurs jours, d'où un rythme d'injection espacé.\nProtocole de titration\n1\nBlessures aiguës (phase aiguë)\n8 sem.\n2.5 mg\n2\nEntretien / Récupération générale (dose de réduction)\n6 sem.\n2 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tb-500#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 43,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 44,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "2–2.5 mg",
+        "valueMin": 2,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 45,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 28,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Blessures aiguës (phase aiguë)",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "8 sem.",
+        "durationWeeks": 8,
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 29,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Entretien / Récupération générale (dose de réduction)",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "6 sem.",
+        "durationWeeks": 6,
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 321,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 28,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Débuter à la dose la plus basse efficace, ajustée selon la réponse individuelle.\n- Récupération générale : 2 mg, 2 à 3 fois / semaine sur 4 à 6 semaines.\n- Blessures aiguës ou post-opératoire : 2 à 2,5 mg, 2 à 3 fois / semaine sur 6 à 12 semaines.\n- Cycle standard : 4 à 6 semaines d'utilisation puis 2 à 4 semaines de pause.\n- La régularité est plus importante que la fréquence élevée."
+      }
+    ],
+    "extraStats": []
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "id": 45,
+  "documentId": "jnucjwhk1drffvvyovt5r87w",
+  "slug": "tb-500",
+  "name": "TB-500",
+  "description": "Fragment synthétique associé à la thymosine bêta-4, le TB-500 est étudié dans des travaux portant sur la migration cellulaire, la réparation tissulaire et la régulation de l’inflammation.",
+  "short": null,
+  "price": 64.99,
+  "featured": true,
+  "subtitle": "Fragment synthétique apparenté à la thymosine bêta-4",
+  "status": null,
+  "intro": "Le TB-500 est généralement présenté comme un fragment peptidique synthétique lié à la thymosine bêta-4 (Tβ4), protéine naturellement présente dans différents tissus. Son intérêt scientifique porte notamment sur les mécanismes associés au cytosquelette, à la migration cellulaire et à la réponse des tissus après une lésion. Il est important de distinguer ce fragment de la Tβ4 complète : les résultats obtenus avec la protéine entière ne peuvent pas être automatiquement attribués au TB-500. Les données cliniques humaines propres au TB-500 restent limitées. Informations présentées à des fins documentaires et de recherche uniquement.",
+  "purityNote": "La pureté HPLC indique la proportion relative du composé cible détectée parmi les substances présentes dans l’échantillon. Elle ne correspond pas nécessairement à la quantité nette de peptide dans le flacon : la masse totale peut également inclure des sels, des contre-ions ou de l’humidité résiduelle. Il convient donc de distinguer le résultat analytique de pureté de la teneur réelle et de la concentration calculée d’une préparation.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "TB-500 is commonly described as a synthetic peptide fragment related to thymosin beta-4 (Tβ4), a protein naturally found in various tissues. Scientific interest focuses on processes involving the cytoskeleton, cell migration and tissue responses following injury. It is important to distinguish this fragment from full-length Tβ4: findings obtained with the complete protein cannot automatically be attributed to TB-500. Human clinical evidence specific to TB-500 remains limited. This information is provided for research and educational purposes only.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "We stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "After training or before going to bed",
+        "halfLife": "Short plasma half-life (estimated at 30–60 minutes in animals); the effects on tissues persist for several days, hence the need for spaced-out injections.",
+        "cycleLabel": "6 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "- Start with the lowest effective dose, adjusted according to the individual’s response.\n- General recovery: 2 mg, 2 to 3 times a week for 4 to 6 weeks.\n- Acute injuries or post-operative recovery: 2 to 2.5 mg, 2 to 3 times a week for 6 to 12 weeks.\n- Standard cycle: 4 to 6 weeks’ use followed by a 2 to 4-week break.\n- Consistency is more important than high frequency.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Acute injuries (acute phase)",
+            "durationLabel": "8 weeks"
+          },
+          {
+            "periodLabel": "Maintenance / General recovery (reduction dose)",
+            "durationLabel": "6 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Human safety data are insufficient; potential risks during pregnancy or breastfeeding have not been established."
+        },
+        {
+          "text": "For people with a history of cancer or active malignancy, possible effects on pathways related to cell proliferation and angiogenesis are not adequately characterised."
+        },
+        {
+          "text": "Known hypersensitivity to the peptide or any component of the preparation is a reason to avoid exposure."
+        },
+        {
+          "text": "Athletes subject to anti-doping rules should confirm the applicable status with their governing organisation; thymosin beta-4-related substances may fall under prohibited categories."
+        },
+        {
+          "text": "TB-500 is not an approved medicine for treating injuries or medical conditions. This information does not replace medical assessment."
+        }
+      ],
+      "stacks": [
+        {
+          "title": "Combination discussed in research: TB-500 and BPC-157",
+          "text": "TB-500 and BPC-157 are sometimes presented together in material discussing soft-tissue repair. This pairing is based mainly on mechanistic hypotheses and heterogeneous preclinical findings.\n\nThe mechanisms attributed to each compound do not demonstrate complementarity, increased efficacy or the safety of using them together.\n\nNo combined protocol or dosage has been clinically validated in humans. This section is informational and is not a recommendation for use."
+        }
+      ],
+      "history": [
+        {
+          "title": "Early thymosin research",
+          "text": "Work by Allan Goldstein and colleagues helped isolate and characterise peptide fractions obtained from the thymus."
+        },
+        {
+          "title": "Description of thymosin beta-4",
+          "text": "The sequence of thymosin beta-4, a 43-amino-acid protein, was published and enabled further investigation of its biological functions."
+        },
+        {
+          "title": "Research on actin and the cytoskeleton",
+          "text": "Studies identified the role of Tβ4 in binding G-actin and regulating cytoskeletal dynamics."
+        },
+        {
+          "title": "Expansion of Tβ4 research",
+          "text": "Thymosin beta-4 became the subject of preclinical and clinical investigations in several fields. The name TB-500 has also been used for synthetic peptide products associated with this family."
+        },
+        {
+          "title": "Clarifying molecular identity",
+          "text": "Analytical publications have highlighted the need to distinguish the synthetic fragment marketed as TB-500 from the full-length thymosin beta-4 sequence."
+        },
+        {
+          "title": "Continuing Tβ4 clinical research",
+          "text": "Tβ4-based candidates, including those investigated for ophthalmic conditions, have undergone clinical evaluation. Such findings do not establish clinical efficacy for TB-500 itself."
+        }
+      ],
+      "storage": [
+        {
+          "label": "Unreconstituted material",
+          "text": "Follow only the storage conditions stated in the manufacturer's documentation and the batch certificate; do not assume a universal temperature or shelf life."
+        },
+        {
+          "label": "After experimental preparation",
+          "text": "Stability depends on composition, solvent, container and aseptic conditions. Without product-specific validated data, no storage period should be assumed."
+        },
+        {
+          "label": "Inspection and traceability",
+          "text": "Label each preparation, record its preparation date and conditions, and discard any sample with an unusual appearance or compromised integrity."
+        }
+      ],
+      "handling": [
+        {
+          "text": "Check the exact identity of the compound, its sequence, certificate of analysis and supplier specifications; products labelled TB-500 are not necessarily identical."
+        },
+        {
+          "text": "Keep findings on full-length thymosin beta-4 separate from evidence relating specifically to the fragment marketed as TB-500."
+        },
+        {
+          "text": "Record experimental conditions, batch traceability and analytical methods to support reproducible interpretation."
+        },
+        {
+          "text": "Laboratory handling must follow applicable institutional procedures for biological and chemical materials, together with the relevant safety documentation."
+        },
+        {
+          "text": "Online protocols should not be interpreted as validated recommendations: no therapeutic human dosage has been established for TB-500."
+        },
+        {
+          "text": "TB-500 should not be presented as a self-medication product or as an established treatment for sports recovery or injury."
+        }
+      ],
+      "subtitle": "Synthetic peptide fragment associated with Thymosin Beta-4",
+      "timeline": [
+        {
+          "period": "Identity and quality assessment",
+          "text": "Establish the precise identity of the peptide and the analytical quality of the sample before interpreting experimental findings."
+        },
+        {
+          "period": "Preclinical investigation",
+          "text": "Cell-based or animal models may explore cell migration, actin dynamics and selected markers of tissue repair."
+        },
+        {
+          "period": "Results analysis",
+          "text": "Observations should be compared with appropriate controls and independently reproduced; they do not predict outcomes in humans."
+        },
+        {
+          "period": "Clinical evaluation",
+          "text": "A benefit, onset of action or duration of effect cannot be defined without controlled clinical trials specifically investigating TB-500."
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "LKKTETQ (Ac-LKKTETQ, thymosin β4 amino acids 17–23)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "889.02 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Full-length thymosin beta-4 is known to interact with monomeric (G-) actin, contributing to the regulation of cytoskeletal dynamics."
+        },
+        {
+          "text": "The LKKTETQ sequence commonly associated with TB-500 is studied in relation to functions attributed to regions of Tβ4; it should not be treated as equivalent to the complete protein."
+        },
+        {
+          "text": "The movement of cells such as fibroblasts and endothelial cells is a relevant research area for understanding tissue remodelling and repair."
+        },
+        {
+          "text": "Preclinical studies of Tβ4 also examine processes associated with angiogenesis and the modulation of inflammatory mediators."
+        },
+        {
+          "text": "The relevance of these mechanisms to TB-500 depends on the exact molecule and experimental model studied; therapeutic efficacy in humans has not been established."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "BPC-157 and TB-500 are often mentioned together in discussions of tissue repair. Clinical evidence demonstrating synergy or a combined benefit in humans is lacking."
+        },
+        {
+          "text": "GHK-Cu is investigated separately in areas including skin biology and the extracellular matrix. Complementarity with TB-500 has not been established."
+        },
+        {
+          "text": "These peptides are studied in different biological contexts. No validated combination with TB-500 can be inferred from their proposed mechanisms."
+        },
+        {
+          "text": "Collagen is a structural component of connective tissues; its nutritional role does not demonstrate a specific interaction with TB-500."
+        },
+        {
+          "text": "Vitamin C contributes to normal collagen biosynthesis. This does not prove that it enhances TB-500 activity."
+        },
+        {
+          "text": "Omega-3 fatty acids are studied for their own physiological effects; a synergy with TB-500 has not been conclusively documented."
+        },
+        {
+          "text": "Magnesium and zinc support numerous physiological functions. Their inclusion in a nutritional approach is not evidence of a specific combination with TB-500."
+        },
+        {
+          "text": "These compounds are studied in the context of joint comfort. Robust clinical data confirming a combined effect with TB-500 are not available."
+        }
+      ],
+   "highlights": [
+        {
+          "text": "Speeds up the healing of injuries (to muscles, tendons, ligaments and bones).",
+          "title": "Wound healing"
+        },
+        {
+          "text": "Reduces pain and inflammation.",
+          "title": "Anti-inflammatory"
+        },
+        {
+          "text": "Improves joint mobility and flexibility.",
+          "title": "Joint mobility"
+        },
+        {
+          "text": "Helps with recovery after an intense workout or an injury.",
+          "title": "Recovery"
+        },
+        {
+          "text": "Supports tendon and joint health, and tissue healing.",
+          "title": "Tendon health"
+        },
+        {
+          "text": "May help prevent injuries and improve physical performance.",
+          "title": "Prevention & performance"
+        }
+      ],
+      "purityNote": "HPLC purity represents the relative proportion of the target compound detected among the substances in a sample. It does not necessarily indicate the net amount of peptide in the vial, since total mass may also include salts, counter-ions or residual moisture. Analytical purity should therefore be distinguished from actual peptide content and from the concentration calculated for a preparation.",
+      "description": "TB-500 is a synthetic peptide fragment associated with thymosin beta-4 and investigated in research on cell migration, tissue repair and the regulation of inflammation.",
+      "sideEffects": [
+        {
+          "text": "Adverse effects of TB-500 in humans have not been adequately characterised, so its tolerability profile cannot be considered established."
+        },
+        {
+          "text": "Local reactions such as redness, pain or irritation have been described in contexts involving peptide products, but their cause cannot automatically be attributed to TB-500."
+        },
+        {
+          "text": "General symptoms such as headache, fatigue or digestive discomfort cannot be ruled out; their frequency and causal relationship to TB-500 remain uncertain."
+        },
+        {
+          "text": "The quality, actual composition and possible contamination of an unregulated product may introduce risks independent of the peptide itself."
+        },
+        {
+          "text": "A lack of documented reports does not mean a lack of risk; available evidence cannot establish general tolerability or long-term safety."
+        }
+      ],
+      "extraSections": [
+        {
+          "title": "Understanding what TB-500 refers to",
+          "text": "The name TB-500 is used in commercial and non-regulated literature for a synthetic peptide associated with thymosin beta-4. It is important not to confuse it with the complete Tβ4 protein.\n- Human thymosin beta-4 is a 43-amino-acid protein.\n- TB-500 is generally described as a synthetic fragment or analogue, but the exact identity depends on the product.\n- Sequence, molecular mass and purity should be checked against the batch's analytical documentation.\n- Properties attributed to full-length Tβ4 cannot automatically be transferred to TB-500."
+        },
+        {
+          "title": "Related research areas",
+          "text": "Research on thymosin beta-4 covers several biological processes.\n- Cytoskeletal dynamics and actin binding.\n- Migration and behaviour of selected cell populations.\n- Extracellular-matrix remodelling and tissue repair in experimental models.\n- Angiogenesis and inflammatory mediators in preclinical settings.\n- These research areas are not validated therapeutic indications for TB-500."
+        },
+        {
+          "title": "Limits of the available evidence",
+          "text": "Information about TB-500 must be interpreted by distinguishing studies of full-length thymosin beta-4, studies of specific fragments and commercial claims.\n- Cell-based or animal findings do not demonstrate efficacy in humans.\n- Clinical trials involving Tβ4 do not automatically validate TB-500.\n- No therapeutic dosage or use schedule has been validated for TB-500.\n- Claims of faster recovery, injury prevention or improved performance should be regarded as unestablished."
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:21.858Z",
+  "updatedAt": "2026-11-24T20:03:51.169Z",
+  "publishedAt": "2026-11-24T20:03:50.696Z",
+  "image": {
+    "id": 89,
+    "documentId": "n6879aqqjv8e911keine587x",
+    "name": "711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "large_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "large_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 1782.25,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1782248
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "small_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "small_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 507.56,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 507556
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "medium_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "medium_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 1064.47,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1064466
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+        "hash": "thumbnail_711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+        "mime": "image/png",
+        "name": "thumbnail_711F0D3C-793B-40F9-8DA5-BE3376B887AD.png",
+        "path": null,
+        "size": 60.29,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60288
+      }
+    },
+    "hash": "711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 636.22,
+    "url": "/uploads/711_F0_D3_C_793_B_40_F9_8_DA_5_BE_3376_B887_AD_8807b41514.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:28:56.694Z",
+    "updatedAt": "2026-11-16T22:28:56.694Z",
+    "publishedAt": "2026-11-16T22:28:56.694Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 52,
+      "label": "Séquence",
+      "value": "LKKTETQ (Ac-LKKTETQ, AA 17-23 de la thymosine β4)"
+    },
+    {
+      "id": 53,
+      "label": "Formule moléculaire",
+      "value": "C38H68N10O14"
+    },
+    {
+      "id": 54,
+      "label": "Poids moléculaire",
+      "value": "889.02 g/mol"
+    },
+    {
+      "id": 55,
+      "label": "N° CAS",
+      "value": "885340-08-9"
+    }
+  ],
+   "highlights": [
+    {
+      "id": 123,
+      "title": "Guérison des blessures",
+      "text": "Accélère la guérison des blessures (musculaires, tendineuses, ligamentaires, os)."
+    },
+    {
+      "id": 124,
+      "title": "Anti-inflammatoire",
+      "text": "Réduit la douleur et l'inflammation."
+    },
+    {
+      "id": 125,
+      "title": "Mobilité articulaire",
+      "text": "Améliore la mobilité et la souplesse articulaire."
+    },
+    {
+      "id": 126,
+      "title": "Récupération",
+      "text": "Favorise la récupération après un entraînement intense ou une blessure."
+    },
+    {
+      "id": 127,
+      "title": "Santé des tendons",
+      "text": "Soutient la santé des tendons et des articulations, et la cicatrisation des tissus."
+    },
+    {
+      "id": 128,
+      "title": "Prévention & performance",
+      "text": "Peut aider à prévenir les blessures et améliore la performance physique."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 305,
+      "text": "La thymosine bêta-4 complète est connue pour interagir avec l’actine monomérique (G-actine), contribuant ainsi à la régulation de la dynamique du cytosquelette."
+    },
+    {
+      "id": 306,
+      "text": "La séquence LKKTETQ, souvent associée au TB-500, est étudiée dans le contexte des fonctions attribuées à certaines régions de la Tβ4 ; elle ne doit pas être considérée comme équivalente à la protéine entière."
+    },
+    {
+      "id": 307,
+      "text": "La migration de cellules telles que les fibroblastes et les cellules endothéliales constitue une piste de recherche pertinente pour comprendre le remodelage et la réparation des tissus."
+    },
+    {
+      "id": 308,
+      "text": "Des études précliniques sur la Tβ4 examinent également des phénomènes liés à l’angiogenèse et à la modulation de médiateurs inflammatoires."
+    },
+    {
+      "id": 309,
+      "text": "La portée de ces mécanismes pour le TB-500 dépend de la molécule exacte étudiée et du modèle expérimental ; une efficacité thérapeutique chez l’humain n’est pas établie."
+    }
+  ],
+  "history": [
+    {
+      "id": 57,
+      "year": "Années 1960",
+      "title": "Premières recherches sur les thymosines",
+      "text": "Les travaux d’Allan Goldstein et de ses collaborateurs contribuent à isoler et caractériser différentes fractions peptidiques provenant du thymus."
+    },
+    {
+      "id": 58,
+      "year": "1981",
+      "title": "Description de la thymosine bêta-4",
+      "text": "La séquence de la thymosine bêta-4, une protéine de 43 acides aminés, est publiée et ouvre la voie à l’étude de ses fonctions biologiques."
+    },
+    {
+      "id": 59,
+      "year": "Années 1990",
+      "title": "Étude de l’actine et du cytosquelette",
+      "text": "Les recherches mettent en évidence le rôle de la Tβ4 dans la liaison à la G-actine et dans la régulation de la dynamique du cytosquelette."
+    },
+    {
+      "id": 60,
+      "year": "Années 2000",
+      "title": "Développement de recherches sur la Tβ4",
+      "text": "La thymosine bêta-4 fait l’objet de travaux précliniques et cliniques dans plusieurs domaines. Le nom TB-500 est parallèlement employé pour désigner des produits peptidiques synthétiques associés à cette famille."
+    },
+    {
+      "id": 61,
+      "year": "Années 2010",
+      "title": "Clarification de l’identité moléculaire",
+      "text": "Des publications analytiques soulignent l’importance de distinguer le fragment synthétique commercialisé sous le nom TB-500 de la séquence complète de la thymosine bêta-4."
+    },
+    {
+      "id": 62,
+      "year": "Années 2010–2020",
+      "title": "Poursuite des études sur la Tβ4",
+      "text": "Des candidats fondés sur la Tβ4, notamment dans des indications ophtalmologiques, sont évalués en clinique. Ces résultats ne constituent pas une preuve d’efficacité clinique du TB-500 lui-même."
+    }
+  ],
+  "handling": [
+    {
+      "id": 310,
+      "text": "Vérifier l’identité exacte du composé, sa séquence, son certificat d’analyse et les spécifications du fournisseur ; les produits désignés TB-500 ne sont pas nécessairement identiques."
+    },
+    {
+      "id": 311,
+      "text": "Distinguer les données publiées sur la thymosine bêta-4 complète de celles portant spécifiquement sur le fragment commercialisé sous le nom TB-500."
+    },
+    {
+      "id": 312,
+      "text": "Consigner les conditions expérimentales, la traçabilité du lot et les méthodes analytiques afin de permettre une interprétation reproductible des résultats."
+    },
+    {
+      "id": 313,
+      "text": "Toute manipulation en laboratoire doit suivre les procédures institutionnelles applicables aux matières biologiques et aux produits chimiques, ainsi que les consignes de la fiche de sécurité."
+    },
+    {
+      "id": 314,
+      "text": "Ne pas interpréter les protocoles circulant en ligne comme des recommandations validées : aucune posologie thérapeutique du TB-500 n’est établie pour l’usage humain."
+    },
+    {
+      "id": 315,
+      "text": "Le TB-500 ne doit pas être présenté comme un produit d’automédication, de récupération sportive ou de traitement d’une blessure."
+    }
+  ],
+  "storage": [
+    {
+      "id": 46,
+      "label": "Produit non reconstitué",
+      "text": "Appliquer exclusivement les conditions de conservation figurant sur la documentation du fabricant et le certificat du lot ; ne pas extrapoler une température ou une durée générique."
+    },
+    {
+      "id": 47,
+      "label": "Après préparation expérimentale",
+      "text": "La stabilité dépend de la composition, du solvant, du contenant et des conditions aseptiques. En l’absence de données validées propres au produit, ne pas supposer de durée de conservation."
+    },
+    {
+      "id": 48,
+      "label": "Contrôle et traçabilité",
+      "text": "Identifier chaque préparation, noter la date et les conditions de préparation, et écarter tout échantillon dont l’aspect ou l’intégrité paraît inhabituel."
+    }
+  ],
+  "safety": [
+    {
+      "id": 316,
+      "text": "Les données de sécurité chez l’humain sont insuffisantes ; les risques potentiels pendant la grossesse ou l’allaitement ne sont pas établis."
+    },
+    {
+      "id": 317,
+      "text": "En présence d’un antécédent de cancer ou d’une maladie tumorale active, les effets potentiels sur des voies liées à la prolifération et à l’angiogenèse ne sont pas suffisamment caractérisés."
+    },
+    {
+      "id": 318,
+      "text": "Une hypersensibilité au peptide ou à un composant de la préparation constitue un motif d’exclusion de toute exposition."
+    },
+    {
+      "id": 319,
+      "text": "Les sportifs soumis aux règles antidopage doivent vérifier le statut réglementaire applicable auprès de leur organisation ; les substances liées à la thymosine bêta-4 peuvent relever des catégories interdites."
+    },
+    {
+      "id": 320,
+      "text": "Le TB-500 n’est pas un médicament approuvé pour traiter une blessure ou une affection. Ces informations ne remplacent pas une évaluation médicale."
+    }
+  ],
+  "references": [
+    {
+      "id": 44,
+      "label": "Recherche PubMed : Thymosin beta-4 / TB-500",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=thymosin+beta-4+TB-500"
+    },
+    {
+      "id": 45,
+      "label": "TB-500 — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/TB-500"
+    },
+    {
+      "id": 46,
+      "label": "Thymosin beta-4 (RGN-259) — ClinicalTrials.gov",
+      "href": "https://clinicaltrials.gov/search?term=thymosin%20beta-4"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 50,
+      "number": "01",
+      "period": "Étape de caractérisation",
+      "text": "Déterminer précisément l’identité du peptide et la qualité analytique de l’échantillon avant toute interprétation expérimentale."
+    },
+    {
+      "id": 51,
+      "number": "02",
+      "period": "Études précliniques",
+      "text": "Les modèles cellulaires ou animaux peuvent explorer la migration cellulaire, la dynamique de l’actine et certains marqueurs de réparation tissulaire."
+    },
+    {
+      "id": 52,
+      "number": "03",
+      "period": "Analyse des résultats",
+      "text": "Les observations doivent être comparées à des contrôles appropriés et reproduites indépendamment ; elles ne préjugent pas d’un résultat chez l’humain."
+    },
+    {
+      "id": 53,
+      "number": "04",
+      "period": "Évaluation clinique",
+      "text": "Un bénéfice, un délai d’action ou une durée d’effet ne peuvent être définis sans essais cliniques contrôlés portant spécifiquement sur le TB-500."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 129,
+      "title": "BPC-157",
+      "text": "Le BPC-157 et le TB-500 sont souvent mentionnés ensemble dans des discussions sur la réparation tissulaire. Les preuves cliniques permettant d’affirmer une synergie ou un bénéfice combiné chez l’humain font défaut."
+    },
+    {
+      "id": 130,
+      "title": "GHK-Cu",
+      "text": "Le GHK-Cu fait l’objet de recherches distinctes portant notamment sur la peau et la matrice extracellulaire. Une complémentarité avec le TB-500 n’est pas établie."
+    },
+    {
+      "id": 131,
+      "title": "CJC-1295 / Ipamorelin",
+      "text": "Ces peptides sont étudiés dans des contextes biologiques différents. Aucune association validée avec le TB-500 ne peut être déduite de leurs mécanismes supposés."
+    },
+    {
+      "id": 132,
+      "title": "Collagène",
+      "text": "Le collagène est un constituant structural des tissus conjonctifs ; son rôle nutritionnel ne démontre pas une interaction spécifique avec le TB-500."
+    },
+    {
+      "id": 133,
+      "title": "Vitamine C",
+      "text": "La vitamine C intervient dans la biosynthèse normale du collagène. Cela ne prouve pas qu’elle renforce l’action du TB-500."
+    },
+    {
+      "id": 134,
+      "title": "Oméga-3",
+      "text": "Les acides gras oméga-3 sont étudiés pour leurs effets physiologiques propres ; une synergie avec le TB-500 n’est pas documentée de manière concluante."
+    },
+    {
+      "id": 135,
+      "title": "Magnésium et zinc",
+      "text": "Ces minéraux participent à de nombreuses fonctions physiologiques. Leur présence dans une stratégie nutritionnelle ne constitue pas une association spécifique démontrée avec le TB-500."
+    },
+    {
+      "id": 136,
+      "title": "Glucosamine / MSM",
+      "text": "Ces composés sont étudiés dans le domaine du confort articulaire. Aucune donnée clinique solide ne confirme un effet combiné avec le TB-500."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 137,
+      "title": "Association évoquée en recherche : TB-500 et BPC-157",
+      "text": "Le TB-500 et le BPC-157 sont parfois présentés ensemble dans des contenus consacrés à la réparation des tissus mous. Cette association repose principalement sur des hypothèses mécanistiques et des données précliniques hétérogènes.\n\nLes mécanismes attribués à chacun ne suffisent pas à démontrer une complémentarité, une efficacité accrue ou une sécurité d’emploi de l’association.\n\nAucun protocole ni dosage combiné n’est validé cliniquement chez l’humain. Cette description est informative et ne constitue pas une recommandation d’utilisation."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 322,
+      "text": "Les effets indésirables du TB-500 chez l’humain ne sont pas suffisamment caractérisés ; le profil de tolérance ne peut donc pas être considéré comme établi."
+    },
+    {
+      "id": 323,
+      "text": "Des réactions locales telles qu’une rougeur, une douleur ou une irritation ont été rapportées dans des contextes d’administration de produits peptidiques, sans permettre d’en attribuer systématiquement la cause au TB-500."
+    },
+    {
+      "id": 324,
+      "text": "Des symptômes généraux comme des céphalées, une fatigue ou des troubles digestifs ne peuvent être exclus, mais leur fréquence et leur lien causal avec le TB-500 restent incertains."
+    },
+    {
+      "id": 325,
+      "text": "La qualité, la composition réelle et la contamination éventuelle d’un produit non réglementé peuvent ajouter des risques indépendants du peptide lui-même."
+    },
+    {
+      "id": 326,
+      "text": "L’absence de signalement documenté ne signifie pas absence de risque : les données disponibles ne permettent pas de conclure à une bonne tolérance générale ni à une sécurité à long terme."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 22,
+      "title": "Comprendre ce que désigne le TB-500",
+      "level": 2,
+      "position": 1,
+      "text": "Le nom TB-500 est utilisé dans le commerce et la littérature non réglementée pour désigner un peptide synthétique associé à la thymosine bêta-4. Il est essentiel de ne pas le confondre avec la protéine Tβ4 complète.\n- La thymosine bêta-4 humaine est une protéine de 43 acides aminés.\n- Le TB-500 est généralement décrit comme un fragment ou un analogue synthétique, mais l’identité exacte dépend du produit considéré.\n- La séquence, la masse moléculaire et la pureté doivent être vérifiées sur les documents analytiques du lot.\n- Les propriétés attribuées à la Tβ4 entière ne sont pas automatiquement transposables au TB-500."
+    },
+    {
+      "id": 23,
+      "title": "Axes de recherche associés",
+      "level": 2,
+      "position": 2,
+      "text": "Les recherches consacrées à la thymosine bêta-4 portent sur plusieurs processus biologiques.\n- Dynamique du cytosquelette et liaison à l’actine.\n- Migration et comportement de certaines populations cellulaires.\n- Remodelage de la matrice extracellulaire et réparation tissulaire dans des modèles expérimentaux.\n- Angiogenèse et médiateurs de l’inflammation dans des contextes précliniques.\n- Ces domaines de recherche ne constituent pas des indications thérapeutiques validées pour le TB-500."
+    },
+    {
+      "id": 24,
+      "title": "Limites des données disponibles",
+      "level": 2,
+      "position": 3,
+      "text": "L’interprétation des informations sur le TB-500 exige de distinguer les données portant sur la thymosine bêta-4 complète, celles concernant des fragments spécifiques et les affirmations commerciales.\n- Les résultats cellulaires ou animaux ne démontrent pas une efficacité chez l’humain.\n- Les essais cliniques portant sur la Tβ4 ne valident pas automatiquement le TB-500.\n- Il n’existe pas de posologie thérapeutique ni de calendrier d’utilisation validé pour le TB-500.\n- Toute affirmation de récupération accélérée, de prévention des blessures ou d’amélioration des performances doit être considérée comme non établie."
+    }
+  ],
+  "sourceInfo": {
+    "id": 15,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tb-500",
+    "sourceSlug": "tb-500",
+    "sourceSku": "BT500",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Réparation & Régénération",
+    "editorialCategory": "Réparation & Récupération",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 37,
+      "label": "10 mg",
+      "price": 64.99,
+      "image": {
+        "id": 127,
+        "documentId": "lo04iboqdq10d0hegoc722lz",
+        "name": "WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "large_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "large_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 165.94,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 165940
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "small_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "small_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 58.85,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 58846
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "medium_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "medium_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 108.25,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 108245
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+            "hash": "thumbnail_Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+            "mime": "image/jpeg",
+            "name": "thumbnail_WhatsApp Image 2026-11-11 at 17.01.03.jpeg",
+            "path": null,
+            "size": 9.98,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9978
+          }
+        },
+        "hash": "Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 214.52,
+        "url": "/uploads/Whats_App_Image_2026_11_11_at_17_01_03_f652d493c3.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:54:46.307Z",
+        "updatedAt": "2026-11-18T12:54:46.307Z",
+        "publishedAt": "2026-11-18T12:54:46.308Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 15,
+    "cycleLabel": "6 sem. + 4 pause",
+    "cycleWeeks": 6,
+    "pauseWeeks": 4,
+    "timing": "Après l'entraînement ou avant le coucher",
+    "halfLife": "Demi-vie plasmatique courte (estimée à 30-60 min chez l'animal) ; les effets tissulaires persistent plusieurs jours, d'où un rythme d'injection espacé.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n2 mg\nUsage courant\nDosage le plus utilisé\n2–2.5 mg\nÉlevé\nUtilisateurs expérimentés\n2.5 mg\nCycle 6 sem. + 4 pause\nTiming Après l'entraînement ou avant le coucher\nDemi-vie Demi-vie plasmatique courte (estimée à 30-60 min chez l'animal) ; les effets tissulaires persistent plusieurs jours, d'où un rythme d'injection espacé.\nProtocole de titration\n1\nBlessures aiguës (phase aiguë)\n8 sem.\n2.5 mg\n2\nEntretien / Récupération générale (dose de réduction)\n6 sem.\n2 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tb-500#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 43,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 44,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "2–2.5 mg",
+        "valueMin": 2,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 45,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 28,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Blessures aiguës (phase aiguë)",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "8 sem.",
+        "durationWeeks": 8,
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 29,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Entretien / Récupération générale (dose de réduction)",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "6 sem.",
+        "durationWeeks": 6,
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 321,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 28,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Débuter à la dose la plus basse efficace, ajustée selon la réponse individuelle.\n- Récupération générale : 2 mg, 2 à 3 fois / semaine sur 4 à 6 semaines.\n- Blessures aiguës ou post-opératoire : 2 à 2,5 mg, 2 à 3 fois / semaine sur 6 à 12 semaines.\n- Cycle standard : 4 à 6 semaines d'utilisation puis 2 à 4 semaines de pause.\n- La régularité est plus importante que la fréquence élevée."
+      }
+    ],
+    "extraStats": []
+  }
+}

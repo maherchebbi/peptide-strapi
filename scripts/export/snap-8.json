@@ -1,0 +1,664 @@
+{
+  "id": 55,
+  "documentId": "j2tmncp52cqjvm1dugddk1so",
+  "slug": "snap-8",
+  "name": "SNAP-8",
+  "description": "Octapeptide cosmétique topique (acétyl octapeptide-3), étudié pour son action sur les micro-contractions des rides d'expression.",
+  "short": null,
+  "price": 35,
+  "featured": false,
+  "subtitle": "Acétyl Octapeptide-3 (Acetyl Glutamyl Octapeptide)",
+  "status": null,
+  "intro": "Le SNAP-8 est une version allongée de l'Argireline : huit acides aminés au lieu de six. Il est étudié pour son action sur le complexe SNARE, qui gouverne la libération des neurotransmetteurs à la jonction neuromusculaire. Ingrédient de formulations topiques (sérums, crèmes), il sert à observer la modulation des micro-contractions liées aux rides d'expression. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "SNAP-8 (Acetyl Octapeptide-3) is an octapeptide cosmetic peptide derived from Argireline (Acetyl Hexapeptide-8), extended by two amino acids to enhance its action on the SNARE complex. Applied exclusively topically (as a serum or cream), it modulates the release of neurotransmitters at the neuromuscular junctions in the face, thereby reducing the micro-contractions responsible for expression lines. A cosmetic and non-invasive alternative to dermal filler or injection treatments.",
+      "dosage": {
+        "notes": [],
+        "timing": "Apply daily, morning and evening, to clean, dry skin",
+        "halfLife": "Not applicable for topical use: a cosmetic peptide that acts locally on the skin, with no significant systemic exposure; the concept of plasma half-life does not apply.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "applicationText": "Product for topical application — no reconstitution or injection required. Follow the supplier’s instructions for use to prepare the serum or cream formulation.",
+        "relatedSections": [
+          {
+            "text": "SNAP-8 is supplied as a freeze-dried powder for topical use only: it must never be injected.\n- The freeze-dried powder (10 mg) is dissolved in an aqueous base or a neutral serum to produce a concentrated stock solution.\n- This stock solution is then incorporated at a concentration of 3 to 10 per cent into a final cream or serum, depending on the desired concentration.\n- Never inject: SNAP-8 is formulated exclusively for external cutaneous application.\n- Gently swirl the vial during reconstitution, without shaking the solution vigorously.\n- Store the reconstituted preparation in the fridge and use it within a limited timeframe to preserve the stability of the peptide.",
+            "title": "Preparation and application of the serum"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Damaged, irritated or eczema-prone skin, or skin affected by an active dermatosis."
+        },
+        {
+          "text": "Known allergy or hypersensitivity to the peptide or to any component of the formulation."
+        },
+        {
+          "text": "For use on the eyes, mucous membranes or in their immediate vicinity."
+        },
+        {
+          "text": "Pregnancy and breastfeeding: as a precaution, seek professional advice before use."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Lipotec (Barcelona) has developed Argireline (Acetyl Hexapeptide-3), the first cosmetic peptide to target the SNARE complex, of which SNAP-8 is a derivative.",
+          "title": "Argireline’s predecessor"
+        },
+        {
+          "text": "Lipotec is developing SNAP-8 (Acetyl Octapeptide-3), an extended analogue comprising eight amino acids that replicates the N-terminal end of the SNAP-25 protein.",
+          "title": "Development of SNAP-8"
+        },
+        {
+          "text": "By competing with SNAP-25 within the SNARE complex, the peptide aims to reduce the release of neurotransmitters and reduce expression lines.",
+          "title": "Anti-wrinkle mechanism"
+        },
+        {
+          "text": "Lipotec has been acquired by Lubrizol Life Science, which continues to market SNAP-8 as a topical cosmetic active ingredient.",
+          "title": "Acquisition by Lubrizol"
+        },
+        {
+          "text": "Classified as a cosmetic ingredient (rather than a medicine) and not regulated by the FDA, SNAP-8 is widely used in anti-ageing skincare products at concentrations of 3 to 10 per cent.",
+          "title": "Cosmetic status"
+        }
+      ],
+      "storage": [
+        {
+          "text": "in the fridge (2–8 °C), away from light and moisture.",
+          "label": "Freeze-dried powder"
+        },
+        {
+          "text": "Store in the fridge, away from light and air.",
+          "label": "Serum/cream after blending"
+        },
+        {
+          "text": "Use the reconstituted serum within a limited period (a few weeks); discard it if there is any change in colour, appearance or smell.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Carry out a skin test (patch test) 24–48 hours before any large-scale application, particularly at a 10 per cent concentration."
+        },
+        {
+          "text": "Apply to clean, dry skin, in the morning and/or evening, avoiding direct contact with the eyes."
+        },
+        {
+          "text": "Start with a low concentration (3 per cent) and then increase gradually, depending on how well you tolerate it."
+        },
+        {
+          "text": "Use in conjunction with daily sun protection to maintain the anti-ageing benefits."
+        },
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8°C), away from light, until reconstituted."
+        }
+      ],
+      "subtitle": "Acetyl Octapeptide-3 (Acetyl Glutamyl Octapeptide)",
+      "timeline": [
+        {
+          "text": "Application and tolerance; softer skin, the serum’s initial moisturising effects.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Gradual reduction in superficial expression lines.",
+          "period": "Weeks 3–6"
+        },
+        {
+          "text": "More noticeable smoothing on the forehead and around the eyes with regular application twice daily; reported results vary depending on the concentration and skin type.",
+          "period": "Weeks 6–12"
+        },
+        {
+          "text": "Results are maintained provided the treatment is continued; discontinuation leads to a gradual return to the original state.",
+          "period": "12 weeks and over"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH₂ (Acetyl Octapeptide-3)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "1073.2 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "SNAP-8 mimics the N-terminal region of SNAP-25, a key protein in the SNARE complex involved in synaptic vesicle fusion."
+        },
+        {
+          "text": "By occupying this site, it competes with the native SNAP-25 and hinders the complete assembly of the SNARE complex."
+        },
+        {
+          "text": "This interference reduces the release of acetylcholine at the neuromuscular junction in the face."
+        },
+        {
+          "text": "The underlying muscle fibres contract with less force, which limits the repeated wrinkling of the skin on the surface."
+        },
+        {
+          "text": "Unlike botulinum toxin, the action is competitive and reversible, without irreversible cleavage of SNARE proteins."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "A peptide from the same family; a combination sometimes used to enhance the overall smoothing effect."
+        },
+        {
+          "text": "Provides additional hydration and improves the texture and absorption of the serum."
+        },
+        {
+          "text": "A common combination of ingredients used to target both expression lines and skin regeneration. View product details & add →"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Visually reduces forehead wrinkles, crow’s feet and glabellar lines caused by repeated micro-muscle contractions.",
+          "title": "Smoothing out expression lines"
+        },
+        {
+          "text": "Produces a ‘Botox-like’ effect when applied topically, without the need for needles or medical procedures.",
+          "title": "Non-invasive alternative"
+        },
+        {
+          "text": "Acts at the cutaneous neuromuscular junction, without systemic effects.",
+          "title": "Targeted, local action"
+        },
+        {
+          "text": "Blends easily into a serum or cream; use twice daily.",
+          "title": "Fits into your daily routine"
+        },
+        {
+          "text": "Can be combined with other anti-ageing active ingredients (peptides, antioxidants, moisturisers) for a comprehensive effect.",
+          "title": "Cosmetic synergy"
+        },
+        {
+          "text": "Generally well tolerated, with the risk of irritation limited to standard concentrations (3–10 per cent).",
+          "title": "Good skin tolerance"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A cosmetic peptide (Acetyl Octapeptide-3) presented as a topical ingredient designed to modulate the micro-contractions associated with expression lines.",
+      "sideEffects": [
+        {
+          "text": "Irritation, redness or a tightening sensation may occur, particularly at high concentrations (10 per cent)."
+        },
+        {
+          "text": "Increased risk on reactive, eczematous or damaged skin."
+        },
+        {
+          "text": "Skin sensitisation is rare but possible with prolonged use without a break."
+        },
+        {
+          "text": "Temporary discomfort may occur if applied too close to the eyes or mucous membranes."
+        },
+        {
+          "text": "Possible skin reactions may occur when used in combination with exfoliating or irritating active ingredients, as this combination has not been tested."
+        },
+        {
+          "text": "Reversible cosmetic effect: there is no guarantee that the results will be identical to those achieved by a medical injection procedure."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "- This is not an injection, nor is it a substitute for botulinum toxin.\n- This product does not have an immediate effect; results develop gradually over several weeks.\n- This is not a medical treatment; it is a cosmetic active ingredient intended for research and aesthetic purposes.\n- It is not suitable for use on damaged or irritated skin, or in cases of known allergy to any of the ingredients.",
+          "title": "What it is not"
+        },
+        {
+          "text": "Suitable for anyone looking for a skincare routine that targets expression lines without resorting to injections.\n- People with forehead lines, crow’s feet or glabellar lines caused by repeated facial movements.\n- People looking for a gentle, non-invasive alternative to injections.\n- People wishing to incorporate a targeted peptide active ingredient into an existing anti-ageing routine.\n- People concerned about skin tolerance, with a gradual increase in concentrations.",
+          "title": "Who is SNAP-8 aimed at?"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:24.672Z",
+  "updatedAt": "2026-11-24T20:03:17.477Z",
+  "publishedAt": "2026-11-24T20:03:17.051Z",
+  "image": {
+    "id": 96,
+    "documentId": "a4zjeq2llicmo1jslyk45e8v",
+    "name": "36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "large_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "large_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 1834.58,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1834576
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "small_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "small_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 518.48,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 518475
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "medium_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "medium_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 1090.84,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1090839
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "thumbnail_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "thumbnail_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 61.39,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 61387
+      }
+    },
+    "hash": "36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 640.98,
+    "url": "/uploads/36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:42:25.808Z",
+    "updatedAt": "2026-11-16T22:42:25.808Z",
+    "publishedAt": "2026-11-16T22:42:25.808Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 83,
+      "label": "Séquence",
+      "value": "Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH2 (Acétyl Octapeptide-3)"
+    },
+    {
+      "id": 84,
+      "label": "Formule moléculaire",
+      "value": "C42H72N16O15S"
+    },
+    {
+      "id": 85,
+      "label": "Poids moléculaire",
+      "value": "1073.2 g/mol"
+    },
+    {
+      "id": 86,
+      "label": "N° CAS",
+      "value": "868844-74-0"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 229,
+      "title": "Lissage des rides d'expression",
+      "text": "Atténue visuellement les rides du front, de la patte d'oie et de la glabelle liées aux micro-contractions musculaires répétées."
+    },
+    {
+      "id": 230,
+      "title": "Alternative non invasive",
+      "text": "Reproduit un effet \"botox-like\" par voie topique, sans aiguille ni geste médical."
+    },
+    {
+      "id": 231,
+      "title": "Action ciblée et locale",
+      "text": "Agit au niveau de la jonction neuromusculaire cutanée, sans visée systémique."
+    },
+    {
+      "id": 232,
+      "title": "Compatible routine quotidienne",
+      "text": "S'intègre facilement dans un sérum ou une crème, en usage biquotidien."
+    },
+    {
+      "id": 233,
+      "title": "Synergie cosmétique",
+      "text": "Se combine avec d'autres actifs anti-âge (peptides, antioxydants, hydratants) pour une action globale."
+    },
+    {
+      "id": 234,
+      "title": "Tolérance cutanée favorable",
+      "text": "Profil de tolérance généralement bon, avec un risque d'irritation limité aux concentrations usuelles (3 à 10%)."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 526,
+      "text": "Le SNAP-8 imite la portion N-terminale de la SNAP-25, une protéine clé du complexe SNARE impliquée dans la fusion des vésicules synaptiques."
+    },
+    {
+      "id": 527,
+      "text": "En occupant ce site, il entre en compétition avec la SNAP-25 native et freine l'assemblage complet du complexe SNARE."
+    },
+    {
+      "id": 528,
+      "text": "Cette interférence réduit la libération d'acétylcholine au niveau de la jonction neuromusculaire du visage."
+    },
+    {
+      "id": 529,
+      "text": "Les fibres musculaires sous-jacentes se contractent avec moins d'intensité, ce qui limite le plissement répété de la peau en surface."
+    },
+    {
+      "id": 530,
+      "text": "Contrairement à la toxine botulique, l'action est compétitive et réversible, sans clivage protéique irréversible des protéines SNARE."
+    }
+  ],
+  "history": [
+    {
+      "id": 95,
+      "year": "2002",
+      "title": "Prédécesseur Argireline",
+      "text": "Lipotec (Barcelone) met au point l'Argireline (Acetyl Hexapeptide-3), premier peptide cosmétique ciblant le complexe SNARE, dont SNAP-8 est l'évolution."
+    },
+    {
+      "id": 96,
+      "year": "2006",
+      "title": "Développement de SNAP-8",
+      "text": "Lipotec développe SNAP-8 (Acetyl Octapeptide-3), analogue allongé à huit acides aminés reproduisant l'extrémité N-terminale de la protéine SNAP-25."
+    },
+    {
+      "id": 97,
+      "year": "2006",
+      "title": "Mécanisme anti-rides",
+      "text": "En concurrençant SNAP-25 dans le complexe SNARE, le peptide vise à réduire la libération de neurotransmetteurs et à atténuer les rides d'expression."
+    },
+    {
+      "id": 98,
+      "year": "Années 2010",
+      "title": "Rachat par Lubrizol",
+      "text": "Lipotec passe sous le contrôle de Lubrizol Life Science, qui poursuit la commercialisation de SNAP-8 comme actif cosmétique topique."
+    },
+    {
+      "id": 99,
+      "year": "Années 2020",
+      "title": "Statut cosmétique",
+      "text": "Classé ingrédient cosmétique (et non médicament), non réglementé par la FDA, SNAP-8 est largement utilisé dans les soins anti-âge à des concentrations de 3 à 10 %."
+    }
+  ],
+  "handling": [
+    {
+      "id": 531,
+      "text": "Réaliser un test cutané (patch test) 24-48h avant toute application élargie, surtout à 10%."
+    },
+    {
+      "id": 532,
+      "text": "Appliquer sur peau propre et sèche, matin et/ou soir, en évitant le contact direct avec les yeux."
+    },
+    {
+      "id": 533,
+      "text": "Débuter à faible concentration (3%) puis augmenter progressivement selon la tolérance."
+    },
+    {
+      "id": 534,
+      "text": "Associer à une protection solaire quotidienne pour préserver les bénéfices anti-âge."
+    },
+    {
+      "id": 535,
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2-8°C), à l'abri de la lumière, avant reconstitution."
+    }
+  ],
+  "storage": [
+    {
+      "id": 77,
+      "label": "Poudre lyophilisée",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière et de l'humidité."
+    },
+    {
+      "id": 78,
+      "label": "Sérum/crème après incorporation",
+      "text": "conserver au réfrigérateur, à l'abri de la lumière et de l'air."
+    },
+    {
+      "id": 79,
+      "label": "Note",
+      "text": "Utiliser le sérum reconstitué dans un délai limité (quelques semaines) ; jeter en cas de changement de couleur, d'aspect ou d'odeur."
+    }
+  ],
+  "safety": [
+    {
+      "id": 536,
+      "text": "Peau lésée, irritée, eczémateuse ou présentant une dermatose active."
+    },
+    {
+      "id": 537,
+      "text": "Allergie ou hypersensibilité connue au peptide ou à un composant de la formule."
+    },
+    {
+      "id": 538,
+      "text": "Application sur les yeux, les muqueuses ou à proximité immédiate."
+    },
+    {
+      "id": 539,
+      "text": "Grossesse et allaitement : par prudence, demander un avis professionnel avant usage."
+    }
+  ],
+  "references": [
+    {
+      "id": 73,
+      "label": "Recherche PubMed : acetyl octapeptide-3",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=acetyl+octapeptide-3"
+    },
+    {
+      "id": 74,
+      "label": "Recherche PubMed : argireline wrinkle peptide",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=argireline+wrinkle+peptide"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 94,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Application et tolérance ; peau plus souple, premiers effets hydratants du sérum."
+    },
+    {
+      "id": 95,
+      "number": "02",
+      "period": "Semaines 3-6",
+      "text": "Atténuation progressive des ridules d'expression superficielles."
+    },
+    {
+      "id": 96,
+      "number": "03",
+      "period": "Semaines 6-12",
+      "text": "Lissage plus marqué sur le front et le contour des yeux avec une application biquotidienne régulière ; les résultats rapportés varient selon la concentration et le type de peau."
+    },
+    {
+      "id": 97,
+      "number": "04",
+      "period": "12 semaines et +",
+      "text": "Maintien des résultats sous réserve d'une application continue ; l'arrêt entraîne un retour progressif à l'état initial."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 235,
+      "title": "Argireline (Acétyl Hexapeptide-8)",
+      "text": "Peptide de la même famille ; association parfois utilisée pour renforcer l'effet lissant global."
+    },
+    {
+      "id": 236,
+      "title": "Acide hyaluronique",
+      "text": "Apporte une hydratation complémentaire et améliore la texture et la pénétration du sérum."
+    },
+    {
+      "id": 237,
+      "title": "GHK-Cu",
+      "text": "Association cosmétique fréquente pour cibler à la fois les rides d'expression et la régénération cutanée. Voir la fiche & ajouter →"
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 540,
+      "text": "Irritation, rougeur ou sensation de tiraillement possible, surtout aux concentrations élevées (10%)."
+    },
+    {
+      "id": 541,
+      "text": "Risque accru sur peau réactive, eczémateuse ou lésée."
+    },
+    {
+      "id": 542,
+      "text": "Sensibilisation cutanée rare mais possible en cas d'usage prolongé sans pause."
+    },
+    {
+      "id": 543,
+      "text": "Inconfort transitoire en cas d'application trop proche des yeux ou des muqueuses."
+    },
+    {
+      "id": 544,
+      "text": "Interactions cutanées possibles en cas d'association non testée avec des actifs exfoliants ou irritants."
+    },
+    {
+      "id": 545,
+      "text": "Effet cosmétique réversible : aucune garantie de résultat identique à un geste médical injectable."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 47,
+      "title": "Ce qu'il n'est pas",
+      "level": 2,
+      "position": 1,
+      "text": "- Ce n'est pas une injection ni un substitut à la toxine botulique.\n- Ce n'est pas un produit à effet immédiat ; les résultats s'installent progressivement sur plusieurs semaines.\n- Ce n'est pas un traitement médical ; il s'agit d'un actif cosmétique à visée recherche et esthétique.\n- Ce n'est pas indiqué sur peau lésée, irritée, ou en cas d'allergie connue à l'un des composants."
+    },
+    {
+      "id": 48,
+      "title": "À qui s'adresse le SNAP-8 ?",
+      "level": 2,
+      "position": 2,
+      "text": "Adapté à toute personne cherchant une routine cosmétique ciblant les rides d'expression, sans recourir à un geste injectable.\n- Personnes présentant des rides du front, de la patte d'oie ou de la glabelle liées aux mimiques répétées.\n- Personnes recherchant une alternative douce et non invasive aux injections.\n- Personnes souhaitant intégrer un actif peptidique ciblé dans une routine anti-âge existante.\n- Personnes attentives à la tolérance cutanée, avec une montée progressive des concentrations."
+    }
+  ],
+  "sourceInfo": {
+    "id": 25,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/snap-8",
+    "sourceSlug": "snap-8",
+    "sourceSku": "NP810",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Esthétique & Cosmétique",
+    "editorialCategory": "Peau & Esthétique",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 14,
+    "documentId": "p1b3fef8xe4fbi5slwec9hgv",
+    "slug": "peau-esthetique",
+    "label": "Peau & esthétique",
+    "icon": "droplet",
+    "translations": {
+      "en": {
+        "label": "Skin & Beauty"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.801Z",
+    "updatedAt": "2026-11-16T17:36:16.801Z",
+    "publishedAt": "2026-11-16T17:36:16.798Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 25,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "Application quotidienne, matin et soir, sur peau propre et sèche",
+    "halfLife": "Sans objet en usage topique : peptide cosmétique à action locale sur la peau, sans exposition systémique significative ; la notion de demi-vie plasmatique ne s'applique pas.",
+    "applicationText": "Produit à application cutanée — aucune reconstitution ni injection requise. Suivez le mode d'emploi du fournisseur pour la formulation en sérum ou en crème.",
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n3 %\nUsage courant\nDosage le plus utilisé\n3–5 %\nÉlevé\nUtilisateurs expérimentés\n10 %\nCycle 12 sem. + 4 pause\nTiming Application quotidienne, matin et soir, sur peau propre et sèche\nDemi-vie Sans objet en usage topique : peptide cosmétique à action locale sur la peau, sans exposition systémique significative ; la notion de demi-vie plasmatique ne s'applique pas.\nApplication\nProduit à application cutanée — aucune reconstitution ni injection requise. Suivez le mode d'emploi du fournisseur pour la formulation en sérum ou en crème.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/snap-8#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 73,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "3 %",
+        "valueMin": 3,
+        "valueMax": 3,
+        "unit": "%",
+        "position": 1
+      },
+      {
+        "id": 74,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "3–5 %",
+        "valueMin": 3,
+        "valueMax": 5,
+        "unit": "%",
+        "position": 2
+      },
+      {
+        "id": 75,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "10 %",
+        "valueMin": 10,
+        "valueMax": 10,
+        "unit": "%",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": null,
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 41,
+        "title": "Préparation et application du sérum",
+        "text": "Le SNAP-8 est fourni sous forme de poudre lyophilisée à visée topique uniquement : il n'est jamais injecté.\n- La poudre lyophilisée (10 mg) se dissout dans une base aqueuse ou un sérum neutre pour obtenir une solution mère concentrée.\n- Cette solution mère est ensuite incorporée à hauteur de 3 à 10% dans une crème ou un sérum final, selon la concentration recherchée.\n- Ne jamais injecter : le SNAP-8 est formulé exclusivement pour une application cutanée externe.\n- Faire tourner délicatement le flacon lors de la reconstitution, sans agiter fortement la solution.\n- Conserver la préparation reconstituée au réfrigérateur et l'utiliser dans un délai limité pour préserver la stabilité du peptide."
+      }
+    ],
+    "extraStats": []
+  }
+}

@@ -1,0 +1,1170 @@
+{
+  "id": 36,
+  "documentId": "xh7j91nbu269yhag3ke2q7l2",
+  "slug": "retatrutide",
+  "name": "Rétatrutide",
+  "description": "Agoniste triple ciblant simultanément les récepteurs GLP-1, GIP et glucagon, exploré pour la régulation de l’appétit et de l’homéostasie énergétique.",
+  "short": null,
+  "price": null,
+  "featured": false,
+  "subtitle": "Triple agoniste GLP-1 / GIP / Glucagon",
+  "status": null,
+  "intro": "Le rétatrutide active de façon concomitante trois récepteurs clés du métabolisme énergétique : GLP-1, GIP et glucagon. Ces voies participent ensemble à la régulation de l’appétit, de la dépense calorique et de plusieurs paramètres métaboliques. Ce peptide est étudié en laboratoire pour mieux comprendre ces mécanismes complexes. Strictement réservé à la recherche expérimentale.",
+  "purityNote": "La pureté mesurée par HPLC indique la proportion du peptide d’intérêt par rapport aux impuretés éventuelles. Elle ne correspond pas à la teneur nette : la masse totale du flacon intègre également des sels et des contre-ions (acétate, TFA). Cette nuance est indispensable pour calculer avec précision la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Retatrutide simultaneously engages three key receptors involved in energy homeostasis: GLP-1, GIP and glucagon. Together these pathways influence appetite control, energy expenditure and several metabolic parameters. The compound is investigated in laboratory settings to elucidate these complex mechanisms. Strictly for experimental research use.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "We stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "In the evening (better tolerated)",
+        "halfLife": "~5 to 6 days — compatible with a single weekly injection (steady state reached after ~4 to 5 weeks)",
+        "cycleLabel": "16 weeks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "Retatrutide has a long half-life (~5 to 6 days). Even without increasing the dose, the overall effect naturally increases over time. It is essential to proceed slowly, allow the body to adapt and avoid rapid increases.",
+            "title": "Accumulation logic"
+          },
+          {
+            "text": "- Positive effects: natural feeling of fullness, steady energy levels, healthy digestion, gradual weight loss.\n- Areas for adjustment: severe tiredness, dizziness/headaches, muscle cramps, complete loss of appetite.",
+            "title": "Signs to look out for"
+          },
+          {
+            "text": "Consistency day in, day out > occasional bursts of intensity. We make adjustments frequently, but we do so sensibly, based on data (weight, waist circumference, hunger, energy levels) rather than emotions.",
+            "title": "Golden Rule"
+          },
+          {
+            "text": "- Insufficient weight loss / plateau → increase by 0.25 to 0.5 mg every 2 to 4 weeks.\n- Weight loss too rapid (> 1% per week) → reduce the dose by 0.25 to 0.5 mg or increase calorie intake.\n- Troublesome side effects → reduce the dose or take a break for 1–2 weeks.",
+            "title": "Suggested adjustment scale (for guidance only)"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Week 1",
+            "durationLabel": "1 week"
+          },
+          {
+            "periodLabel": "Weeks 2–3–4",
+            "durationLabel": "3 weeks"
+          },
+          {
+            "periodLabel": "Weeks 5–8",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 9–12",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 13–16+",
+            "durationLabel": "4 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding should be avoided."
+        },
+        {
+          "text": "Personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN 2) constitutes a class contraindication for incretin agonists."
+        },
+        {
+          "text": "History of pancreatitis, severe gastrointestinal disorders or gastroparesis warrants caution."
+        },
+        {
+          "text": "Potential interactions include an increased risk of hypoglycaemia when combined with insulin or sulphonylureas; delayed gastric emptying may alter the absorption of other oral medications."
+        },
+        {
+          "text": "This is an unapproved research compound and is not authorised for human use."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Phase-1 data for LY3437943 in healthy volunteers and individuals with type 2 diabetes were published, confirming suitability for once-weekly administration.",
+          "title": "First human study"
+        },
+        {
+          "text": "A phase-2 trial published in the New England Journal of Medicine reported weight reductions of up to 24.2 % at 48 weeks with the 12 mg dose.",
+          "title": "Phase-2 outcomes"
+        },
+        {
+          "text": "Eli Lilly initiated the TRIUMPH phase-3 programme, encompassing multiple trials involving more than 5 800 participants.",
+          "title": "Launch of the TRIUMPH programme"
+        },
+        {
+          "text": "The TRIUMPH-4 trial reported a mean weight reduction of 28.7 % at 68 weeks with the 12 mg dose.",
+          "title": "Initial phase-3 findings"
+        },
+        {
+          "text": "Results from TRIUMPH-2 (type 2 diabetes) and TRIUMPH-3 (cardiovascular disease) are anticipated later in the year.",
+          "title": "Upcoming TRIUMPH read-outs"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the lyophilised powder refrigerated (2–8 °C) and protected from light; short periods at room temperature during transport are generally tolerated.",
+          "label": "Before reconstitution (lyophilised powder)"
+        },
+        {
+          "text": "After reconstitution keep refrigerated (2–8 °C); use is generally recommended within 10 weeks, with more frequent visual inspection from week 8 onward.",
+          "label": "After reconstitution"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution, avoid vigorous shaking, and protect from heat and direct light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "A gradual titration is consistently described; dose increases beyond the planned schedule should not be made without clear justification."
+        },
+        {
+          "text": "Research protocols commonly recommend evening administration to improve tolerability."
+        },
+        {
+          "text": "Maintain optimal hydration together with adequate electrolyte intake (sodium, potassium, magnesium)."
+        },
+        {
+          "text": "Distribute food intake across 4 to 6 smaller meals throughout the day."
+        },
+        {
+          "text": "Prioritise sufficient protein intake (1.6–2.2 g/kg) to help preserve lean mass."
+        },
+        {
+          "text": "Keep a detailed log of symptoms, meals, fluid intake and sleep quality."
+        }
+      ],
+      "subtitle": "Triple GLP-1 / GIP / glucagon agonist",
+      "timeline": [
+        {
+          "text": "Initial adaptation phase: appetite reduction begins; transient digestive effects may appear.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Stabilisation: more consistent satiety, steadier energy levels and the onset of fat-mass reduction.",
+          "period": "Weeks 3–5"
+        },
+        {
+          "text": "Optimal progression: more regular weight loss and improved utilisation of fat stores.",
+          "period": "Weeks 6+"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Modified 39-mer (Aib residues, α-Me-Leu, C20-acylated Lys; C-terminal amide)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "4731.33 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Via GLP-1: activation of POMC/CART neurons (promoting satiety), inhibition of NPY/AgRP pathways (reducing hunger) and slowing of gastric emptying."
+        },
+        {
+          "text": "Via GIP: enhancement of glucose-dependent insulin secretion and modulation of lipid metabolism."
+        },
+        {
+          "text": "Via glucagon: stimulation of lipolysis, elevation of energy expenditure and promotion of lipid oxidation."
+        },
+        {
+          "text": "Long plasma half-life (approximately 5–6 days) leads to progressive accumulation; steady state is typically reached after 4–5 weeks."
+        },
+        {
+          "text": "The coordinated action of these three pathways accounts for greater observed efficacy relative to single-receptor agonists."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Electrolyte support (sodium, potassium, magnesium) helps mitigate fatigue, muscle cramps and headaches."
+        },
+        {
+          "text": "Adequate protein intake assists in preserving lean body mass during caloric deficit."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Dampens hunger signals by acting on central satiety pathways.",
+          "title": "Appetite modulation"
+        },
+        {
+          "text": "Supports a more glucose-dependent insulin response.",
+          "title": "Glycaemic stabilisation"
+        },
+        {
+          "text": "May elevate energy expenditure through the glucagon receptor pathway.",
+          "title": "Increased energy expenditure"
+        },
+        {
+          "text": "Promotes lipolysis and the preferential use of lipids as an energy substrate.",
+          "title": "Enhanced fat oxidation"
+        },
+        {
+          "text": "The simultaneous engagement of three complementary pathways yields broader metabolic effects than mono-agonists.",
+          "title": "Triple-receptor synergy"
+        },
+        {
+          "text": "Once-weekly administration is made possible by its extended half-life and gradual accumulation profile.",
+          "title": "Convenient long-acting profile"
+        }
+      ],
+      "purityNote": "HPLC purity quantifies residual impurities and must be distinguished from net peptide content. Counter-ions and residual salts (acetate, TFA) form part of the total vial mass and must be considered when calculating the actual concentration after reconstitution.",
+      "description": "Triple agonist of the GLP-1, GIP and glucagon receptors under investigation for its effects on appetite regulation, energy homeostasis and selected metabolic parameters.",
+      "sideEffects": [
+        {
+          "text": "Nausea is the most frequently reported effect, particularly during the initial phase or after a dose increase."
+        },
+        {
+          "text": "Bloating, flatulence, early satiety and alterations in bowel transit."
+        },
+        {
+          "text": "Headache, transient fatigue and occasional short-lived mood fluctuations."
+        },
+        {
+          "text": "In the majority of observations (approximately 80–90 %), these effects diminish within days to a few weeks."
+        },
+        {
+          "text": "Effects requiring attention if severe or persistent: repeated vomiting, intense abdominal pain, or marked hypoglycaemia."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "Illustrative dose-escalation approach (for informational purposes only).\n🧪 Escalation outline\nReconstitution\n10 mg + 1 ml → 10 000 mcg/ml\nUsual maintenance dose\n1 mg\nStarting dose 0.5 mg\nFrequency\nOnce weekly\nEvening administration (generally better tolerated)\nRoute\nSubcutaneous injection\nAbdomen · Thigh · Upper arm",
+          "title": "Dose-escalation outline"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:19.280Z",
+  "updatedAt": "2026-11-24T20:01:45.462Z",
+  "publishedAt": "2026-11-24T20:01:44.998Z",
+  "image": {
+    "id": 125,
+    "documentId": "h323yccybm70nylgno3vy0ww",
+    "name": "0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e.png",
+        "hash": "large_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e",
+        "mime": "image/png",
+        "name": "large_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+        "path": null,
+        "size": 1790.53,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1790534
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e.png",
+        "hash": "small_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e",
+        "mime": "image/png",
+        "name": "small_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+        "path": null,
+        "size": 506.74,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 506740
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e.png",
+        "hash": "medium_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e",
+        "mime": "image/png",
+        "name": "medium_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+        "path": null,
+        "size": 1066,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1066000
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e.png",
+        "hash": "thumbnail_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e",
+        "mime": "image/png",
+        "name": "thumbnail_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+        "path": null,
+        "size": 60.42,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60424
+      }
+    },
+    "hash": "0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 632.39,
+    "url": "/uploads/0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_15a35d6e9e.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-17T19:20:41.765Z",
+    "updatedAt": "2026-11-17T19:20:41.765Z",
+    "publishedAt": "2026-11-17T19:20:41.766Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 24,
+      "label": "Séquence",
+      "value": "39-mer modifié (résidus Aib, α-Me-Leu, Lys acylée C20 ; amide C-terminal)"
+    },
+    {
+      "id": 25,
+      "label": "Formule moléculaire",
+      "value": "C221H342N46O68"
+    },
+    {
+      "id": 26,
+      "label": "Poids moléculaire",
+      "value": "4731.33 g/mol"
+    },
+    {
+      "id": 27,
+      "label": "N° CAS",
+      "value": "2381089-83-2"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 48,
+      "title": "Modulation de l’appétit",
+      "text": "Atténue les signaux de faim en agissant sur les voies centrales de la satiété."
+    },
+    {
+      "id": 49,
+      "title": "Stabilisation glycémique",
+      "text": "Favorise une réponse insulinique davantage dépendante du glucose."
+    },
+    {
+      "id": 50,
+      "title": "Augmentation de la dépense énergétique",
+      "text": "Peut élever la dépense calorique par l’intermédiaire de la voie du récepteur au glucagon."
+    },
+    {
+      "id": 51,
+      "title": "Oxydation lipidique renforcée",
+      "text": "Stimule la lipolyse et l’utilisation préférentielle des lipides comme substrat énergétique."
+    },
+    {
+      "id": 54,
+      "title": "Synergie des trois récepteurs",
+      "text": "L’engagement simultané de trois voies complémentaires produit des effets métaboliques plus larges que les mono-agonistes."
+    },
+    {
+      "id": 55,
+      "title": "Profil d’action prolongé",
+      "text": "L’administration hebdomadaire est rendue possible par sa demi-vie étendue et son accumulation progressive."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 115,
+      "text": "Via le GLP-1 : activation des neurones POMC/CART (favorisant la satiété), inhibition des voies NPY/AgRP (réduisant la faim) et ralentissement de la vidange gastrique."
+    },
+    {
+      "id": 116,
+      "text": "Via le GIP : amélioration de la sécrétion d’insuline dépendante du glucose et modulation du métabolisme lipidique."
+    },
+    {
+      "id": 117,
+      "text": "Via le glucagon : stimulation de la lipolyse, élévation de la dépense énergétique et promotion de l’oxydation des lipides."
+    },
+    {
+      "id": 118,
+      "text": "Demi-vie plasmatique longue (environ 5 à 6 jours) entraînant une accumulation progressive ; l’état d’équilibre est généralement atteint après 4 à 5 semaines."
+    },
+    {
+      "id": 119,
+      "text": "L’action coordonnée de ces trois voies explique l’efficacité observée supérieure à celle des agonistes mono-récepteurs."
+    }
+  ],
+  "history": [
+    {
+      "id": 24,
+      "year": "2022",
+      "title": "Première étude chez l’humain",
+      "text": "Les données de phase 1 concernant le LY3437943 chez des volontaires sains et des personnes atteintes de diabète de type 2 ont été publiées, confirmant la possibilité d’une administration hebdomadaire."
+    },
+    {
+      "id": 25,
+      "year": "Juin 2023",
+      "title": "Résultats de phase 2",
+      "text": "Un essai de phase 2 publié dans le New England Journal of Medicine a rapporté des réductions de poids allant jusqu’à 24,2 % à 48 semaines avec la dose de 12 mg."
+    },
+    {
+      "id": 26,
+      "year": "2023",
+      "title": "Lancement du programme TRIUMPH",
+      "text": "Eli Lilly a initié le programme de phase 3 TRIUMPH, regroupant plusieurs essais impliquant plus de 5 800 participants."
+    },
+    {
+      "id": 27,
+      "year": "Déc. 2025",
+      "title": "Premiers résultats de phase 3",
+      "text": "L’essai TRIUMPH-4 a rapporté une réduction moyenne du poids de 28,7 % à 68 semaines avec la dose de 12 mg."
+    },
+    {
+      "id": 28,
+      "year": "2026",
+      "title": "Lectures TRIUMPH attendues",
+      "text": "Les résultats de TRIUMPH-2 (diabète de type 2) et de TRIUMPH-3 (maladie cardiovasculaire) sont attendus dans le courant de l’année."
+    }
+  ],
+  "handling": [
+    {
+      "id": 120,
+      "text": "Une titration progressive est systématiquement décrite ; toute augmentation de dose au-delà du schéma prévu ne doit pas être effectuée sans justification claire."
+    },
+    {
+      "id": 121,
+      "text": "Les protocoles de recherche recommandent fréquemment une administration en soirée afin d’améliorer la tolérance."
+    },
+    {
+      "id": 122,
+      "text": "Maintenir une hydratation optimale associée à un apport adéquat en électrolytes (sodium, potassium, magnésium)."
+    },
+    {
+      "id": 123,
+      "text": "Répartir les apports alimentaires sur 4 à 6 repas plus légers au cours de la journée."
+    },
+    {
+      "id": 124,
+      "text": "Prioriser un apport protéique suffisant (1,6 à 2,2 g/kg) afin de contribuer à la préservation de la masse maigre."
+    },
+    {
+      "id": 125,
+      "text": "Tenir un journal détaillé des symptômes, des repas, de l’hydratation et de la qualité du sommeil."
+    }
+  ],
+  "storage": [
+    {
+      "id": 19,
+      "label": "Avant reconstitution (poudre lyophilisée)",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2–8 °C) et à l’abri de la lumière ; de courtes périodes à température ambiante pendant le transport sont généralement tolérées."
+    },
+    {
+      "id": 20,
+      "label": "Après reconstitution",
+      "text": "Après reconstitution, conserver au réfrigérateur (2–8 °C) ; l’utilisation est généralement recommandée dans un délai de 10 semaines, avec une surveillance visuelle plus fréquente à partir de la 8ᵉ semaine."
+    },
+    {
+      "id": 21,
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée, éviter toute agitation vigoureuse et protéger de la chaleur et de la lumière directe."
+    }
+  ],
+  "safety": [
+    {
+      "id": 126,
+      "text": "La grossesse et l’allaitement sont à éviter."
+    },
+    {
+      "id": 127,
+      "text": "Les antécédents personnels ou familiaux de carcinome médullaire de la thyroïde (CMT) ou de néoplasie endocrinienne multiple de type 2 (NEM 2) constituent une contre-indication de classe pour les agonistes des incrétines."
+    },
+    {
+      "id": 128,
+      "text": "Un antécédent de pancréatite, des troubles gastro-intestinaux sévères ou une gastroparésie appellent à la prudence."
+    },
+    {
+      "id": 129,
+      "text": "Les interactions potentielles comprennent un risque accru d’hypoglycémie en association avec l’insuline ou les sulfamides hypoglycémiants ; le ralentissement de la vidange gastrique peut modifier l’absorption d’autres médicaments oraux."
+    },
+    {
+      "id": 130,
+      "text": "Il s’agit d’un composé de recherche non approuvé et non autorisé pour un usage humain."
+    }
+  ],
+  "references": [
+    {
+      "id": 17,
+      "label": "Rétatrutide — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Retatrutide"
+    },
+    {
+      "id": 18,
+      "label": "Recherche PubMed : rétatrutide, obésité",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=retatrutide+obesity"
+    },
+    {
+      "id": 19,
+      "label": "Essais TRIUMPH (rétatrutide) — ClinicalTrials.gov",
+      "href": "https://clinicaltrials.gov/search?term=retatrutide"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 16,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Phase d’adaptation initiale : la réduction de l’appétit s’installe ; des effets digestifs transitoires peuvent apparaître."
+    },
+    {
+      "id": 17,
+      "number": "02",
+      "period": "Semaines 3-5",
+      "text": "Stabilisation : satiété plus constante, niveaux d’énergie plus stables et début de réduction de la masse grasse."
+    },
+    {
+      "id": 18,
+      "number": "03",
+      "period": "Semaines 6+",
+      "text": "Progression optimale : perte de poids plus régulière et meilleure utilisation des réserves lipidiques."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 52,
+      "title": "Électrolytes",
+      "text": "Le soutien en électrolytes (sodium, potassium, magnésium) aide à atténuer la fatigue, les crampes musculaires et les céphalées."
+    },
+    {
+      "id": 53,
+      "title": "Protéines",
+      "text": "Un apport protéique adéquat contribue à préserver la masse maigre pendant un déficit calorique."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 132,
+      "text": "Les nausées constituent l’effet le plus fréquemment rapporté, en particulier en début de protocole ou après une augmentation de dose."
+    },
+    {
+      "id": 133,
+      "text": "Ballonnements, flatulences, satiété précoce et modifications du transit intestinal."
+    },
+    {
+      "id": 134,
+      "text": "Céphalées, fatigue transitoire et fluctuations d’humeur occasionnelles de courte durée."
+    },
+    {
+      "id": 135,
+      "text": "Dans la majorité des observations (environ 80 à 90 %), ces effets s’atténuent en quelques jours à quelques semaines."
+    },
+    {
+      "id": 136,
+      "text": "Effets nécessitant une attention particulière s’ils sont sévères ou persistants : vomissements répétés, douleurs abdominales intenses ou hypoglycémie marquée."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 11,
+      "title": "Schéma d’augmentation de dose",
+      "level": 2,
+      "position": 1,
+      "text": "Approche illustrative d’escalade de dose (à titre purement informatif).\n🧪 Schéma d’escalade\nReconstitution\n10 mg + 1 ml → 10 000 mcg/ml\nDose d’entretien usuelle\n1 mg\nDose de départ 0,5 mg\nFréquence\nUne fois par semaine\nAdministration en soirée (généralement mieux tolérée)\nVoie\nInjection sous-cutanée\nAbdomen · Cuisse · Haut du bras"
+    }
+  ],
+  "sourceInfo": {
+    "id": 6,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/retatrutide",
+    "sourceSlug": "retatrutide",
+    "sourceSku": "RT10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Perte de poids / GLP1",
+    "editorialCategory": "Métabolisme & Composition corporelle",
+    "sourceBadge": null,
+    "sourceStage": "Essais",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 10,
+    "documentId": "arigpb9ytitsc8zk3dhmpt8h",
+    "slug": "metabolisme-composition-corporelle",
+    "label": "Métabolisme & composition corporelle",
+    "icon": "scale",
+    "translations": {
+      "en": {
+        "label": "Metabolism & body composition"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.724Z",
+    "updatedAt": "2026-11-16T17:36:16.724Z",
+    "publishedAt": "2026-11-16T17:36:16.705Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 20,
+      "label": "10 mg",
+      "price": 49.99,
+      "image": {
+        "id": 126,
+        "documentId": "k857jk3nsljjfm0ijlb0uk0n",
+        "name": "0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea.png",
+            "hash": "large_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea",
+            "mime": "image/png",
+            "name": "large_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+            "path": null,
+            "size": 1790.53,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1790534
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea.png",
+            "hash": "small_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea",
+            "mime": "image/png",
+            "name": "small_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+            "path": null,
+            "size": 506.74,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 506740
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea.png",
+            "hash": "medium_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea",
+            "mime": "image/png",
+            "name": "medium_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+            "path": null,
+            "size": 1066,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1066000
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea.png",
+            "hash": "thumbnail_0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea",
+            "mime": "image/png",
+            "name": "thumbnail_0BA6D9C3-A875-45CB-9C8A-9252C6ADB0E3.png",
+            "path": null,
+            "size": 60.42,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60424
+          }
+        },
+        "hash": "0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 632.39,
+        "url": "/uploads/0_BA_6_D9_C3_A875_45_CB_9_C8_A_9252_C6_ADB_0_E3_6c2f234aea.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T19:21:03.046Z",
+        "updatedAt": "2026-11-17T19:21:03.046Z",
+        "publishedAt": "2026-11-17T19:21:03.047Z"
+      }
+    },
+    {
+      "id": 21,
+      "label": "15 mg",
+      "price": 69.99,
+      "image": {
+        "id": 111,
+        "documentId": "mxszozpld48x61u3vup5g3kb",
+        "name": "746F89A5-0E86-4A3C-BB24-78D99EBD7631.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65.png",
+            "hash": "large_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65",
+            "mime": "image/png",
+            "name": "large_746F89A5-0E86-4A3C-BB24-78D99EBD7631.png",
+            "path": null,
+            "size": 1793.72,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1793720
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65.png",
+            "hash": "small_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65",
+            "mime": "image/png",
+            "name": "small_746F89A5-0E86-4A3C-BB24-78D99EBD7631.png",
+            "path": null,
+            "size": 509.63,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 509631
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65.png",
+            "hash": "medium_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65",
+            "mime": "image/png",
+            "name": "medium_746F89A5-0E86-4A3C-BB24-78D99EBD7631.png",
+            "path": null,
+            "size": 1069.79,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1069785
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65.png",
+            "hash": "thumbnail_746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65",
+            "mime": "image/png",
+            "name": "thumbnail_746F89A5-0E86-4A3C-BB24-78D99EBD7631.png",
+            "path": null,
+            "size": 60.95,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60949
+          }
+        },
+        "hash": "746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 627.12,
+        "url": "/uploads/746_F89_A5_0_E86_4_A3_C_BB_24_78_D99_EBD_7631_71efefec65.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T16:39:05.762Z",
+        "updatedAt": "2026-11-17T16:39:05.762Z",
+        "publishedAt": "2026-11-17T16:39:05.763Z"
+      }
+    },
+    {
+      "id": 22,
+      "label": "20 mg",
+      "price": 99.99,
+      "image": {
+        "id": 112,
+        "documentId": "xhfjma0xvxr6jrmtpkhj70un",
+        "name": "A8F089E7-86D3-416C-B81A-FFFC8FBE11B4.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8.png",
+            "hash": "large_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8",
+            "mime": "image/png",
+            "name": "large_A8F089E7-86D3-416C-B81A-FFFC8FBE11B4.png",
+            "path": null,
+            "size": 1777.54,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1777541
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8.png",
+            "hash": "small_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8",
+            "mime": "image/png",
+            "name": "small_A8F089E7-86D3-416C-B81A-FFFC8FBE11B4.png",
+            "path": null,
+            "size": 506.65,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 506649
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8.png",
+            "hash": "medium_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8",
+            "mime": "image/png",
+            "name": "medium_A8F089E7-86D3-416C-B81A-FFFC8FBE11B4.png",
+            "path": null,
+            "size": 1062.57,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1062569
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8.png",
+            "hash": "thumbnail_A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8",
+            "mime": "image/png",
+            "name": "thumbnail_A8F089E7-86D3-416C-B81A-FFFC8FBE11B4.png",
+            "path": null,
+            "size": 60.97,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60972
+          }
+        },
+        "hash": "A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 621.06,
+        "url": "/uploads/A8_F089_E7_86_D3_416_C_B81_A_FFFC_8_FBE_11_B4_29a3efdac8.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T16:40:21.844Z",
+        "updatedAt": "2026-11-17T16:40:21.844Z",
+        "publishedAt": "2026-11-17T16:40:21.845Z"
+      }
+    },
+    {
+      "id": 23,
+      "label": "30 mg",
+      "price": 129.99,
+      "image": {
+        "id": 113,
+        "documentId": "uajs3ss36oh4ul8f584ki0jj",
+        "name": "5F7C6B3E-7AEE-479F-9A12-D476040276CC.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1.png",
+            "hash": "large_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1",
+            "mime": "image/png",
+            "name": "large_5F7C6B3E-7AEE-479F-9A12-D476040276CC.png",
+            "path": null,
+            "size": 1785.09,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1785093
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1.png",
+            "hash": "small_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1",
+            "mime": "image/png",
+            "name": "small_5F7C6B3E-7AEE-479F-9A12-D476040276CC.png",
+            "path": null,
+            "size": 508.4,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 508402
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1.png",
+            "hash": "medium_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1",
+            "mime": "image/png",
+            "name": "medium_5F7C6B3E-7AEE-479F-9A12-D476040276CC.png",
+            "path": null,
+            "size": 1066.84,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1066843
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1.png",
+            "hash": "thumbnail_5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1",
+            "mime": "image/png",
+            "name": "thumbnail_5F7C6B3E-7AEE-479F-9A12-D476040276CC.png",
+            "path": null,
+            "size": 60.85,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60852
+          }
+        },
+        "hash": "5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 626.29,
+        "url": "/uploads/5_F7_C6_B3_E_7_AEE_479_F_9_A12_D476040276_CC_073c6213a1.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T16:41:55.515Z",
+        "updatedAt": "2026-11-17T16:41:55.515Z",
+        "publishedAt": "2026-11-17T16:41:55.515Z"
+      }
+    },
+    {
+      "id": 24,
+      "label": "40 mg",
+      "price": 149.99,
+      "image": {
+        "id": 114,
+        "documentId": "fp3ywpmd79ih479mhpm0myk6",
+        "name": "E5609F1D-4B28-428D-9913-8AE304B634A4.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e.png",
+            "hash": "large_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e",
+            "mime": "image/png",
+            "name": "large_E5609F1D-4B28-428D-9913-8AE304B634A4.png",
+            "path": null,
+            "size": 1764.09,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1764094
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e.png",
+            "hash": "small_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e",
+            "mime": "image/png",
+            "name": "small_E5609F1D-4B28-428D-9913-8AE304B634A4.png",
+            "path": null,
+            "size": 501.59,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 501588
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e.png",
+            "hash": "medium_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e",
+            "mime": "image/png",
+            "name": "medium_E5609F1D-4B28-428D-9913-8AE304B634A4.png",
+            "path": null,
+            "size": 1053.21,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1053213
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e.png",
+            "hash": "thumbnail_E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e",
+            "mime": "image/png",
+            "name": "thumbnail_E5609F1D-4B28-428D-9913-8AE304B634A4.png",
+            "path": null,
+            "size": 60.45,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60448
+          }
+        },
+        "hash": "E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 624.45,
+        "url": "/uploads/E5609_F1_D_4_B28_428_D_9913_8_AE_304_B634_A4_79cebd3d3e.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T16:43:10.841Z",
+        "updatedAt": "2026-11-17T16:43:10.841Z",
+        "publishedAt": "2026-11-17T16:43:10.841Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 6,
+    "cycleLabel": "16 sem.",
+    "cycleWeeks": 16,
+    "pauseWeeks": null,
+    "timing": "Le soir (meilleure tolérance)",
+    "halfLife": "~5 à 6 jours — compatible avec une seule injection hebdomadaire (état d'équilibre après ~4 à 5 semaines)",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n0.5 mg\nUsage courant\nDosage le plus utilisé\n1 mg\nÉlevé\nUtilisateurs expérimentés\n6 mg\nCycle 16 sem.\nTiming Le soir (meilleure tolérance)\nDemi-vie ~5 à 6 jours — compatible avec une seule injection hebdomadaire (état d'équilibre après ~4 à 5 semaines)\nProtocole de titration\n1\nSemaine 1\n1 sem.\n0.5 mg\n2\nSemaines 2-3-4\n3 sem.\n1 mg\n3\nSemaines 5-8\n4 sem.\n2 mg\n4\nSemaines 9-12\n4 sem.\n4 mg\n5\nSemaines 13-16+\n4 sem.\n6 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/retatrutide#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 16,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "0.5 mg",
+        "valueMin": 0.5,
+        "valueMax": 0.5,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 17,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "1 mg",
+        "valueMin": 1,
+        "valueMax": 1,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 18,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "6 mg",
+        "valueMin": 6,
+        "valueMax": 6,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 14,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Semaine 1",
+        "periodUnit": "semaine",
+        "periodStart": 1,
+        "periodEnd": 1,
+        "openEnded": false,
+        "durationLabel": "1 sem.",
+        "durationWeeks": 1,
+        "valueText": "0.5 mg",
+        "valueMin": 0.5,
+        "valueMax": 0.5,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 15,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Semaines 2-3-4",
+        "periodUnit": "semaine",
+        "periodStart": 2,
+        "periodEnd": 4,
+        "openEnded": false,
+        "durationLabel": "3 sem.",
+        "durationWeeks": 3,
+        "valueText": "1 mg",
+        "valueMin": 1,
+        "valueMax": 1,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 16,
+        "step": 3,
+        "position": 3,
+        "periodLabel": "Semaines 5-8",
+        "periodUnit": "semaine",
+        "periodStart": 5,
+        "periodEnd": 8,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 17,
+        "step": 4,
+        "position": 4,
+        "periodLabel": "Semaines 9-12",
+        "periodUnit": "semaine",
+        "periodStart": 9,
+        "periodEnd": 12,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "4 mg",
+        "valueMin": 4,
+        "valueMax": 4,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 18,
+        "step": 5,
+        "position": 5,
+        "periodLabel": "Semaines 13-16+",
+        "periodUnit": "semaine",
+        "periodStart": 13,
+        "periodEnd": 16,
+        "openEnded": true,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "6 mg",
+        "valueMin": 6,
+        "valueMax": 6,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 131,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 9,
+        "title": "Logique d'accumulation",
+        "text": "Le rétatrutide possède une demi-vie longue (~5 à 6 jours). Même sans augmenter les doses, l'effet global augmente naturellement avec le temps. Il est essentiel de progresser lentement, laisser le corps s'adapter et éviter les augmentations rapides."
+      },
+      {
+        "id": 10,
+        "title": "Signes à surveiller",
+        "text": "- Positifs : satiété naturelle, énergie stable, digestion correcte, perte de poids progressive.\n- À ajuster : fatigue importante, vertiges / maux de tête, crampes musculaires, absence totale d'appétit."
+      },
+      {
+        "id": 11,
+        "title": "Règle d'or",
+        "text": "La cohérence quotidienne > l'intensité ponctuelle. On ajuste souvent, mais on ajuste intelligemment, avec des données (poids, tour de taille, faim, énergie) et non des émotions."
+      },
+      {
+        "id": 12,
+        "title": "Échelle d'ajustement suggérée (indicatif)",
+        "text": "- Perte insuffisante / plateau → augmenter de 0,25 à 0,5 mg toutes les 2 à 4 semaines.\n- Perte trop rapide (> 1 %/sem) → diminuer de 0,25 à 0,5 mg ou augmenter les calories.\n- Effets secondaires gênants → diminuer la dose ou pause 1-2 semaines."
+      }
+    ],
+    "extraStats": []
+  }
+}

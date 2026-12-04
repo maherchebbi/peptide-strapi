@@ -1,0 +1,882 @@
+{
+  "id": 33,
+  "documentId": "kehxoctaabjg7natke3g0ig0",
+  "slug": "cagrilintide-am833",
+  "name": "Cagrilintide (AM833)",
+  "description": "Version stabilisée de l'amyline, hormone pancréatique, utilisée pour étudier la satiété et le contrôle de l'appétit.",
+  "short": null,
+  "price": 75,
+  "featured": false,
+  "subtitle": "Analogue de l'amyline (AM833)",
+  "status": null,
+  "intro": "L'amyline est sécrétée par le pancréas au moment des repas. Le Cagrilintide en est un équivalent de synthèse, modifié pour résister plus longtemps dans l'organisme et agir sur une durée plus étendue. Il sert de modèle pour comprendre les signaux de satiété et la manière dont la prise alimentaire est régulée. Sa particularité, par rapport à d'autres molécules métaboliques, est de se concentrer sur cette dimension plutôt que sur la dépense énergétique. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Cagrilintide is a synthetic peptide designed to mimic the action of amylin, a hormone naturally secreted by the pancreas after meals. It plays a key role in regulating satiety and food intake. Developed to replicate and prolong the effects of natural amylin whilst offering greater stability and a longer duration of action, it acts on the mechanisms governing satiety and food intake: faster onset of satiety, prolonged satiety, reduced food cravings and a spontaneous reduction in portion sizes. Unlike other multi-target peptides, it does not affect energy metabolism; its primary role is to modulate the sensation of hunger and eating behaviour.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "Stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "One injection a week, on the same day, either some time before or after a meal",
+        "halfLife": "~7 to 8 days — suitable for a single weekly injection",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [],
+        "titrationPhases": [
+          {
+            "periodLabel": "Weeks 1–4",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 5–8",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 9–12",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 13+",
+            "durationLabel": "4 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: avoid."
+        },
+        {
+          "text": "History of gastroparesis or severe digestive disorder: use with caution (slowed gastric emptying may be exacerbated)."
+        },
+        {
+          "text": "Interactions: increased risk of hypoglycaemia when used in combination with insulin or sulphonylureas."
+        },
+        {
+          "text": "Known hypersensitivity to cagrilintide or to any of the excipients."
+        },
+        {
+          "text": "Experimental amylin analogue: not approved for human use; limited long-term safety data."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Novo Nordisk has announced a Phase 2 trial as monotherapy (approximately 10.8 per cent weight loss at 26 weeks) and a Phase 1 trial in combination with semaglutide.",
+          "title": "Phase 2 results"
+        },
+        {
+          "text": "Phase 1b data published in *The Lancet* confirm an additive effect of the cagrilintide plus semaglutide combination on body weight.",
+          "title": "CagriSema proof of concept"
+        },
+        {
+          "text": "The REDEFINE Phase 3 programme for the CagriSema combination is set to begin in patients with obesity and type 2 diabetes.",
+          "title": "Launch of Phase 3 trials"
+        },
+        {
+          "text": "The REDEFINE 1 trial reports a 22.7 per cent weight loss at 68 weeks, published in the NEJM.",
+          "title": "REDEFINE 1 Results"
+        },
+        {
+          "text": "CagriSema has been submitted to the FDA for weight management on the basis of the REDEFINE 1 and 2 trials.",
+          "title": "FDA regulatory filing"
+        }
+      ],
+      "storage": [
+        {
+          "text": "in the fridge (2–8 °C), away from light; can be kept at room temperature for short periods during transport.",
+          "label": "Before reconstitution (freeze-dried powder)"
+        },
+        {
+          "text": "in the fridge (2–8 °C); should generally be used within ~4 weeks (28 days).",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze, do not shake vigorously, and keep away from heat and direct light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Cagrilintide does not make calories disappear: it helps you manage your hunger and portion sizes more effectively in order to maintain a reasonable calorie deficit."
+        },
+        {
+          "text": "Before adding Cagrilintide, ask yourself: “Is hunger really my main problem?”"
+        },
+        {
+          "text": "It is not a substitute for a balanced diet or a healthy lifestyle."
+        },
+        {
+          "text": "Combined with a balanced diet, physical activity and good-quality sleep: no peptide can replace the basics."
+        },
+        {
+          "text": "Everyone reacts differently: listen to how you feel and make gradual adjustments to achieve lasting results and look after your health."
+        },
+        {
+          "text": "Consistency, patience and a healthy lifestyle remain the cornerstones of any progress."
+        }
+      ],
+      "subtitle": "Amylin analogue (AM833)",
+      "timeline": [
+        {
+          "text": "Mimics the action of amylin: sending signals of satiety to the brain and slowing down gastric emptying.",
+          "period": "After a meal"
+        },
+        {
+          "text": "A more rapid decline in appetite once the meal has begun, and meals that are more filling.",
+          "period": "Short term"
+        },
+        {
+          "text": "Longer-lasting fullness, reduced hunger and a reduction in ‘food noise’ and snacking.",
+          "period": "Between meals"
+        },
+        {
+          "text": "Naturally smaller portions, maintaining a calorie deficit and better adherence to the diet plan.",
+          "period": "Long term"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Amylin analogue, 37 residues (Cys2-Cys7 disulphide bridge, N-terminal acylation at C20)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "4408.9 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Cerebral satiety: Cagrilintide acts on specific receptors in the brain involved in regulating appetite; the brain receives the message more quickly that energy requirements have been met (hypothalamus, the centre that controls hunger)."
+        },
+        {
+          "text": "Gastric emptying: it slows down gastric emptying – that is, the time it takes for the stomach to empty its contents – which prolongs the feeling of fullness between meals and delays the return of hunger."
+        },
+        {
+          "text": "Energy intake: by influencing satiety and gastric emptying, Cagrilintide naturally helps to reduce food intake and makes it easier to maintain a calorie deficit."
+        }
+      ],
+      "synergies": [],
+      "highlights": [
+        {
+          "text": "A more rapid decline in appetite after the start of the meal.",
+          "title": "Faster satiety"
+        },
+        {
+          "text": "Helps you feel fuller for longer between meals.",
+          "title": "Long-lasting satiety"
+        },
+        {
+          "text": "Reduces ‘food noise’ and thoughts about food.",
+          "title": "Fewer cravings"
+        },
+        {
+          "text": "Helps you eat smaller portions naturally.",
+          "title": "Controlled portions"
+        },
+        {
+          "text": "Makes it easier to stick to a consistent eating plan.",
+          "title": "Better grip"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A synthetic peptide designed to mimic the action of amylin. It is described as being studied for its role in satiety mechanisms and the regulation of food intake.",
+      "sideEffects": [
+        {
+          "text": "Slowed gastric emptying, which may lead to digestive discomfort"
+        },
+        {
+          "text": "Symptoms associated with a significant reduction in appetite"
+        },
+        {
+          "text": "Effects to monitor by paying attention to how you feel and gradually adjusting the dose"
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "An analogue of natural amylin, a hormone secreted by the beta cells of the pancreas at the same time as insulin following a meal.\n- Amylin works by sending signals of satiety to the brain and by slowing down gastric emptying.\n- Cagrilintide replicates and prolongs the effects of natural amylin, offering greater stability and a longer duration of action.\n- Main action: acts on the mechanisms governing satiety and appetite control.\n- Faster onset of satiety, prolonged satiety, reduced food cravings, spontaneous reduction in portion sizes, and greater stability between meals.",
+          "title": "What is Cagrilintide?"
+        },
+        {
+          "text": "- Cagrilintide does not affect energy metabolism in the same way as other multi-target peptides.\n- Its main role is to modulate the sensation of hunger and eating behaviour.",
+          "title": "A targeted approach to satiety signals"
+        },
+        {
+          "text": "It is not suitable for everyone and is only relevant in specific circumstances where managing hunger is a real obstacle to achieving one’s goals.\n- May be relevant: significant hunger despite following an appropriate plan.\n- May be relevant: difficulty managing portion sizes (a tendency to eat more than intended).\n- May be relevant: frequent snacking between meals or in the evening.\n- May be relevant: constant thoughts about food throughout the day.\n- May be relevant: difficulty in maintaining a calorie deficit on a consistent basis.\n- Less relevant: diet is already very well controlled.\n- Less relevant: hunger is not the main issue (stress, sleep, activity).\n- Less relevant: fatigue, lack of energy or motivation to prioritise this first.\n- Less relevant: lack of physical activity.\n- Less relevant: the aim is solely to accelerate weight loss (this is not a powerful metabolic tool like Retatrutide).",
+          "title": "Who might benefit from Cagrilintide?"
+        },
+        {
+          "text": "Cagrilintide: an expert in satiety, it acts primarily on feelings of hunger, satiety, portion sizes and the control of cravings. Retatrutide: a comprehensive metabolic approach, acting on appetite and satiety, energy metabolism, glucose management, energy expenditure and multiple metabolic processes.\n- In the majority of cases, Retatrutide alone is sufficient to influence both appetite and metabolism.\n- Cagrilintide becomes relevant when hunger and satiety remain problematic despite a well-structured strategy.",
+          "title": "Cagrilintide vs Retatrutide"
+        },
+        {
+          "text": "Cagrilintide is not a miracle cure. It is a specific tool that may be useful when managing hunger becomes an obstacle to achieving one’s goals.\n- A powerful but specialised tool: it acts primarily on satiety signals and appetite control; it is not a substitute for a coherent nutritional strategy or a healthy lifestyle.\n- The key: a holistic approach (a suitable diet, physical activity, good-quality sleep); the best results come from balance and consistency over the long term.\n- Listen to your body and make adjustments: everyone reacts differently, so gradual adjustment is essential for lasting results.\n- The aim is not to suppress hunger, but to regain control.\n- In conclusion: Cagrilintide can be an excellent ally when hunger and food cravings are the main obstacle; used in a targeted manner and alongside a holistic strategy, it can make a real difference.",
+          "title": "Control begins with feeling full"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:18.298Z",
+  "updatedAt": "2026-11-24T19:52:24.072Z",
+  "publishedAt": "2026-11-24T19:52:23.590Z",
+  "image": {
+    "id": 83,
+    "documentId": "r8jc199s41vw4xfcczwodo9f",
+    "name": "4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6.png",
+        "hash": "large_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6",
+        "mime": "image/png",
+        "name": "large_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+        "path": null,
+        "size": 1769.82,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1769822
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6.png",
+        "hash": "small_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6",
+        "mime": "image/png",
+        "name": "small_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+        "path": null,
+        "size": 503.31,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 503310
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6.png",
+        "hash": "medium_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6",
+        "mime": "image/png",
+        "name": "medium_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+        "path": null,
+        "size": 1056.89,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1056889
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6.png",
+        "hash": "thumbnail_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6",
+        "mime": "image/png",
+        "name": "thumbnail_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+        "path": null,
+        "size": 60.38,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60377
+      }
+    },
+    "hash": "4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 615.38,
+    "url": "/uploads/4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_b8c89db5b6.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:06:26.605Z",
+    "updatedAt": "2026-11-16T22:06:26.605Z",
+    "publishedAt": "2026-11-16T22:06:26.608Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 13,
+      "label": "Séquence",
+      "value": "Analogue d'amyline, 37 résidus (pont disulfure Cys2-Cys7, acylation N-terminale C20)"
+    },
+    {
+      "id": 14,
+      "label": "Formule moléculaire",
+      "value": "C194H312N54O59S2"
+    },
+    {
+      "id": 15,
+      "label": "Poids moléculaire",
+      "value": "4408.9 g/mol"
+    },
+    {
+      "id": 16,
+      "label": "N° CAS",
+      "value": "1415456-99-3"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 21,
+      "title": "Satiété plus rapide",
+      "text": "Baisse plus rapide de l'appétit après le début du repas."
+    },
+    {
+      "id": 22,
+      "title": "Satiété durable",
+      "text": "Prolonge la sensation de satiété entre les repas."
+    },
+    {
+      "id": 23,
+      "title": "Moins d'envies",
+      "text": "Réduit le \"food noise\" et les pensées alimentaires."
+    },
+    {
+      "id": 24,
+      "title": "Portions contrôlées",
+      "text": "Aide à consommer des portions plus petites naturellement."
+    },
+    {
+      "id": 25,
+      "title": "Meilleure adhérence",
+      "text": "Facilite le maintien d'un plan alimentaire cohérent."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 53,
+      "text": "Satiété cérébrale : le Cagrilintide agit sur des récepteurs spécifiques dans le cerveau impliqués dans la régulation de l'appétit ; le cerveau reçoit plus rapidement le message que les besoins énergétiques sont couverts (hypothalamus, centre de contrôle de la faim)."
+    },
+    {
+      "id": 54,
+      "text": "Vidange gastrique : il ralentit la vidange gastrique, c'est-à-dire le temps nécessaire pour que l'estomac se vide de son contenu, ce qui prolonge la satiété entre les repas et retarde le retour de la faim."
+    },
+    {
+      "id": 55,
+      "text": "Apports énergétiques : en agissant sur la satiété et la vidange gastrique, le Cagrilintide contribue naturellement à réduire les apports alimentaires et facilite le maintien d'un déficit calorique."
+    }
+  ],
+  "history": [
+    {
+      "id": 9,
+      "year": "Juin 2020",
+      "title": "Résultats de phase 2",
+      "text": "Novo Nordisk annonce un essai de phase 2 en monothérapie (environ 10,8 % de perte de poids à 26 semaines) et un essai de phase 1 en combinaison avec le sémaglutide."
+    },
+    {
+      "id": 10,
+      "year": "2021",
+      "title": "Preuve de concept CagriSema",
+      "text": "Des données de phase 1b publiées dans The Lancet confirment un effet additif de la combinaison cagrilintide + sémaglutide sur le poids."
+    },
+    {
+      "id": 11,
+      "year": "2022",
+      "title": "Lancement des essais de phase 3",
+      "text": "Le programme de phase 3 REDEFINE de la combinaison CagriSema démarre dans l'obésité et le diabète de type 2."
+    },
+    {
+      "id": 12,
+      "year": "2025",
+      "title": "Résultats REDEFINE 1",
+      "text": "REDEFINE 1 montre 22,7 % de perte de poids à 68 semaines, publié dans le NEJM."
+    },
+    {
+      "id": 13,
+      "year": "Déc. 2025",
+      "title": "Dépôt réglementaire FDA",
+      "text": "CagriSema est soumis à la FDA pour la gestion du poids sur la base des essais REDEFINE 1 et 2."
+    }
+  ],
+  "handling": [
+    {
+      "id": 56,
+      "text": "Le Cagrilintide ne fait pas disparaître les calories : il aide à mieux gérer la faim et les portions pour maintenir un déficit calorique raisonnable."
+    },
+    {
+      "id": 57,
+      "text": "Avant d'ajouter du Cagrilintide, se poser la question : \"Mon problème principal est-il réellement la faim ?\""
+    },
+    {
+      "id": 58,
+      "text": "Ne remplace pas une stratégie nutritionnelle cohérente ni un mode de vie sain."
+    },
+    {
+      "id": 59,
+      "text": "Associer à une alimentation adaptée, une activité physique et un sommeil de qualité : aucun peptide ne remplace les fondamentaux."
+    },
+    {
+      "id": 60,
+      "text": "Chaque individu réagit différemment : écouter ses ressentis et ajuster progressivement pour des résultats durables et préserver sa santé."
+    },
+    {
+      "id": 61,
+      "text": "La constance, la patience et l'hygiène de vie restent les piliers de toute progression."
+    }
+  ],
+  "storage": [
+    {
+      "id": 10,
+      "label": "Avant reconstitution (poudre lyophilisée)",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; tolère de courtes périodes à température ambiante lors du transport."
+    },
+    {
+      "id": 11,
+      "label": "Après reconstitution",
+      "text": "au réfrigérateur (2-8 °C), à utiliser généralement dans les ~4 semaines (28 jours)."
+    },
+    {
+      "id": 12,
+      "label": "Note",
+      "text": "Ne pas congeler, ne pas agiter vigoureusement, éviter chaleur et lumière directe."
+    }
+  ],
+  "safety": [
+    {
+      "id": 62,
+      "text": "Grossesse et allaitement : à éviter."
+    },
+    {
+      "id": 63,
+      "text": "Antécédents de gastroparésie ou de trouble digestif sévère : prudence (le ralentissement de la vidange gastrique peut être majoré)."
+    },
+    {
+      "id": 64,
+      "text": "Interactions : risque d'hypoglycémie accru en association avec l'insuline ou les sulfamides hypoglycémiants."
+    },
+    {
+      "id": 65,
+      "text": "Hypersensibilité connue au cagrilintide ou à un excipient."
+    },
+    {
+      "id": 66,
+      "text": "Analogue d'amyline expérimental : usage humain non approuvé, données de sécurité au long cours limitées."
+    }
+  ],
+  "references": [
+    {
+      "id": 8,
+      "label": "Cagrilintide — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Cagrilintide"
+    },
+    {
+      "id": 9,
+      "label": "Recherche PubMed : cagrilintide, amyline",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=cagrilintide"
+    },
+    {
+      "id": 10,
+      "label": "Essais REDEFINE / CagriSema — ClinicalTrials.gov",
+      "href": "https://clinicaltrials.gov/search?term=cagrilintide+semaglutide"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 4,
+      "number": "01",
+      "period": "Après un repas",
+      "text": "Reproduit l'action de l'amyline : envoi des signaux de satiété au cerveau et ralentissement de la vidange gastrique."
+    },
+    {
+      "id": 5,
+      "number": "02",
+      "period": "Court terme",
+      "text": "Baisse plus rapide de l'appétit après le début du repas et repas plus rassasiants."
+    },
+    {
+      "id": 6,
+      "number": "03",
+      "period": "Entre les repas",
+      "text": "Satiété prolongée, moins de faim et réduction du \"food noise\" et des grignotages."
+    },
+    {
+      "id": 7,
+      "number": "04",
+      "period": "Long terme",
+      "text": "Portions naturellement réduites, maintien d'un déficit calorique et meilleure adhérence au plan alimentaire."
+    }
+  ],
+  "synergies": [],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 68,
+      "text": "Ralentissement de la vidange gastrique pouvant entraîner un inconfort digestif"
+    },
+    {
+      "id": 69,
+      "text": "Sensations liées à une forte réduction de l'appétit"
+    },
+    {
+      "id": 70,
+      "text": "Effets à surveiller par écoute des ressentis et ajustement progressif de la dose"
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 2,
+      "title": "Qu'est-ce que le Cagrilintide ?",
+      "level": 2,
+      "position": 1,
+      "text": "Un analogue de l'amyline naturelle, hormone sécrétée par les cellules bêta du pancréas en même temps que l'insuline après un repas.\n- L'amyline agit en envoyant des signaux de satiété au cerveau et en ralentissant la vidange gastrique.\n- Le Cagrilintide reproduit et prolonge les effets de l'amyline naturelle avec une meilleure stabilité et une durée d'action plus longue.\n- Action principale : agir sur les mécanismes de satiété et de contrôle de la prise alimentaire.\n- Satiété plus rapide, satiété prolongée, diminution des envies alimentaires, réduction spontanée des portions, meilleure stabilité entre les repas."
+    },
+    {
+      "id": 3,
+      "title": "Une action ciblée sur les signaux de satiété",
+      "level": 2,
+      "position": 2,
+      "text": "- Le Cagrilintide n'agit pas sur le métabolisme énergétique comme le font d'autres peptides multi-cibles.\n- Son rôle principal est de moduler la sensation de faim et le comportement alimentaire."
+    },
+    {
+      "id": 4,
+      "title": "À qui le Cagrilintide peut-il être intéressant ?",
+      "level": 2,
+      "position": 3,
+      "text": "Il n'est pas destiné à tout le monde et n'est pertinent que dans un cadre spécifique où la gestion de la faim représente un frein réel à l'atteinte des objectifs.\n- Peut être pertinent : faim importante malgré un protocole adapté.\n- Peut être pertinent : difficulté à gérer les portions (tendance à manger plus que prévu).\n- Peut être pertinent : grignotages fréquents entre les repas ou en soirée.\n- Peut être pertinent : pensées alimentaires omniprésentes au quotidien.\n- Peut être pertinent : difficulté à maintenir un déficit calorique de manière continue.\n- Moins pertinent : alimentation déjà très bien contrôlée.\n- Moins pertinent : la faim n'est pas le problème principal (stress, sommeil, activité).\n- Moins pertinent : fatigue, manque d'énergie ou de motivation à prioriser d'abord.\n- Moins pertinent : manque d'activité physique.\n- Moins pertinent : objectif d'accélérer uniquement la perte de poids (ce n'est pas un outil métabolique puissant comme le Rétatrutide)."
+    },
+    {
+      "id": 5,
+      "title": "Cagrilintide vs Rétatrutide",
+      "level": 2,
+      "position": 4,
+      "text": "Cagrilintide : expert de la satiété, agit principalement sur la sensation de faim, la satiété, les portions alimentaires et le contrôle des envies. Rétatrutide : approche métabolique globale, agit sur l'appétit et la satiété, le métabolisme énergétique, la gestion du glucose, la dépense énergétique et de multiples processus métaboliques.\n- Dans la majorité des cas, le Rétatrutide seul reste suffisant pour agir à la fois sur l'appétit et sur le métabolisme.\n- Le Cagrilintide devient pertinent lorsque la faim et la satiété restent problématiques malgré une stratégie bien structurée."
+    },
+    {
+      "id": 6,
+      "title": "Le contrôle commence par la satiété",
+      "level": 2,
+      "position": 5,
+      "text": "Le Cagrilintide n'est pas une solution miracle. C'est un outil spécifique pouvant être intéressant lorsque la gestion de la faim devient un frein à l'atteinte des objectifs.\n- Un outil puissant mais spécialisé : agit principalement sur les signaux de satiété et le contrôle alimentaire, ne remplace pas une stratégie nutritionnelle cohérente ni un mode de vie sain.\n- La clé : une approche globale (alimentation adaptée, activité physique, sommeil de qualité) ; les meilleurs résultats viennent de l'équilibre et de la cohérence sur le long terme.\n- Écouter son corps et ajuster : chaque individu réagit différemment, l'ajustement progressif est essentiel pour des résultats durables.\n- Le but n'est pas de supprimer la faim, le but est de retrouver le contrôle.\n- En conclusion : le Cagrilintide peut être un excellent allié lorsque la faim et les envies alimentaires constituent le principal obstacle ; utilisé de manière ciblée et accompagné d'une stratégie globale, il peut faire une réelle différence."
+    }
+  ],
+  "sourceInfo": {
+    "id": 3,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cagrilintide",
+    "sourceSlug": "cagrilintide",
+    "sourceSku": "CGL10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Perte de poids / GLP1",
+    "editorialCategory": "Métabolisme & Composition corporelle",
+    "sourceBadge": null,
+    "sourceStage": "Essais",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 10,
+    "documentId": "arigpb9ytitsc8zk3dhmpt8h",
+    "slug": "metabolisme-composition-corporelle",
+    "label": "Métabolisme & composition corporelle",
+    "icon": "scale",
+    "translations": {
+      "en": {
+        "label": "Metabolism & body composition"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.724Z",
+    "updatedAt": "2026-11-16T17:36:16.724Z",
+    "publishedAt": "2026-11-16T17:36:16.705Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 15,
+      "label": "5 mg",
+      "price": 54.99,
+      "image": {
+        "id": 118,
+        "documentId": "imaqj6c1zuhzh1y85nxj2kf9",
+        "name": "4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff.png",
+            "hash": "large_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff",
+            "mime": "image/png",
+            "name": "large_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+            "path": null,
+            "size": 1769.82,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1769822
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff.png",
+            "hash": "small_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff",
+            "mime": "image/png",
+            "name": "small_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+            "path": null,
+            "size": 503.31,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 503310
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff.png",
+            "hash": "medium_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff",
+            "mime": "image/png",
+            "name": "medium_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+            "path": null,
+            "size": 1056.89,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1056889
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff.png",
+            "hash": "thumbnail_4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff",
+            "mime": "image/png",
+            "name": "thumbnail_4EED65C1-9198-49EB-811E-AA75C626C5D4.png",
+            "path": null,
+            "size": 60.38,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60377
+          }
+        },
+        "hash": "4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 615.38,
+        "url": "/uploads/4_EED_65_C1_9198_49_EB_811_E_AA_75_C626_C5_D4_ac54df6eff.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T18:52:19.806Z",
+        "updatedAt": "2026-11-17T18:52:19.806Z",
+        "publishedAt": "2026-11-17T18:52:19.807Z"
+      }
+    },
+    {
+      "id": 16,
+      "label": "10 mg",
+      "price": 74.99,
+      "image": {
+        "id": 119,
+        "documentId": "cp9je28axpo1lcwzclevvsym",
+        "name": "566F1B43-4E02-474E-A683-246502266711.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81.png",
+            "hash": "large_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81",
+            "mime": "image/png",
+            "name": "large_566F1B43-4E02-474E-A683-246502266711.png",
+            "path": null,
+            "size": 1767.65,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1767651
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81.png",
+            "hash": "small_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81",
+            "mime": "image/png",
+            "name": "small_566F1B43-4E02-474E-A683-246502266711.png",
+            "path": null,
+            "size": 504.71,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 504711
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81.png",
+            "hash": "medium_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81",
+            "mime": "image/png",
+            "name": "medium_566F1B43-4E02-474E-A683-246502266711.png",
+            "path": null,
+            "size": 1056.86,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1056860
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81.png",
+            "hash": "thumbnail_566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81",
+            "mime": "image/png",
+            "name": "thumbnail_566F1B43-4E02-474E-A683-246502266711.png",
+            "path": null,
+            "size": 60.63,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60632
+          }
+        },
+        "hash": "566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 632.92,
+        "url": "/uploads/566_F1_B43_4_E02_474_E_A683_246502266711_fd4dffff81.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T18:53:57.502Z",
+        "updatedAt": "2026-11-17T18:53:57.502Z",
+        "publishedAt": "2026-11-17T18:53:57.502Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 3,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "Une injection par semaine, le même jour, à distance ou avant un repas",
+    "halfLife": "~7 à 8 jours — compatible avec une seule injection hebdomadaire",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n0.3 mg\nUsage courant\nDosage le plus utilisé\n0.6–1.2 mg\nÉlevé\nUtilisateurs expérimentés\n2.4 mg\nCycle 12 sem. + 4 pause\nTiming Une injection par semaine, le même jour, à distance ou avant un repas\nDemi-vie ~7 à 8 jours — compatible avec une seule injection hebdomadaire\nProtocole de titration\n1\nSemaines 1-4\n4 sem.\n0.3 mg\n2\nSemaines 5-8\n4 sem.\n0.6 mg\n3\nSemaines 9-12\n4 sem.\n1.2 mg\n4\nSemaines 13+\n4 sem.\n2.4 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cagrilintide#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 7,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "0.3 mg",
+        "valueMin": 0.3,
+        "valueMax": 0.3,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 8,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "0.6–1.2 mg",
+        "valueMin": 0.6,
+        "valueMax": 1.2,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 9,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "2.4 mg",
+        "valueMin": 2.4,
+        "valueMax": 2.4,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 10,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Semaines 1-4",
+        "periodUnit": "semaine",
+        "periodStart": 1,
+        "periodEnd": 4,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "0.3 mg",
+        "valueMin": 0.3,
+        "valueMax": 0.3,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 11,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Semaines 5-8",
+        "periodUnit": "semaine",
+        "periodStart": 5,
+        "periodEnd": 8,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "0.6 mg",
+        "valueMin": 0.6,
+        "valueMax": 0.6,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 12,
+        "step": 3,
+        "position": 3,
+        "periodLabel": "Semaines 9-12",
+        "periodUnit": "semaine",
+        "periodStart": 9,
+        "periodEnd": 12,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "1.2 mg",
+        "valueMin": 1.2,
+        "valueMax": 1.2,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 13,
+        "step": 4,
+        "position": 4,
+        "periodLabel": "Semaines 13+",
+        "periodUnit": "semaine",
+        "periodStart": 13,
+        "periodEnd": 13,
+        "openEnded": true,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "2.4 mg",
+        "valueMin": 2.4,
+        "valueMax": 2.4,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 67,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [],
+    "extraStats": []
+  }
+}

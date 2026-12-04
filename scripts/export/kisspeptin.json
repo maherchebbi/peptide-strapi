@@ -1,0 +1,314 @@
+{
+  "id": 76,
+  "documentId": "p0l075klyh3jh10qz03v8trn",
+  "slug": "kisspeptin",
+  "name": "Kisspeptin",
+  "description": "Kisspeptin-10 (5 mg) : décapeptide de synthèse qui active le récepteur KISS1.",
+  "short": null,
+  "price": 39.99,
+  "featured": false,
+  "subtitle": null,
+  "status": null,
+  "intro": "Le Kisspeptin-10 est une chaîne de dix acides aminés fabriquée par synthèse. Il active le récepteur KISS1 (KISS1R), un acteur de la régulation neuroendocrinienne. Il est vendu en flacon de 5 mg, exclusivement pour la recherche en laboratoire, et ne convient ni à l'usage humain ni à l'usage vétérinaire.",
+  "purityNote": null,
+  "translations": null,
+  "createdAt": "2026-11-16T17:36:26.544Z",
+  "updatedAt": "2026-11-24T19:57:42.240Z",
+  "publishedAt": "2026-11-24T19:57:42.039Z",
+  "image": {
+    "id": 153,
+    "documentId": "puaw9rmlnx0aeqtqsoin1ga1",
+    "name": "CB87316E-0799-412B-B5E3-167546D76B9F.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "large_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "large_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 1782.43,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1782426
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "small_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "small_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 508.25,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 508245
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "medium_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "medium_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 1065.06,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1065060
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "thumbnail_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "thumbnail_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 60.92,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60923
+      }
+    },
+    "hash": "CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 617.98,
+    "url": "/uploads/CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-22T15:42:35.046Z",
+    "updatedAt": "2026-11-22T15:42:35.046Z",
+    "publishedAt": "2026-11-22T15:42:35.047Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 107,
+      "label": "Structure",
+      "value": "Peptide composé de 10 acides aminés."
+    },
+    {
+      "id": 108,
+      "label": "Origine",
+      "value": "Fragment C-terminal biologiquement actif de la kisspeptine."
+    },
+    {
+      "id": 109,
+      "label": "Séquence",
+      "value": "YNWNSFGLRF-NH₂."
+    },
+    {
+      "id": 110,
+      "label": "Masse moléculaire",
+      "value": "Environ 1 302,5 Da."
+    },
+    {
+      "id": 111,
+      "label": "Famille",
+      "value": "Peptides de signalisation neuroendocrine."
+    }
+  ],
+  "highlights": [
+    {
+      "id": 295,
+      "title": "Signalisation KISS1R",
+      "text": "Interaction avec le récepteur de la kisspeptine."
+    },
+    {
+      "id": 296,
+      "title": "Régulation de GnRH",
+      "text": "Étudié pour son implication dans la libération de GnRH."
+    },
+    {
+      "id": 297,
+      "title": "Axe reproductif",
+      "text": "Associé à la régulation de l'axe hypothalamo-hypophyso-gonadique."
+    },
+    {
+      "id": 298,
+      "title": "Libération de LH",
+      "text": "Des études humaines rapportent une stimulation de la sécrétion de LH."
+    },
+    {
+      "id": 299,
+      "title": "Recherche hormonale",
+      "text": "Intérêt scientifique dans l'étude de la fonction reproductive."
+    },
+    {
+      "id": 300,
+      "title": "Neuroendocrinologie",
+      "text": "Modèle d'étude des mécanismes de signalisation hormonale."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 647,
+      "text": "Interaction avec KISS1R — La kisspeptine se lie à son récepteur spécifique."
+    },
+    {
+      "id": 648,
+      "text": "Activation neuronale — Activation des neurones hypothalamiques impliqués dans la signalisation GnRH."
+    },
+    {
+      "id": 649,
+      "text": "Libération de GnRH — Stimulation de la sécrétion de gonadolibérine."
+    },
+    {
+      "id": 650,
+      "text": "Signalisation hypophysaire — La GnRH participe à la régulation de la sécrétion de LH et FSH."
+    },
+    {
+      "id": 651,
+      "text": "Réponse endocrinienne — Ces hormones interviennent dans la régulation de la fonction reproductive."
+    }
+  ],
+  "history": [
+    {
+      "id": 124,
+      "year": "1996 ",
+      "title": "Identification du gène KISS1",
+      "text": "Identification du gène KISS1 dans des recherches sur la suppression des métastases tumorales."
+    },
+    {
+      "id": 125,
+      "year": "2003",
+      "title": "Découverte du rôle de la kisspeptine",
+      "text": "Mise en évidence du rôle majeur de la kisspeptine et de son récepteur dans la régulation de la puberté."
+    },
+    {
+      "id": 126,
+      "year": "2005",
+      "title": "Premières études humaines",
+      "text": "Premières études chez l'être humain démontrant l'influence de la kisspeptine sur la sécrétion de LH."
+    },
+    {
+      "id": 127,
+      "year": "Aujourd'hui",
+      "title": "Recherches scientifiques actuelles",
+      "text": "Poursuite des recherches sur le rôle de la voie Kisspeptin-GnRH dans la régulation neuroendocrinienne et reproductive."
+    }
+  ],
+  "handling": [
+    {
+      "id": 652,
+      "text": "Manipuler dans un environnement de laboratoire adapté."
+    },
+    {
+      "id": 653,
+      "text": "Éviter toute contamination du contenant."
+    },
+    {
+      "id": 654,
+      "text": "Limiter l'exposition à l'humidité."
+    },
+    {
+      "id": 655,
+      "text": "Éviter les manipulations répétées et inutiles."
+    },
+    {
+      "id": 656,
+      "text": "Respecter les indications du fabricant concernant le produit."
+    }
+  ],
+  "storage": [],
+  "safety": [
+    {
+      "id": 657,
+      "text": "Produit destiné à la recherche scientifique uniquement."
+    },
+    {
+      "id": 658,
+      "text": "Ne constitue pas un médicament autorisé pour un usage personnel."
+    },
+    {
+      "id": 659,
+      "text": "Les données de sécurité à long terme restent insuffisantes."
+    },
+    {
+      "id": 660,
+      "text": "Les effets endocriniens doivent être interprétés dans un contexte de recherche contrôlé."
+    },
+    {
+      "id": 661,
+      "text": "Ne pas utiliser comme produit d'automédication."
+    }
+  ],
+  "references": [],
+  "timeline": [],
+  "synergies": [
+    {
+      "id": 301,
+      "title": "GnRH",
+      "text": "Relation physiologique directe dans la régulation de l'axe reproductif."
+    },
+    {
+      "id": 302,
+      "title": "LH",
+      "text": "Hormone hypophysaire dont la sécrétion est influencée par la voie kisspeptine-GnRH."
+    },
+    {
+      "id": 303,
+      "title": "FSH",
+      "text": "Hormone impliquée dans la fonction reproductive et étudiée dans le même axe endocrinien."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 662,
+      "text": "Données limitées : Profil de sécurité à long terme insuffisamment caractérisé."
+    },
+    {
+      "id": 663,
+      "text": "Effets hormonaux : Modifications de la sécrétion de LH et FSH observées dans des études expérimentales."
+    },
+    {
+      "id": 664,
+      "text": "Désensibilisation : Une diminution de la réponse hormonale peut survenir dans certains contextes d'exposition répétée."
+    },
+    {
+      "id": 665,
+      "text": "Incertitude clinique : Les conséquences d'une utilisation non encadrée ne sont pas établies."
+    }
+  ],
+  "extraSections": [],
+  "sourceInfo": {
+    "id": 31,
+    "sourceName": "The Emerging Therapeutic Potential of Kisspeptin and Neurokinin B",
+    "sourceUrl": "https://academic.oup.com/edrv/article/45/1/30/7226658?utm_source=chatgpt.com",
+    "sourceSlug": null,
+    "sourceSku": null,
+    "scrapedAt": null,
+    "shopCategory": null,
+    "editorialCategory": null,
+    "sourceBadge": null,
+    "sourceStage": null,
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": null,
+    "rightsNote": null
+  },
+  "dosage": null,
+  "category": {
+    "id": 17,
+    "documentId": "zmufim7sxmsa10lt7fpid9rd",
+    "slug": "sante-sexuelle",
+    "label": "Santé sexuelle",
+    "icon": "heart",
+    "translations": {
+      "en": {
+        "label": "Sexual health"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.843Z",
+    "updatedAt": "2026-11-16T17:36:16.843Z",
+    "publishedAt": "2026-11-16T17:36:16.839Z",
+    "parent": null
+  }
+}

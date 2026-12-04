@@ -1,0 +1,791 @@
+{
+  "id": 60,
+  "documentId": "c010tb3qavj94ih8xyrrlxu2",
+  "slug": "semax",
+  "name": "Semax",
+  "description": "Peptide synthétique dérivé du fragment ACTH(4-10), exploré pour ses effets sur les fonctions cognitives, la résilience au stress et la neuroprotection.",
+  "short": null,
+  "price": 39.99,
+  "featured": true,
+  "subtitle": "ACTH (4-10)",
+  "status": null,
+  "intro": "Le Semax est un analogue stabilisé du fragment 4-10 de l’ACTH, conçu en laboratoire. Il est utilisé en neuropharmacologie pour étudier les mécanismes de la cognition et de la réponse au stress. Les publications décrivent une modulation des systèmes dopaminergique et sérotoninergique, une stimulation du BDNF ainsi que des propriétés neuroprotectrices. Strictement réservé à la recherche expérimentale.",
+  "purityNote": "La pureté mesurée par HPLC indique la proportion du peptide d’intérêt par rapport aux impuretés éventuelles. Elle ne correspond pas à la teneur nette : la masse totale du flacon intègre également des sels et des contre-ions (acétate, TFA). Cette nuance est indispensable pour calculer avec précision la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Semax is a stabilised synthetic analogue of the ACTH(4-10) fragment developed for neuropharmacological research. It is investigated for its influence on cognitive processes and stress resilience. Published data describe modulation of dopaminergic and serotonergic systems, elevation of BDNF and neuroprotective actions. Strictly for laboratory research use.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "Stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "Preferably in the morning (SC once a day); intranasally 1 to 3 times a day as required",
+        "halfLife": "Plasma half-life of a few minutes; the Pro-Gly-Pro extension slows its breakdown and the central effects persist for several hours (8 to 24 hours when administered subcutaneously, 2 to 6 hours when administered intranasally).",
+        "cycleLabel": "8 weeks + 2 breaks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "- Start with 300 mcg to assess sensitivity, then adjust according to the effects experienced.\n- Subcutaneous: 300 to 600 mcg, once daily, preferably in the morning.\n- Intranasal: 300 to 600 mcg per dose, 1 to 3 times daily as required.\n- SC: strong and long-lasting effects (8 to 24 hours); intranasal: rapid but shorter-lasting effects (2 to 6 hours).\n- Regular use and sensible cycles (periods of use followed by breaks) to maximise effectiveness.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Getting started",
+            "durationLabel": "1 week"
+          },
+          {
+            "periodLabel": "Optimisation",
+            "durationLabel": "3 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding should be avoided as a precaution in the absence of human data."
+        },
+        {
+          "text": "Unstabilised severe psychiatric disorders warrant caution (dopamine/serotonin modulation); medical advice is required."
+        },
+        {
+          "text": "History of seizures or epilepsy calls for careful evaluation."
+        },
+        {
+          "text": "Concomitant use with psychotropic or dopaminergic agents should be discussed with a healthcare professional."
+        },
+        {
+          "text": "Known hypersensitivity to the compound; use in children is not recommended. The peptide has not been approved by the FDA or EMA."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "The classic Russian nootropic pairing: Semax supports focus and neuroprotection while Selank addresses anxiety and emotional stability.\nSemax: attention, memory, neuroprotection (BDNF)\nSelank: anxiolytic action, mood stability, non-sedating profile\nRationale: Semax enhances attentional processes and plasticity while Selank moderates anxiety, together producing a “calm yet focused” state often sought during periods of high mental demand.\nAdministration may be subcutaneous or intranasal — dosages must be clearly distinguished according to the chosen route.\nSubjective responses vary; introducing the two compounds sequentially helps isolate individual effects.",
+          "title": "Cognition & nervous-system balance"
+        }
+      ],
+      "history": [
+        {
+          "text": "The peptide was first synthesised at the Institute of Molecular Genetics of the Russian Academy of Sciences as a stabilised analogue of the ACTH(4-10) fragment devoid of hormonal activity.",
+          "title": "Initial synthesis in Moscow"
+        },
+        {
+          "text": "Teams led by Nikolai Myasoedov and Isaak Ashmarin introduced a Pro-Gly-Pro extension that confers resistance to peptidases and enables the molecule to cross the blood-brain barrier.",
+          "title": "Neuropeptide design"
+        },
+        {
+          "text": "Semax received marketing authorisation from the Russian Ministry of Health, notably for use in ischaemic stroke and cognitive disorders.",
+          "title": "Registration in Russia"
+        },
+        {
+          "text": "On 7 December 2011 the Russian government included Semax on the official list of vital and essential medicines.",
+          "title": "Essential-medicines list"
+        },
+        {
+          "text": "Although still lacking FDA or EMA approval, the compound continues to be used clinically in Russia and the CIS and is supplied elsewhere strictly as a research material.",
+          "title": "Status outside Russia"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the lyophilised powder refrigerated (2–8 °C), protected from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "After reconstitution keep refrigerated (2–8 °C) and use within approximately 28 days (subcutaneous or nasal preparation).",
+          "label": "After reconstitution (SC or nasal spray)"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution and protect it from light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Consistency and patience are essential; observed effects tend to build progressively over time."
+        },
+        {
+          "text": "Combine with a supportive lifestyle that includes adequate sleep, balanced nutrition, physical activity and deliberate stress management."
+        },
+        {
+          "text": "Maintain good hydration throughout the day."
+        },
+        {
+          "text": "Keep a subjective log of experienced effects to allow dose adjustment if required."
+        },
+        {
+          "text": "Protocols commonly recommend beginning at 300 mcg in order to evaluate individual sensitivity."
+        },
+        {
+          "text": "The information provided does not replace medical advice; consult a healthcare professional if in doubt."
+        }
+      ],
+      "subtitle": "ACTH (4–10)",
+      "timeline": [
+        {
+          "text": "Onset of action after subcutaneous administration; effects lasting 8–24 hours with stable intensity.",
+          "period": "SC: 30 to 90 minutes"
+        },
+        {
+          "text": "Onset via the intranasal route; effects lasting 2–6 hours — shorter duration but rapid onset.",
+          "period": "Intranasal: 5 to 20 minutes"
+        },
+        {
+          "text": "Cognitive and stress-resilience effects are generally perceived in the days following initiation.",
+          "period": "In the days following the start of use"
+        },
+        {
+          "text": "Regular, consistent use is key to progressive optimisation of clarity, memory and overall cognitive performance.",
+          "period": "Regular and consistent use"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Met-Glu-His-Phe-Pro-Gly-Pro (MEHFPGP)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "813.9 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Neurochemical modulation increases the release of dopamine and serotonin, supporting mood, motivation and mental clarity."
+        },
+        {
+          "text": "Stimulation of BDNF elevates brain-derived neurotrophic factor, a key mediator of neuronal growth and synaptic plasticity."
+        },
+        {
+          "text": "Improvement of cerebral blood flow optimises oxygenation and perfusion of brain tissue."
+        },
+        {
+          "text": "Promotion of neural plasticity favours neuronal growth and more efficient synaptic communication."
+        },
+        {
+          "text": "Enhanced stress resilience helps the brain better withstand anxiety, mental fatigue and prolonged demand."
+        },
+        {
+          "text": "The molecule crosses the blood-brain barrier and exerts direct effects on several neuromodulatory systems."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Quality sleep is fundamental to maximising the observed effects of Semax."
+        },
+        {
+          "text": "Regular physical exercise further elevates BDNF and supports overall brain health."
+        },
+        {
+          "text": "A nutrient-dense diet supplies the substrates required for neurotransmitter synthesis."
+        },
+        {
+          "text": "Stress-management practices (meditation, breathing techniques, cardiac coherence) complement the peptide’s actions."
+        },
+        {
+          "text": "Ongoing mental stimulation through reading, learning and novel challenges reinforces cognitive gains."
+        },
+        {
+          "text": "Adequate hydration is essential for optimal brain performance."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Supports sustained focus and attentional performance.",
+          "title": "Concentration"
+        },
+        {
+          "text": "Assists memory processes and information retention.",
+          "title": "Memory support"
+        },
+        {
+          "text": "Contributes to neuronal protection and long-term brain health.",
+          "title": "Neuroprotection"
+        },
+        {
+          "text": "Facilitates clearer, faster and more efficient thinking.",
+          "title": "Mental clarity"
+        },
+        {
+          "text": "Strengthens mental resilience and improves stress management.",
+          "title": "Stress resilience"
+        },
+        {
+          "text": "Optimises overall cognitive capacity for everyday demands.",
+          "title": "Cognitive performance"
+        }
+      ],
+      "purityNote": "HPLC purity quantifies residual impurities and must be distinguished from net peptide content. Counter-ions and residual salts (acetate, TFA) form part of the total vial mass and must be taken into account when calculating the true concentration after reconstitution.",
+      "description": "Synthetic peptide derived from ACTH(4-10), investigated for its effects on cognitive function, stress resilience and selected neurobiological mechanisms.",
+      "sideEffects": [
+        {
+          "text": "Intranasal administration (the most common route) may produce local nasal irritation or dryness."
+        },
+        {
+          "text": "Mild headaches have been reported in some observations."
+        },
+        {
+          "text": "Rare transient fluctuations in blood pressure or short-lived irritability have been described."
+        },
+        {
+          "text": "Local injection-site reactions (redness, mild discomfort) can occur with the subcutaneous route."
+        },
+        {
+          "text": "Overall tolerability appears favourable at the doses examined, although human data remain limited."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "- Nootropic peptide: synthetic derivative of ACTH(4-10) developed to support brain function and cognitive performance.\n- Neurological action: crosses the blood-brain barrier and interacts with several neuromodulatory systems.\n- Neurochemical support: modulates release of dopamine, serotonin and endorphins (mood, motivation, clarity).\n- Neuroprotection: helps shield neurons from oxidative stress and related damage.\n- Cognitive enhancement: supports memory, learning, concentration and processing speed.",
+          "title": "What is Semax?"
+        },
+        {
+          "text": "- Students and learners: memory, concentration and learning capacity.\n- Professionals and entrepreneurs: productivity, decision-making and mental clarity.\n- Athletes and biohackers: focus, motivation and mental resilience.\n- Older adults and longevity contexts: brain health and maintenance of cognitive function.\n- Travel and jet-lag situations: reduction of fatigue associated with circadian disruption.",
+          "title": "Populations and research contexts"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:25.716Z",
+  "updatedAt": "2026-11-24T20:02:45.593Z",
+  "publishedAt": "2026-11-24T20:02:44.899Z",
+  "image": {
+    "id": 73,
+    "documentId": "tj9wnzc8iu8ead4mj66k8l6l",
+    "name": "1a3a71da-03bc-4f5e-9c39-46fc6c902c68.jpeg",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d.jpeg",
+        "hash": "large_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d",
+        "mime": "image/jpeg",
+        "name": "large_1a3a71da-03bc-4f5e-9c39-46fc6c902c68.jpeg",
+        "path": null,
+        "size": 166.57,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 166566
+      },
+      "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d.jpeg",
+        "hash": "small_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d",
+        "mime": "image/jpeg",
+        "name": "small_1a3a71da-03bc-4f5e-9c39-46fc6c902c68.jpeg",
+        "path": null,
+        "size": 59.43,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 59427
+      },
+      "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d.jpeg",
+        "hash": "medium_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d",
+        "mime": "image/jpeg",
+        "name": "medium_1a3a71da-03bc-4f5e-9c39-46fc6c902c68.jpeg",
+        "path": null,
+        "size": 108.96,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 108963
+      },
+      "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d.jpeg",
+        "hash": "thumbnail_1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d",
+        "mime": "image/jpeg",
+        "name": "thumbnail_1a3a71da-03bc-4f5e-9c39-46fc6c902c68.jpeg",
+        "path": null,
+        "size": 10.1,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 10104
+      }
+    },
+    "hash": "1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d",
+    "ext": ".jpeg",
+    "mime": "image/jpeg",
+    "size": 214.19,
+    "url": "/uploads/1a3a71da_03bc_4f5e_9c39_46fc6c902c68_d3ca80975d.jpeg",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:22:44.844Z",
+    "updatedAt": "2026-11-16T21:22:44.844Z",
+    "publishedAt": "2026-11-16T21:22:44.844Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "Met-Glu-His-Phe-Pro-Gly-Pro (MEHFPGP)"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C37H51N9O10S"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "813.9 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "80714-61-0"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Concentration",
+      "text": "Soutient un focus soutenu et les performances attentionnelles."
+    },
+    {
+      "title": "Soutien de la mémoire",
+      "text": "Assiste les processus mnésiques et la rétention d’informations."
+    },
+    {
+      "title": "Neuroprotection",
+      "text": "Contribue à la protection neuronale et à la santé cérébrale à long terme."
+    },
+    {
+      "title": "Clarté mentale",
+      "text": "Facilite une pensée plus claire, plus rapide et plus efficace."
+    },
+    {
+      "title": "Résilience au stress",
+      "text": "Renforce la résilience mentale et améliore la gestion du stress."
+    },
+    {
+      "title": "Performance cognitive",
+      "text": "Optimise les capacités cognitives globales face aux exigences quotidiennes."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "La modulation neurochimique augmente la libération de dopamine et de sérotonine, soutenant l’humeur, la motivation et la clarté mentale."
+    },
+    {
+      "text": "La stimulation du BDNF élève le facteur neurotrophique dérivé du cerveau, médiateur clé de la croissance neuronale et de la plasticité synaptique."
+    },
+    {
+      "text": "L’amélioration du débit sanguin cérébral optimise l’oxygénation et la perfusion du tissu cérébral."
+    },
+    {
+      "text": "La promotion de la plasticité neuronale favorise la croissance des neurones et une communication synaptique plus efficace."
+    },
+    {
+      "text": "Le renforcement de la résilience au stress aide le cerveau à mieux résister à l’anxiété, à la fatigue mentale et aux demandes prolongées."
+    },
+    {
+      "text": "La molécule franchit la barrière hémato-encéphalique et exerce des effets directs sur plusieurs systèmes neuromodulateurs."
+    }
+  ],
+  "history": [
+    {
+      "year": "1982",
+      "title": "Synthèse initiale à Moscou",
+      "text": "Le peptide a été synthétisé pour la première fois à l’Institut de génétique moléculaire de l’Académie des sciences de Russie comme analogue stabilisé du fragment ACTH(4-10) dépourvu d’activité hormonale."
+    },
+    {
+      "year": "Années 1980",
+      "title": "Conception neuropeptidique",
+      "text": "Les équipes dirigées par Nikolaï Miassoïedov et Isaak Achmarine ont introduit une extension Pro-Gly-Pro conférant une résistance aux peptidases et permettant à la molécule de franchir la barrière hémato-encéphalique."
+    },
+    {
+      "year": "1994",
+      "title": "Enregistrement en Russie",
+      "text": "Le Semax a reçu une autorisation de mise sur le marché du ministère russe de la Santé, notamment pour l’AVC ischémique et les troubles cognitifs."
+    },
+    {
+      "year": "2011",
+      "title": "Liste des médicaments essentiels",
+      "text": "Le 7 décembre 2011, le gouvernement russe a inscrit le Semax sur la liste officielle des médicaments vitaux et essentiels."
+    },
+    {
+      "year": "Années 2020",
+      "title": "Statut hors Russie",
+      "text": "Bien qu’il n’ait toujours pas reçu d’approbation FDA ou EMA, le composé continue d’être utilisé cliniquement en Russie et dans la CEI et est fourni ailleurs strictement comme matériel de recherche."
+    }
+  ],
+  "handling": [
+    {
+      "text": "La régularité et la patience sont essentielles ; les effets observés tendent à s’installer de façon progressive."
+    },
+    {
+      "text": "Associer à un mode de vie favorable comprenant un sommeil adéquat, une nutrition équilibrée, une activité physique et une gestion délibérée du stress."
+    },
+    {
+      "text": "Maintenir une bonne hydratation tout au long de la journée."
+    },
+    {
+      "text": "Tenir un journal subjectif des effets ressentis afin de permettre un éventuel ajustement de la dose."
+    },
+    {
+      "text": "Les protocoles recommandent généralement de débuter à 300 mcg afin d’évaluer la sensibilité individuelle."
+    },
+    {
+      "text": "Les informations fournies ne se substituent pas à un avis médical ; consultez un professionnel de santé en cas de doute."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Avant reconstitution",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2–8 °C), à l’abri de la lumière et de l’humidité."
+    },
+    {
+      "label": "Après reconstitution (SC ou spray nasal)",
+      "text": "Après reconstitution, conserver au réfrigérateur (2–8 °C) et utiliser dans un délai d’environ 28 jours."
+    },
+    {
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée et la protéger de la lumière."
+    }
+  ],
+  "safety": [
+    {
+      "text": "La grossesse et l’allaitement sont à éviter par précaution en l’absence de données humaines."
+    },
+    {
+      "text": "Les troubles psychiatriques sévères non stabilisés appellent à la prudence (modulation dopamine/sérotonine) ; un avis médical est requis."
+    },
+    {
+      "text": "Un antécédent de convulsions ou d’épilepsie justifie une évaluation attentive."
+    },
+    {
+      "text": "L’association avec des médicaments psychotropes ou dopaminergiques doit être discutée avec un professionnel de santé."
+    },
+    {
+      "text": "Hypersensibilité connue au composé ; usage déconseillé chez l’enfant. Le peptide n’a pas été approuvé par la FDA ni par l’EMA."
+    }
+  ],
+  "references": [
+    {
+      "label": "Semax — recherche PubMed",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=semax"
+    },
+    {
+      "label": "Semax — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Semax"
+    },
+    {
+      "label": "Recherche PubMed : semax cognitive BDNF",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=semax+cognitive+BDNF"
+    }
+  ],
+  "timeline": [
+    {
+      "number": "01",
+      "period": "SC : 30 à 90 minutes",
+      "text": "Début d’action après administration sous-cutanée ; effets d’une durée de 8 à 24 heures avec une intensité stable."
+    },
+    {
+      "number": "02",
+      "period": "Intranasal : 5 à 20 minutes",
+      "text": "Début d’action par voie intranasale ; effets d’une durée de 2 à 6 heures — plus courts mais d’apparition rapide."
+    },
+    {
+      "number": "03",
+      "period": "Les jours suivant le début de l’utilisation",
+      "text": "Les effets sur la cognition et la résilience au stress sont généralement perceptibles dans les jours qui suivent l’initiation."
+    },
+    {
+      "number": "04",
+      "period": "Usage régulier et cohérent",
+      "text": "Un usage régulier et cohérent est la clé d’une optimisation progressive de la clarté, de la mémoire et de la performance cognitive globale."
+    }
+  ],
+  "synergies": [
+    {
+      "title": "Sommeil de qualité",
+      "text": "Un sommeil de qualité est fondamental pour maximiser les effets observés du Semax."
+    },
+    {
+      "title": "Exercice régulier",
+      "text": "L’activité physique régulière élève davantage le BDNF et soutient la santé cérébrale globale."
+    },
+    {
+      "title": "Alimentation saine",
+      "text": "Une alimentation riche en nutriments fournit les substrats nécessaires à la synthèse des neurotransmetteurs."
+    },
+    {
+      "title": "Gestion du stress",
+      "text": "Les pratiques de gestion du stress (méditation, techniques respiratoires, cohérence cardiaque) complètent les actions du peptide."
+    },
+    {
+      "title": "Stimulation mentale",
+      "text": "Une stimulation mentale continue par la lecture, l’apprentissage et de nouveaux défis renforce les gains cognitifs."
+    },
+    {
+      "title": "Hydratation",
+      "text": "Une hydratation adéquate est essentielle à une performance cérébrale optimale."
+    }
+  ],
+  "stacks": [
+    {
+      "title": "Cognition & équilibre nerveux",
+      "text": "Le duo nootropique russe classique : Semax soutient le focus et la neuroprotection, tandis que Selank adresse l’anxiété et la stabilité émotionnelle.\nSemax : attention, mémoire, neuroprotection (BDNF)\nSelank : action anxiolytique, stabilité de l’humeur, profil non sédatif\nLogique : Semax renforce les processus attentionnels et la plasticité tandis que Selank tempère l’anxiété ; ensemble ils produisent un état « calme et concentré » souvent recherché en période de forte charge mentale.\nL’administration peut être sous-cutanée ou intranasale — les dosages doivent être clairement distingués selon la voie choisie.\nLes réponses subjectives varient ; introduire les deux composés de façon séquentielle aide à isoler les effets individuels."
+    }
+  ],
+  "sideEffects": [
+    {
+      "text": "L’administration intranasale (voie la plus courante) peut produire une irritation ou une sécheresse locale des fosses nasales."
+    },
+    {
+      "text": "Des céphalées légères ont été rapportées dans certaines observations."
+    },
+    {
+      "text": "De rares fluctuations transitoires de la pression artérielle ou une irritabilité de courte durée ont été décrites."
+    },
+    {
+      "text": "Des réactions locales au point d’injection (rougeur, inconfort léger) peuvent survenir avec la voie sous-cutanée."
+    },
+    {
+      "text": "La tolérance globale apparaît favorable aux doses examinées, bien que les données humaines restent limitées."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Qu’est-ce que le Semax ?",
+      "level": 2,
+      "position": 1,
+      "text": "- Peptide nootropique : dérivé synthétique de l’ACTH(4-10) développé pour soutenir la fonction cérébrale et la performance cognitive.\n- Action neurologique : franchit la barrière hémato-encéphalique et interagit avec plusieurs systèmes neuromodulateurs.\n- Soutien neurochimique : module la libération de dopamine, de sérotonine et d’endorphines (humeur, motivation, clarté).\n- Neuroprotection : aide à protéger les neurones contre le stress oxydatif et les dommages associés.\n- Amélioration cognitive : soutient la mémoire, l’apprentissage, la concentration et la vitesse de traitement."
+    },
+    {
+      "title": "Populations et contextes de recherche",
+      "level": 2,
+      "position": 2,
+      "text": "- Étudiants et apprenants : mémoire, concentration et capacités d’apprentissage.\n- Professionnels et entrepreneurs : productivité, prise de décision et clarté mentale.\n- Athlètes et biohackers : focus, motivation et résilience mentale.\n- Seniors et contextes de longévité : santé cérébrale et maintien des fonctions cognitives.\n- Situations de voyage et de décalage horaire : réduction de la fatigue associée à la perturbation circadienne."
+    }
+  ],
+  "sourceInfo": {
+    "id": 30,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/semax",
+    "sourceSlug": "semax",
+    "sourceSku": "XA10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Cerveau & Cognition",
+    "editorialCategory": "Cognition & Neuro",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 18,
+    "documentId": "psjw9jog1lsc8vrt0ls3zqvd",
+    "slug": "cognition-neuro",
+    "label": "Cognition & neuro",
+    "icon": "brain",
+    "translations": {
+      "en": {
+        "label": "Cognition & neuroscience"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.858Z",
+    "updatedAt": "2026-11-16T17:36:16.858Z",
+    "publishedAt": "2026-11-16T17:36:16.853Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 48,
+      "label": "10 ml ",
+      "price": 39.99,
+      "image": {
+        "id": 144,
+        "documentId": "qcei8tqmdm3zu1jbyv9exy9v",
+        "name": "semax-10.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_semax_10_adde50a72e.jpeg",
+            "hash": "large_semax_10_adde50a72e",
+            "mime": "image/jpeg",
+            "name": "large_semax-10.jpeg",
+            "path": null,
+            "size": 177.95,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 177948
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_semax_10_adde50a72e.jpeg",
+            "hash": "small_semax_10_adde50a72e",
+            "mime": "image/jpeg",
+            "name": "small_semax-10.jpeg",
+            "path": null,
+            "size": 62.55,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 62552
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_semax_10_adde50a72e.jpeg",
+            "hash": "medium_semax_10_adde50a72e",
+            "mime": "image/jpeg",
+            "name": "medium_semax-10.jpeg",
+            "path": null,
+            "size": 117.24,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 117237
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_semax_10_adde50a72e.jpeg",
+            "hash": "thumbnail_semax_10_adde50a72e",
+            "mime": "image/jpeg",
+            "name": "thumbnail_semax-10.jpeg",
+            "path": null,
+            "size": 10.09,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 10091
+          }
+        },
+        "hash": "semax_10_adde50a72e",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 231.33,
+        "url": "/uploads/semax_10_adde50a72e.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:12:09.856Z",
+        "updatedAt": "2026-11-18T13:12:09.856Z",
+        "publishedAt": "2026-11-18T13:12:09.857Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 30,
+    "cycleLabel": "8 sem. + 2 pause",
+    "cycleWeeks": 8,
+    "pauseWeeks": 2,
+    "timing": "Le matin de préférence (SC 1 fois/jour) ; intranasal 1 à 3 fois/jour selon les besoins",
+    "halfLife": "Demi-vie plasmatique de quelques minutes ; l'extension Pro-Gly-Pro ralentit sa dégradation et les effets centraux persistent plusieurs heures (8 à 24 h en SC, 2 à 6 h en intranasal).",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n300 mcg\nUsage courant\nDosage le plus utilisé\n300–600 mcg\nÉlevé\nUtilisateurs expérimentés\n800 mcg\nCycle 8 sem. + 2 pause\nTiming Le matin de préférence (SC 1 fois/jour) ; intranasal 1 à 3 fois/jour selon les besoins\nDemi-vie Demi-vie plasmatique de quelques minutes ; l'extension Pro-Gly-Pro ralentit sa dégradation et les effets centraux persistent plusieurs heures (8 à 24 h en SC, 2 à 6 h en intranasal).\nProtocole de titration\n1\nDémarrage\n1 sem.\n300 mcg\n2\nOptimisation\n3 sem.\n600 mcg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/semax#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 88,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "300 mcg",
+        "valueMin": 300,
+        "valueMax": 300,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 89,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "300–600 mcg",
+        "valueMin": 300,
+        "valueMax": 600,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 90,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "800 mcg",
+        "valueMin": 800,
+        "valueMax": 800,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 43,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Démarrage",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "1 sem.",
+        "durationWeeks": 1,
+        "valueText": "300 mcg",
+        "valueMin": 300,
+        "valueMax": 300,
+        "unit": "mcg",
+        "description": null
+      },
+      {
+        "id": 44,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Optimisation",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "3 sem.",
+        "durationWeeks": 3,
+        "valueText": "600 mcg",
+        "valueMin": 600,
+        "valueMax": 600,
+        "unit": "mcg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 641,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 48,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Débuter à 300 mcg pour évaluer la sensibilité, puis ajuster selon les effets ressentis.\n- Sous-cutané : 300 à 600 mcg, 1 fois par jour, le matin de préférence.\n- Intranasal : 300 à 600 mcg par prise, 1 à 3 fois par jour selon les besoins.\n- SC : effets élevés et durables (8 à 24 h) ; intranasal : effets rapides mais plus courts (2 à 6 h).\n- Usage régulier et cycles intelligents (périodes d'utilisation / pause) pour maximiser l'efficacité."
+      }
+    ],
+    "extraStats": []
+  }
+}

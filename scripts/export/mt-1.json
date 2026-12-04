@@ -1,0 +1,725 @@
+{
+  "id": 53,
+  "documentId": "bdyk18eqzs5wpnx91f4hm4jl",
+  "slug": "mt-1",
+  "name": "MT-1 (Melanotan 1 / MT1)",
+  "description": "Molécule apparentée à l'α-MSH, utilisée pour observer la formation de la mélanine et la pigmentation.",
+  "short": null,
+  "price": 45,
+  "featured": false,
+  "subtitle": "Melanotan 1 / MT1",
+  "status": null,
+  "intro": "Le MT-1 est un analogue de l'α-MSH, l'hormone qui contrôle la pigmentation. Il se lie surtout aux récepteurs MC1R des mélanocytes, les cellules productrices de mélanine. Il est donc employé pour étudier la mélanogenèse, la pigmentation de la peau et la façon dont celle-ci réagit aux UV. Réservé à la recherche en laboratoire. Non destiné à la consommation humaine.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "MT1 (Melanotan 1) is a peptide analogue of α-MSH (melanotropic hormone). It acts primarily on the MC1R receptors found in the skin’s melanocytes. By stimulating melanin production, it is being studied strictly for research purposes to investigate its effects on skin pigmentation and resistance to UV rays. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION.",
+      "dosage": {
+        "notes": [],
+        "timing": "Initial phase: 1 injection per day for 2 to 3 weeks. Maintenance phase: 2 to 3 injections per week (1 to 2 times a week for maintenance).",
+        "halfLife": "Short plasma half-life (approximately 30 minutes to 1 hour following subcutaneous injection; elimination is primarily via the kidneys); however, the pigmentary effect persists for several days to weeks after the peptide has been eliminated.",
+        "cycleLabel": "12 weeks + 6 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "The protocols recommend starting at the lowest dose to assess tolerance.\n- Initial phase: 250–500 mcg/day for 2 to 3 weeks (MC1R receptor saturation).\n- Maintenance: 250–500 mcg, 2 to 3 times a week, on a continuous basis.\n- Advanced pigmentation: 500–1,000 mcg/day for 2 to 4 weeks.\n- Cycle: 8 to 12 weeks’ use followed by a 4 to 8-week break.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "A personal or family history of melanoma or other skin cancer."
+        },
+        {
+          "text": "Numerous, atypical or changing moles (naevi): dermatological monitoring is essential."
+        },
+        {
+          "text": "Pregnancy and breastfeeding."
+        },
+        {
+          "text": "Known hypersensitivity to the peptide or to any of the excipients."
+        },
+        {
+          "text": "Children and teenagers."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "The analogue [Nle4, D-Phe7]-α-MSH has been synthesised by the teams led by Mac Hadley and Victor Hruby as a photoprotective agent that stimulates melanin production.",
+          "title": "Chemistry at the University of Arizona"
+        },
+        {
+          "text": "Clinuvel (formerly EpiTan) is developing afamelanotide as a prolonged-release subcutaneous implant for photodermatological conditions.",
+          "title": "Developed by Clinuvel"
+        },
+        {
+          "text": "Afamelanotide has been granted orphan drug designation by the EMA for erythropoietic protoporphyria (EU/3/08/541).",
+          "title": "EMA orphan designation"
+        },
+        {
+          "text": "On 22 December 2014, the European Commission granted marketing authorisation for Scenesse for the treatment of erythropoietic protoporphyria.",
+          "title": "European authorisation (Scenesse)"
+        },
+        {
+          "text": "On 8 October 2019, the FDA approved afamelanotide (Scenesse) to increase pain-free light exposure in adults with erythropoietic protoporphyria.",
+          "title": "FDA approval"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Freeze-dried powder: store away from light and moisture, preferably in the fridge (2–8 °C); stable for several months.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "in the fridge (2–8 °C), away from light; use within ~4 weeks.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Never freeze the reconstituted solution; gently swirl the vial without shaking it.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "A moderate amount of sun exposure is described (avoiding the hottest parts of the day)."
+        },
+        {
+          "text": "Ensure you stay properly hydrated (water + electrolytes)."
+        },
+        {
+          "text": "A diet rich in antioxidants (vitamins C and E, beta-carotene) is described as a co-factor."
+        },
+        {
+          "text": "Consistency is described as the key: regularity and patience."
+        },
+        {
+          "text": "A healthy lifestyle (sleep, exercise, stress management) is linked to better outcomes."
+        },
+        {
+          "text": "The protocols specify that treatment should begin at the lowest dose to assess tolerability."
+        }
+      ],
+      "subtitle": "Melanotan 1 / MT1",
+      "timeline": [
+        {
+          "text": "Saturation of MC1R receptors (initiation phase). The first signs of colour may appear as early as 3 to 7 days, depending on exposure and skin type.",
+          "period": "Week 1"
+        },
+        {
+          "text": "The start of a visible, darker tan.",
+          "period": "Weeks 2 to 3"
+        },
+        {
+          "text": "A well-established, long-lasting and even tan.",
+          "period": "Weeks 4 to 6"
+        },
+        {
+          "text": "Optimal tanning and long-lasting results.",
+          "period": "Weeks 10 to 12+"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Ac-Ser-Tyr-Ser-Nle-Glu-His-D-Phe-Arg-Trp-Gly-Lys-Pro-Val-NH₂ ([Nle4,D-Phe7]-α-MSH)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "1646.8 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "MT1 (afamelanotide) is a SELECTIVE agonist of the melanocyte MC1R receptor: its action is primarily pigmentary."
+        },
+        {
+          "text": "Activation of the MC1R-specific intracellular signalling pathway (cAMP)."
+        },
+        {
+          "text": "Stimulation of the enzyme tyrosinase and increased melanin production."
+        },
+        {
+          "text": "Transfer of melanin to keratinocytes → faster, darker and longer-lasting tanning."
+        },
+        {
+          "text": "The MC1R gene directs melanin production towards eumelanin (dark melanin) rather than pheomelanin (red/yellow melanin)."
+        },
+        {
+          "text": "Selectivity for MC1R limits systemic effects: unlike MT2, there is no significant action on the MC3R/MC4R pathways, and therefore no marked effect on libido or appetite."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Improves skin regeneration and body composition."
+        },
+        {
+          "text": "Speeds up tissue repair and improves skin quality."
+        },
+        {
+          "text": "Supports cellular energy and longevity."
+        },
+        {
+          "text": "Tanning & Skin Stack: skin, regeneration and antioxidants."
+        },
+        {
+          "text": "Stack Performance & Recovery: recovery, tissues, performance."
+        },
+        {
+          "text": "Anti-Ageing & Wellbeing Stack: anti-ageing, energy and cellular protection."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Formulated to boost melanin production, which research has linked to faster, deeper and more even pigmentation.",
+          "title": "Stimulation of melanogenesis"
+        },
+        {
+          "text": "Formulated to enhance the skin’s natural resistance to UV rays, whilst reducing the risk of cellular damage.",
+          "title": "UV resistance"
+        },
+        {
+          "text": "Antioxidant action said to improve the skin’s elasticity, hydration and overall condition.",
+          "title": "Anti-ageing and regenerating effect"
+        },
+        {
+          "text": "Studied for its potential effects on recovery, energy and metabolism via its hormonal actions.",
+          "title": "Metabolic effects investigated"
+        },
+        {
+          "text": "Studies suggest benefits in terms of neuronal protection and cognitive health.",
+          "title": "Potential neuroprotective effects"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "An analogue of α-MSH being studied for its effect on melanogenesis and skin pigmentation.",
+      "sideEffects": [
+        {
+          "text": "Thanks to its selectivity for MC1R, systemic effects are limited (no noticeable effect on libido or appetite, unlike MT2)."
+        },
+        {
+          "text": "Redness, a stinging sensation or discomfort at the injection site."
+        },
+        {
+          "text": "Mild nausea or hot flushes may occur, though these are generally less pronounced than with MT2."
+        },
+        {
+          "text": "Spots / moles and darkening of naevi (increased melanocyte activity): to be monitored."
+        },
+        {
+          "text": "Mild headaches have occasionally been reported."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "MT1 (Melanotan 1) is an analogue of α-MSH (melanotropic hormone) studied strictly for research purposes due to its effect on skin pigmentation.\n- Selective agonist of the melanocyte MC1R receptor: primarily pigmentary action.\n- Stimulates tyrosinase and increases melanin production (transfer to keratinocytes).\n- Directs production towards eumelanin (dark melanin) rather than pheomelanin.\n- MC1R selectivity: limited systemic effects, with no significant impact on libido or appetite (unlike MT2).",
+          "title": "What is the MT-1?"
+        },
+        {
+          "text": "- Those seeking a natural, long-lasting tan.\n- Sport enthusiasts or people who are active outdoors looking for greater tolerance to the sun.\n- People wishing to improve the quality and appearance of their skin.\n- Potential anti-ageing and neuroprotective effects are being investigated.\n- Results vary according to skin type: fair (I–II) – light to moderate tanning; medium to dark (IV–VI) – intense to deep tanning.",
+          "title": "Areas and contexts studied"
+        },
+        {
+          "text": "- MT1 does not replace sun protection: it enhances it.\n- Moderate sun exposure, gradually increased to minimise sunburn.\n- Broad-spectrum sun cream should be used after the acclimatisation phase.\n- Ensure adequate hydration and a diet rich in antioxidants (vitamins C and E, beta-carotene).\n- Monitor any spots or moles and watch for any darkening of moles.",
+          "title": "Sun exposure & key points"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:23.950Z",
+  "updatedAt": "2026-11-24T19:59:47.641Z",
+  "publishedAt": "2026-11-24T19:59:47.229Z",
+  "image": {
+    "id": 94,
+    "documentId": "bxs7tu7yd0oq85ujzq9rv7a7",
+    "name": "F3E73C7D-E6E3-412C-97F9-20BD54D2F0F7.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7.png",
+        "hash": "large_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7",
+        "mime": "image/png",
+        "name": "large_F3E73C7D-E6E3-412C-97F9-20BD54D2F0F7.png",
+        "path": null,
+        "size": 1823.76,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1823758
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7.png",
+        "hash": "small_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7",
+        "mime": "image/png",
+        "name": "small_F3E73C7D-E6E3-412C-97F9-20BD54D2F0F7.png",
+        "path": null,
+        "size": 517.25,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 517245
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7.png",
+        "hash": "medium_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7",
+        "mime": "image/png",
+        "name": "medium_F3E73C7D-E6E3-412C-97F9-20BD54D2F0F7.png",
+        "path": null,
+        "size": 1086.46,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1086455
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7.png",
+        "hash": "thumbnail_F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7",
+        "mime": "image/png",
+        "name": "thumbnail_F3E73C7D-E6E3-412C-97F9-20BD54D2F0F7.png",
+        "path": null,
+        "size": 61.27,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 61265
+      }
+    },
+    "hash": "F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 640.01,
+    "url": "/uploads/F3_E73_C7_D_E6_E3_412_C_97_F9_20_BD_54_D2_F0_F7_74387fcac7.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:40:09.660Z",
+    "updatedAt": "2026-11-16T22:40:09.660Z",
+    "publishedAt": "2026-11-16T22:40:09.660Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 75,
+      "label": "Séquence",
+      "value": "Ac-Ser-Tyr-Ser-Nle-Glu-His-D-Phe-Arg-Trp-Gly-Lys-Pro-Val-NH2 ([Nle4,D-Phe7]-α-MSH)"
+    },
+    {
+      "id": 76,
+      "label": "Formule moléculaire",
+      "value": "C78H111N21O19"
+    },
+    {
+      "id": 77,
+      "label": "Poids moléculaire",
+      "value": "1646.8 g/mol"
+    },
+    {
+      "id": 78,
+      "label": "N° CAS",
+      "value": "75921-69-6"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 208,
+      "title": "Stimulation de la mélanogenèse",
+      "text": "Étudié pour l'accélération de la production de mélanine, associée dans la recherche à une pigmentation plus rapide, profonde et uniforme."
+    },
+    {
+      "id": 209,
+      "title": "Résistance aux rayons UV",
+      "text": "Étudié pour l'augmentation de la résistance naturelle de la peau aux UV, associée à une réduction du risque de dommages cellulaires."
+    },
+    {
+      "id": 210,
+      "title": "Effet anti-âge et régénérant",
+      "text": "Action antioxydante décrite comme améliorant l'élasticité, l'hydratation et la qualité globale de la peau."
+    },
+    {
+      "id": 211,
+      "title": "Effets métaboliques explorés",
+      "text": "Étudié pour d'éventuels effets sur la récupération, l'énergie et le métabolisme via ses actions hormonales."
+    },
+    {
+      "id": 212,
+      "title": "Effets neuroprotecteurs potentiels",
+      "text": "Des études suggèrent des bénéfices sur la protection neuronale et la santé cognitive."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 480,
+      "text": "Le MT1 (afamélanotide) est un agoniste SÉLECTIF du récepteur MC1R des mélanocytes : son action est essentiellement pigmentaire."
+    },
+    {
+      "id": 481,
+      "text": "Activation de la voie de signalisation intracellulaire propre au MC1R (AMPc)."
+    },
+    {
+      "id": 482,
+      "text": "Stimulation de l'enzyme tyrosinase et augmentation de la production de mélanine."
+    },
+    {
+      "id": 483,
+      "text": "Transfert de la mélanine aux kératinocytes → bronzage plus rapide, plus foncé et plus durable."
+    },
+    {
+      "id": 484,
+      "text": "Le MC1R oriente la production vers l'eumélanine (mélanine foncée) plutôt que la phéomélanine (mélanine rousse/jaune)."
+    },
+    {
+      "id": 485,
+      "text": "La sélectivité pour le MC1R limite les effets systémiques : contrairement au MT2, pas d'action notable sur les voies MC3R / MC4R, donc pas d'effet marqué sur la libido ni sur l'appétit."
+    }
+  ],
+  "history": [
+    {
+      "id": 85,
+      "year": "Années 1980",
+      "title": "Synthèse à l'Université d'Arizona",
+      "text": "L'analogue [Nle4, D-Phe7]-α-MSH est synthétisé par les équipes de Mac Hadley et Victor Hruby comme agent photoprotecteur stimulant la mélanine."
+    },
+    {
+      "id": 86,
+      "year": "Années 2000",
+      "title": "Développement par Clinuvel",
+      "text": "Clinuvel (ex-EpiTan) développe l'afamelanotide sous forme d'implant sous-cutané à libération prolongée pour des maladies photodermatologiques."
+    },
+    {
+      "id": 87,
+      "year": "2008",
+      "title": "Désignation orpheline EMA",
+      "text": "L'afamelanotide obtient la désignation de médicament orphelin de l'EMA pour la protoporphyrie érythropoïétique (EU/3/08/541)."
+    },
+    {
+      "id": 88,
+      "year": "2014",
+      "title": "Autorisation européenne (Scenesse)",
+      "text": "La Commission européenne accorde l'autorisation de mise sur le marché de Scenesse pour la protoporphyrie érythropoïétique le 22 décembre 2014."
+    },
+    {
+      "id": 89,
+      "year": "2019",
+      "title": "Approbation FDA",
+      "text": "La FDA approuve l'afamelanotide (Scenesse) le 8 octobre 2019 pour accroître l'exposition à la lumière sans douleur chez les adultes atteints de protoporphyrie érythropoïétique."
+    }
+  ],
+  "handling": [
+    {
+      "id": 486,
+      "text": "Une exposition solaire mesurée est décrite (en évitant les heures extrêmes)."
+    },
+    {
+      "id": 487,
+      "text": "Maintenir une hydratation suffisante (eau + électrolytes)."
+    },
+    {
+      "id": 488,
+      "text": "Une alimentation riche en antioxydants (vit C, E, bêta-carotène) est décrite comme un cofacteur."
+    },
+    {
+      "id": 489,
+      "text": "La constance est décrite comme la clé : régularité et patience."
+    },
+    {
+      "id": 490,
+      "text": "Un mode de vie sain (sommeil, entraînement, gestion du stress) est associé à de meilleurs résultats."
+    },
+    {
+      "id": 491,
+      "text": "Les protocoles décrivent un début à la dose la plus basse pour évaluer la tolérance."
+    }
+  ],
+  "storage": [
+    {
+      "id": 71,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée à l'abri de la lumière et de l'humidité, de préférence au réfrigérateur (2-8 °C) ; stable plusieurs mois."
+    },
+    {
+      "id": 72,
+      "label": "Après reconstitution",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser dans les ~4 semaines."
+    },
+    {
+      "id": 73,
+      "label": "Note",
+      "text": "Ne jamais congeler la solution reconstituée ; faire tourner doucement le flacon sans l'agiter."
+    }
+  ],
+  "safety": [
+    {
+      "id": 492,
+      "text": "Antécédents personnels ou familiaux de mélanome ou d'autre cancer cutané."
+    },
+    {
+      "id": 493,
+      "text": "Grains de beauté (naevi) nombreux, atypiques ou évolutifs : surveillance dermatologique impérative."
+    },
+    {
+      "id": 494,
+      "text": "Grossesse et allaitement."
+    },
+    {
+      "id": 495,
+      "text": "Hypersensibilité connue au peptide ou à un excipient."
+    },
+    {
+      "id": 496,
+      "text": "Enfants et adolescents."
+    }
+  ],
+  "references": [
+    {
+      "id": 67,
+      "label": "Afamélanotide (Melanotan-1) — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Afamelanotide"
+    },
+    {
+      "id": 68,
+      "label": "Recherche PubMed : melanotan pharmacokinetics",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=melanotan+pharmacokinetics"
+    },
+    {
+      "id": 69,
+      "label": "Scenesse (afamélanotide) — EMA",
+      "href": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 83,
+      "number": "01",
+      "period": "Semaine 1",
+      "text": "Saturation des récepteurs MC1R (phase d'amorçage). Les premières couleurs peuvent apparaître dès 3 à 7 jours selon l'exposition et le phototype."
+    },
+    {
+      "id": 84,
+      "number": "02",
+      "period": "Semaines 2 à 3",
+      "text": "Début du bronzage visible et plus foncé."
+    },
+    {
+      "id": 85,
+      "number": "03",
+      "period": "Semaines 4 à 6",
+      "text": "Bronzage bien établi, stable et uniforme."
+    },
+    {
+      "id": 86,
+      "number": "04",
+      "period": "Semaines 10 à 12+",
+      "text": "Bronzage optimal et maintien à long terme."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 213,
+      "title": "MT1 + CJC-1295 / IPAMORELIN",
+      "text": "Améliore la régénération cutanée et la composition corporelle."
+    },
+    {
+      "id": 214,
+      "title": "MT1 + TB-500",
+      "text": "Accélère la récupération des tissus et améliore la qualité de la peau."
+    },
+    {
+      "id": 215,
+      "title": "MT1 + NAD+ / NR",
+      "text": "Soutient l'énergie cellulaire et la longévité."
+    },
+    {
+      "id": 216,
+      "title": "MT1 + CJC-1295 / Ipamorelin + TB-500 + NAC",
+      "text": "Stack Bronzage & Peau : peau, régénération et antioxydants."
+    },
+    {
+      "id": 217,
+      "title": "MT1 + BPC-157 + TB-500 + Magnésium",
+      "text": "Stack Performance & Récup : récupération, tissus, performances."
+    },
+    {
+      "id": 218,
+      "title": "MT1 + NAD+ / NR + Resvératrol + Astaxanthine",
+      "text": "Stack Anti-âge & Bien-être : anti-âge, énergie et protection cellulaire."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 497,
+      "text": "Grâce à la sélectivité pour le MC1R, les effets systémiques sont limités (pas d'action notable sur la libido ni sur l'appétit, contrairement au MT2)."
+    },
+    {
+      "id": 498,
+      "text": "Rougeur, picotements ou gêne au point d'injection."
+    },
+    {
+      "id": 499,
+      "text": "Nausées légères ou bouffées de chaleur possibles, généralement moins marquées qu'avec le MT2."
+    },
+    {
+      "id": 500,
+      "text": "Taches / grains de beauté et assombrissement de naevi (augmentation de l'activité des mélanocytes) : à surveiller."
+    },
+    {
+      "id": 501,
+      "text": "Céphalées légères occasionnellement décrites."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 41,
+      "title": "Qu'est-ce que le MT-1 ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le MT1 (Melanotan 1) est un analogue de l'α-MSH (hormone mélanotrope) étudié à des fins strictement de recherche pour son action sur la pigmentation cutanée.\n- Agoniste sélectif du récepteur MC1R des mélanocytes : action essentiellement pigmentaire.\n- Stimule la tyrosinase et augmente la production de mélanine (transfert aux kératinocytes).\n- Oriente la production vers l'eumélanine (mélanine foncée) plutôt que la phéomélanine.\n- Sélectivité MC1R : effets systémiques limités, sans action notable sur la libido ni l'appétit (contrairement au MT2)."
+    },
+    {
+      "id": 42,
+      "title": "Domaines et contextes étudiés",
+      "level": 2,
+      "position": 2,
+      "text": "- Recherche d'un bronzage naturel et durable.\n- Sportifs ou actifs en extérieur cherchant une meilleure tolérance au soleil.\n- Personnes souhaitant améliorer la qualité et l'apparence de leur peau.\n- Effets anti-âge et neuroprotecteurs potentiels explorés.\n- Résultats variables selon le phototype : clairs (I-II) bronzage léger à bon ; mats à foncés (IV-VI) bronzage intense à profond."
+    },
+    {
+      "id": 43,
+      "title": "Exposition solaire & points clés",
+      "level": 2,
+      "position": 3,
+      "text": "- Le MT1 ne remplace pas la protection solaire : il la potentialise.\n- Exposition solaire mesurée, augmentée progressivement pour limiter les coups de soleil.\n- Écran solaire large spectre décrit après la phase d'amorçage.\n- Hydratation suffisante et alimentation riche en antioxydants (vit C, E, bêta-carotène).\n- Surveiller les taches / grains de beauté et l'assombrissement de naevi."
+    }
+  ],
+  "sourceInfo": {
+    "id": 23,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/mt-1",
+    "sourceSlug": "mt-1",
+    "sourceSku": "MT1",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Pigmentation",
+    "editorialCategory": "Bronzage & Peau",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "Le MT1 (Melanotan 1) est un peptide analogue de l'α-MSH (hormone mélanotrope). Il agit principalement sur les récepteurs MC1R présents dans les mélanocytes de la peau. En stimulant la production de mélanine, il est étudié à des fins strictement de recherche pour son action sur la pigmentation cutanée et la résistance aux rayons UV. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION. ⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 14,
+    "documentId": "p1b3fef8xe4fbi5slwec9hgv",
+    "slug": "peau-esthetique",
+    "label": "Peau & esthétique",
+    "icon": "droplet",
+    "translations": {
+      "en": {
+        "label": "Skin & Beauty"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.801Z",
+    "updatedAt": "2026-11-16T17:36:16.801Z",
+    "publishedAt": "2026-11-16T17:36:16.798Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 23,
+    "cycleLabel": "12 sem. + 6 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 6,
+    "timing": "Phase d'amorçage : 1 injection par jour pendant 2 à 3 semaines. Phase d'entretien : 2 à 3 injections par semaine (1 à 2 fois par semaine pour le maintien).",
+    "halfLife": "Demi-vie plasmatique courte (environ 30 min à 1 h après injection SC, élimination essentiellement rénale) ; l'effet pigmentaire persiste toutefois plusieurs jours à semaines après l'élimination du peptide.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n250 mcg\nUsage courant\nDosage le plus utilisé\n250–500 mcg\nÉlevé\nUtilisateurs expérimentés\n1000 mcg\nCycle 12 sem. + 6 pause\nTiming Phase d'amorçage : 1 injection par jour pendant 2 à 3 semaines. Phase d'entretien : 2 à 3 injections par semaine (1 à 2 fois par semaine pour le maintien).\nDemi-vie Demi-vie plasmatique courte (environ 30 min à 1 h après injection SC, élimination essentiellement rénale) ; l'effet pigmentaire persiste toutefois plusieurs jours à semaines après l'élimination du peptide.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/mt-1#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 67,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "250 mcg",
+        "valueMin": 250,
+        "valueMax": 250,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 68,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "250–500 mcg",
+        "valueMin": 250,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 69,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "1000 mcg",
+        "valueMin": 1000,
+        "valueMax": 1000,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 13,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=mt-1",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 39,
+        "title": "Logique des protocoles de recherche",
+        "text": "Les protocoles décrivent un début à la dose la plus basse pour évaluer la tolérance.\n- Amorçage : 250 – 500 mcg/jour pendant 2 à 3 semaines (saturation des récepteurs MC1R).\n- Entretien : 250 – 500 mcg, 2 à 3 fois / semaine, en continu.\n- Pigmentation avancée : 500 – 1000 mcg/jour pendant 2 à 4 semaines.\n- Cycle : 8 à 12 semaines d'utilisation suivies d'une pause de 4 à 8 semaines."
+      }
+    ],
+    "extraStats": []
+  }
+}

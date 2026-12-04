@@ -1,0 +1,797 @@
+{
+  "id": 59,
+  "documentId": "rm7p1fqf3fy1b3f69bdp3wt1",
+  "slug": "selank",
+  "name": "Selank",
+  "description": "Heptapeptide synthétique d’origine russe dérivé de la tuftsine, exploré pour ses effets sur la réponse au stress et la régulation de l’anxiété.",
+  "short": null,
+  "price": 39.99,
+  "featured": false,
+  "subtitle": "Thr-Lys-Pro-Arg-Pro-Gly-Pro",
+  "status": null,
+  "intro": "Développé en Russie, le Selank est un heptapeptide obtenu par prolongation de la tuftsine. Les travaux de recherche s’intéressent à son influence sur plusieurs systèmes de neurotransmission (GABA, sérotonine, dopamine) ainsi que sur l’axe hypothalamo-hypophyso-surrénalien (HPA). L’objectif est de mieux comprendre les mécanismes de gestion du stress, de l’anxiété et de l’équilibre émotionnel. Strictement réservé à un usage en laboratoire.",
+  "purityNote": "La pureté déterminée par HPLC reflète la proportion du peptide d’intérêt par rapport aux impuretés détectées. Elle ne doit pas être confondue avec la teneur nette : la masse totale du flacon intègre également des sels et des contre-ions (acétate, TFA). Cette distinction est indispensable pour calculer correctement la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Selank is a synthetic heptapeptide developed in Russia through the extension of the natural immunomodulatory peptide tuftsin. Research examines its influence on several neurotransmitter systems (GABA, serotonin, dopamine) and on the hypothalamic-pituitary-adrenal (HPA) axis, with the aim of clarifying mechanisms related to stress management, anxiety regulation and emotional balance. Strictly for laboratory research use.",
+      "dosage": {
+        "notes": [],
+        "timing": "In the morning, preferably on an empty stomach (once a day; once or twice a day for intranasal use)",
+        "halfLife": "Plasma half-life of a few minutes (~2 to 3 mins); thanks to Pro-Gly-Pro stabilisation, the central effects (anxiolytic effects, BDNF) persist for several hours after administration.",
+        "cycleLabel": "8 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "As with any peptide, a gradual approach is recommended.\n- Recommended dosage: 300 to 600 mcg per day, once daily, preferably in the morning on an empty stomach.\n- Start with 300 mcg to assess the individual’s response, then adjust according to the effects.\n- Recommended routes of administration: subcutaneous (long-lasting effects: 8–24 hours) or intranasal (rapid onset: 5–20 minutes).\n- Recommended cycles: 4 to 8 weeks of use followed by a 2- to 4-week break.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding should be avoided as a precautionary measure in the absence of human data."
+        },
+        {
+          "text": "Concomitant use with sedatives, anxiolytics (including benzodiazepines) or alcohol requires caution because of the potential for additive drowsiness."
+        },
+        {
+          "text": "Individuals currently receiving psychiatric medication (antidepressants, anxiolytics) should seek medical advice before any experimental use."
+        },
+        {
+          "text": "Possible drowsiness warrants caution when driving or operating machinery."
+        },
+        {
+          "text": "Known hypersensitivity to the compound; use in children is not recommended. The peptide has not been approved by the FDA or EMA."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "The classic Russian nootropic pairing: Semax supports focus and neuroprotection while Selank addresses anxiety and emotional stability.\nSemax: attention, memory, neuroprotection (BDNF)\nSelank: anxiolytic action, mood stability, non-sedating profile\nRationale: Semax enhances attentional processes and plasticity while Selank moderates anxiety, together producing a “calm yet focused” state often sought during periods of high mental demand.\nAdministration may be subcutaneous or intranasal — dosages must be clearly distinguished according to the chosen route.\nSubjective responses vary; introducing the two compounds sequentially helps isolate individual effects.",
+          "title": "Cognition & nervous-system balance"
+        }
+      ],
+      "history": [
+        {
+          "text": "Tuftsin (Thr-Lys-Pro-Arg), the natural immunomodulatory tetrapeptide from which Selank is derived, was identified and named by Najjar’s research group.",
+          "title": "Discovery of tuftsin"
+        },
+        {
+          "text": "At the Institute of Molecular Genetics in Russia, tuftsin was extended by the Pro-Gly-Pro tripeptide to yield a far more stable anxiolytic heptapeptide.",
+          "title": "Design of Selank"
+        },
+        {
+          "text": "Clinical investigations conducted in Russia reported anxiolytic efficacy in generalised anxiety disorder comparable to that of benzodiazepines, yet without sedation or dependence potential.",
+          "title": "Russian clinical investigations"
+        },
+        {
+          "text": "Selank became available in Russia as a prescription anxiolytic in the form of nasal drops.",
+          "title": "Introduction on the Russian market"
+        },
+        {
+          "text": "Lacking FDA or EMA approval and without replication in large Western trials, its clinical use remains essentially confined to Russia and Ukraine.",
+          "title": "International regulatory status"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the lyophilised powder refrigerated (2–8 °C), protected from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "After reconstitution keep refrigerated (2–8 °C) and use within approximately 28 days (subcutaneous or nasal preparation).",
+          "label": "After reconstitution (SC or nasal spray)"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution and protect it from light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Consistency and patience are essential; observed effects tend to build progressively over time."
+        },
+        {
+          "text": "Combine with a supportive lifestyle that includes adequate sleep, balanced nutrition, physical activity and deliberate stress management."
+        },
+        {
+          "text": "Maintain good hydration throughout the day."
+        },
+        {
+          "text": "Keep a subjective log of experienced effects to allow dose adjustment if required."
+        },
+        {
+          "text": "Consult a healthcare professional in case of doubt or pre-existing medical conditions."
+        },
+        {
+          "text": "Protocols commonly recommend beginning at 300 mcg per day in order to evaluate individual sensitivity."
+        }
+      ],
+      "subtitle": "Thr-Lys-Pro-Arg-Pro-Gly-Pro",
+      "timeline": [
+        {
+          "text": "Emergence of a calmer mental state and reduced internal tension.",
+          "period": "1 to 3 days"
+        },
+        {
+          "text": "Improved mood stability, more effective stress handling and clearer thinking.",
+          "period": "1 to 2 weeks"
+        },
+        {
+          "text": "Greater resilience, optimised concentration and better sleep quality.",
+          "period": "2 to 4 weeks"
+        },
+        {
+          "text": "Sustained emotional equilibrium and enhanced mental performance.",
+          "period": "4 to 8 weeks"
+        },
+        {
+          "text": "Maintenance of optimal mental balance together with ongoing neuroprotective support.",
+          "period": "Long-term use"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Thr-Lys-Pro-Arg-Pro-Gly-Pro (TKPRPGP)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "751.9 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Modulation of GABAergic transmission produces an anxiolytic effect without sedation, favouring mental relaxation and reduction of anxiety."
+        },
+        {
+          "text": "Influence on serotonergic pathways supports mood improvement, emotional stabilisation and attenuation of mild depressive symptoms."
+        },
+        {
+          "text": "Support of dopaminergic signalling contributes to motivation, attentional focus and natural reward processes without excessive stimulation."
+        },
+        {
+          "text": "Regulation of the HPA axis helps normalise cortisol responses and strengthens resilience to both physical and emotional stressors."
+        },
+        {
+          "text": "Neuroprotective actions shield neurons from oxidative stress and from damage associated with prolonged stress exposure."
+        },
+        {
+          "text": "Promotion of synaptic plasticity facilitates neural connectivity and supports the brain’s capacity to adapt to everyday challenges."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Reference nootropic pairing: Selank provides calming influence while Semax enhances focus, producing a “calm yet concentrated” state."
+        },
+        {
+          "text": "Anxiety and sleep orientation: combination aimed at evening relaxation and nervous-system recovery."
+        },
+        {
+          "text": "Gut-brain axis support: complementary digestive and anti-inflammatory contributions."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Supports reduction of anxiety levels and fosters a calmer, more settled state.",
+          "title": "Anxiety reduction"
+        },
+        {
+          "text": "Facilitates clearer thinking, improved concentration and more sustained attention.",
+          "title": "Mental clarity"
+        },
+        {
+          "text": "Strengthens resilience to stress and improves coping with demanding situations.",
+          "title": "Stress resilience"
+        },
+        {
+          "text": "Contributes to neuronal protection against oxidative and stress-related damage.",
+          "title": "Neuroprotective support"
+        },
+        {
+          "text": "Promotes emotional stability and better regulation of affective responses.",
+          "title": "Emotional equilibrium"
+        },
+        {
+          "text": "May assist in improving sleep quality and overall recovery processes.",
+          "title": "Sleep quality support"
+        }
+      ],
+      "purityNote": "HPLC purity quantifies residual impurities and must be distinguished from net peptide content. Counter-ions and residual salts (acetate, TFA) form part of the total vial mass and must be taken into account when calculating the true concentration after reconstitution.",
+      "description": "Synthetic heptapeptide derived from tuftsin, investigated for its potential effects on stress responses, anxiety regulation and emotional stability.",
+      "sideEffects": [
+        {
+          "text": "Research observations include possible fatigue or mild drowsiness."
+        },
+        {
+          "text": "Intranasal administration may produce local nasal irritation."
+        },
+        {
+          "text": "Mild headaches have been noted in some reports."
+        },
+        {
+          "text": "Rare digestive discomfort has been described."
+        },
+        {
+          "text": "Overall tolerability appears favourable at the doses examined, although human data remain limited."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "Selank (Thr-Lys-Pro-Arg-Pro-Gly-Pro) is a synthetic seven-amino-acid peptide derived from tuftsin and developed for its anxiolytic and neuroprotective profile.\n- Supports a stable, balanced mental state without altering consciousness.\n- Non-sedating: does not induce drowsiness or cognitive dulling.\n- Non-addictive: no known dependence potential.\n- Non-psychotropic: does not modify perception.\n- May complement, but does not replace, appropriate medical supervision when required.",
+          "title": "What is Selank?"
+        },
+        {
+          "text": "Observed effects of Selank tend to optimise over time when combined with a comprehensive healthy lifestyle.\n- Consistency and patience are required; benefits accumulate gradually.\n- Integrate adequate sleep, nutrition, physical activity and stress-management practices.\n- Maintain hydration throughout the day.\n- Keep a subjective log to allow dose refinement if needed.",
+          "title": "Optimising experimental outcomes"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:25.452Z",
+  "updatedAt": "2026-11-24T20:02:15.179Z",
+  "publishedAt": "2026-11-24T20:02:14.699Z",
+  "image": {
+    "id": 74,
+    "documentId": "dybepby6qpu8r7ksn6dh4t70",
+    "name": "cc6306c2-3113-41ba-9dc3-78e033ff9b1b.jpeg",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e.jpeg",
+        "hash": "large_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e",
+        "mime": "image/jpeg",
+        "name": "large_cc6306c2-3113-41ba-9dc3-78e033ff9b1b.jpeg",
+        "path": null,
+        "size": 167.2,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 167198
+      },
+      "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e.jpeg",
+        "hash": "small_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e",
+        "mime": "image/jpeg",
+        "name": "small_cc6306c2-3113-41ba-9dc3-78e033ff9b1b.jpeg",
+        "path": null,
+        "size": 59.93,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 59931
+      },
+      "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e.jpeg",
+        "hash": "medium_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e",
+        "mime": "image/jpeg",
+        "name": "medium_cc6306c2-3113-41ba-9dc3-78e033ff9b1b.jpeg",
+        "path": null,
+        "size": 109.6,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 109598
+      },
+      "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e.jpeg",
+        "hash": "thumbnail_cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e",
+        "mime": "image/jpeg",
+        "name": "thumbnail_cc6306c2-3113-41ba-9dc3-78e033ff9b1b.jpeg",
+        "path": null,
+        "size": 10.1,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 10095
+      }
+    },
+    "hash": "cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e",
+    "ext": ".jpeg",
+    "mime": "image/jpeg",
+    "size": 214.26,
+    "url": "/uploads/cc6306c2_3113_41ba_9dc3_78e033ff9b1b_496393d16e.jpeg",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:23:24.515Z",
+    "updatedAt": "2026-11-16T21:23:24.515Z",
+    "publishedAt": "2026-11-16T21:23:24.515Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 99,
+      "label": "Séquence",
+      "value": "Thr-Lys-Pro-Arg-Pro-Gly-Pro (TKPRPGP)"
+    },
+    {
+      "id": 100,
+      "label": "Formule moléculaire",
+      "value": "C33H57N11O9"
+    },
+    {
+      "id": 101,
+      "label": "Poids moléculaire",
+      "value": "751.9 g/mol"
+    },
+    {
+      "id": 102,
+      "label": "N° CAS",
+      "value": "129954-34-3"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 272,
+      "title": "Réduction de l’anxiété",
+      "text": "Contribue à diminuer les niveaux d’anxiété et favorise un état plus calme et apaisé."
+    },
+    {
+      "id": 273,
+      "title": "Clarté mentale",
+      "text": "Facilite une pensée plus claire, une concentration améliorée et une attention plus soutenue."
+    },
+    {
+      "id": 274,
+      "title": "Résilience face au stress",
+      "text": "Renforce la capacité à faire face aux situations stressantes et améliore l’adaptation."
+    },
+    {
+      "id": 275,
+      "title": "Soutien neuroprotecteur",
+      "text": "Participe à la protection des neurones contre le stress oxydatif et les dommages liés au stress prolongé."
+    },
+    {
+      "id": 276,
+      "title": "Équilibre émotionnel",
+      "text": "Favorise une plus grande stabilité affective et un meilleur contrôle des réponses émotionnelles."
+    },
+    {
+      "id": 277,
+      "title": "Qualité du sommeil",
+      "text": "Peut contribuer à améliorer la qualité du sommeil et les processus de récupération."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 602,
+      "text": "La modulation de la transmission GABAergique produit un effet anxiolytique sans sédation, favorisant la relaxation mentale et la diminution de l’anxiété."
+    },
+    {
+      "id": 603,
+      "text": "L’influence sur les voies sérotoninergiques soutient l’amélioration de l’humeur, la stabilisation émotionnelle et l’atténuation de symptômes dépressifs légers."
+    },
+    {
+      "id": 604,
+      "text": "Le soutien de la signalisation dopaminergique contribue à la motivation, à la concentration attentionnelle et aux processus de récompense naturelle sans stimulation excessive."
+    },
+    {
+      "id": 605,
+      "text": "La régulation de l’axe HPA aide à normaliser les réponses cortisoliques et renforce la résilience face aux stress physiques et émotionnels."
+    },
+    {
+      "id": 606,
+      "text": "Les actions neuroprotectrices protègent les neurones du stress oxydatif et des dommages associés à une exposition prolongée au stress."
+    },
+    {
+      "id": 607,
+      "text": "La promotion de la plasticité synaptique facilite les connexions neuronales et soutient la capacité du cerveau à s’adapter aux défis quotidiens."
+    }
+  ],
+  "history": [
+    {
+      "id": 114,
+      "year": "1970",
+      "title": "Découverte de la tuftsine",
+      "text": "La tuftsine (Thr-Lys-Pro-Arg), tétrapeptide immunomodulateur naturel dont dérive le Selank, a été identifiée et nommée par l’équipe de Najjar."
+    },
+    {
+      "id": 115,
+      "year": "Années 1990",
+      "title": "Conception du Selank",
+      "text": "À l’Institut de génétique moléculaire de Russie, la tuftsine a été prolongée par le tripeptide Pro-Gly-Pro afin d’obtenir un heptapeptide anxiolytique nettement plus stable."
+    },
+    {
+      "id": 116,
+      "year": "Années 2000",
+      "title": "Investigations cliniques russes",
+      "text": "Des investigations cliniques menées en Russie ont rapporté une efficacité anxiolytique dans le trouble anxieux généralisé comparable à celle des benzodiazépines, sans sédation ni potentiel de dépendance."
+    },
+    {
+      "id": 117,
+      "year": "2009",
+      "title": "Introduction sur le marché russe",
+      "text": "Le Selank est devenu disponible en Russie comme anxiolytique sur prescription, sous forme de gouttes nasales."
+    },
+    {
+      "id": 118,
+      "year": "Années 2020",
+      "title": "Statut réglementaire international",
+      "text": "En l’absence d’approbation FDA ou EMA et sans réplication dans de larges essais occidentaux, son usage clinique reste essentiellement limité à la Russie et à l’Ukraine."
+    }
+  ],
+  "handling": [
+    {
+      "id": 608,
+      "text": "La régularité et la patience sont essentielles ; les effets observés tendent à s’installer de façon progressive."
+    },
+    {
+      "id": 609,
+      "text": "Associer à un mode de vie favorable comprenant un sommeil adéquat, une nutrition équilibrée, une activité physique et une gestion délibérée du stress."
+    },
+    {
+      "id": 610,
+      "text": "Maintenir une bonne hydratation tout au long de la journée."
+    },
+    {
+      "id": 611,
+      "text": "Tenir un journal subjectif des effets ressentis afin de permettre un éventuel ajustement de la dose."
+    },
+    {
+      "id": 612,
+      "text": "Consulter un professionnel de santé en cas de doute ou de condition médicale préexistante."
+    },
+    {
+      "id": 613,
+      "text": "Les protocoles recommandent généralement de débuter à 300 mcg par jour afin d’évaluer la sensibilité individuelle."
+    }
+  ],
+  "storage": [
+    {
+      "id": 89,
+      "label": "Avant reconstitution",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2–8 °C), à l’abri de la lumière et de l’humidité."
+    },
+    {
+      "id": 90,
+      "label": "Après reconstitution (SC ou spray nasal)",
+      "text": "Après reconstitution, conserver au réfrigérateur (2–8 °C) et utiliser dans un délai d’environ 28 jours."
+    },
+    {
+      "id": 91,
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée et la protéger de la lumière."
+    }
+  ],
+  "safety": [
+    {
+      "id": 614,
+      "text": "La grossesse et l’allaitement sont à éviter par précaution en l’absence de données humaines."
+    },
+    {
+      "id": 615,
+      "text": "L’association avec des sédatifs, des anxiolytiques (notamment les benzodiazépines) ou l’alcool appelle à la prudence en raison d’un risque de somnolence additive."
+    },
+    {
+      "id": 616,
+      "text": "Les personnes suivant un traitement psychiatrique (antidépresseurs, anxiolytiques) doivent solliciter un avis médical avant tout usage expérimental."
+    },
+    {
+      "id": 617,
+      "text": "Une éventuelle somnolence justifie la prudence avant la conduite ou l’utilisation de machines."
+    },
+    {
+      "id": 618,
+      "text": "Hypersensibilité connue au composé ; usage déconseillé chez l’enfant. Le peptide n’a pas été approuvé par la FDA ni par l’EMA."
+    }
+  ],
+  "references": [
+    {
+      "id": 83,
+      "label": "Selank — recherche PubMed",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=selank"
+    },
+    {
+      "id": 84,
+      "label": "Selank — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Selank"
+    },
+    {
+      "id": 85,
+      "label": "Recherche PubMed : selank anxiety",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=selank+anxiety"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 108,
+      "number": "01",
+      "period": "1 à 3 jours",
+      "text": "Apparition d’un état mental plus calme et diminution des tensions internes."
+    },
+    {
+      "id": 109,
+      "number": "02",
+      "period": "1 à 2 semaines",
+      "text": "Amélioration de la stabilité de l’humeur, gestion plus efficace du stress et pensée plus claire."
+    },
+    {
+      "id": 110,
+      "number": "03",
+      "period": "2 à 4 semaines",
+      "text": "Résilience accrue, concentration optimisée et meilleure qualité de sommeil."
+    },
+    {
+      "id": 111,
+      "number": "04",
+      "period": "4 à 8 semaines",
+      "text": "Équilibre émotionnel durable et performance mentale renforcée."
+    },
+    {
+      "id": 112,
+      "number": "05",
+      "period": "Usage à long terme",
+      "text": "Maintien d’un équilibre mental optimal associé à un soutien neuroprotecteur continu."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 278,
+      "title": "Semax",
+      "text": "Duo nootropique de référence : le Selank apporte une influence apaisante tandis que le Semax renforce le focus, produisant un état « calme et concentré »."
+    },
+    {
+      "id": 279,
+      "title": "DSIP",
+      "text": "Orientation anxiété et sommeil : association visant la détente du soir et la récupération du système nerveux."
+    },
+    {
+      "id": 280,
+      "title": "BPC-157",
+      "text": "Soutien de l’axe intestin-cerveau : contributions digestives et anti-inflammatoires complémentaires."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 281,
+      "title": "Cognition & équilibre nerveux",
+      "text": "Le duo nootropique russe classique : Semax soutient le focus et la neuroprotection, tandis que Selank adresse l’anxiété et la stabilité émotionnelle.\nSemax : attention, mémoire, neuroprotection (BDNF)\nSelank : action anxiolytique, stabilité de l’humeur, profil non sédatif\nLogique : Semax renforce les processus attentionnels et la plasticité tandis que Selank tempère l’anxiété ; ensemble ils produisent un état « calme et concentré » souvent recherché en période de forte charge mentale.\nL’administration peut être sous-cutanée ou intranasale — les dosages doivent être clairement distingués selon la voie choisie.\nLes réponses subjectives varient ; introduire les deux composés de façon séquentielle aide à isoler les effets individuels."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 619,
+      "text": "Les observations de recherche mentionnent une possible fatigue ou une légère somnolence."
+    },
+    {
+      "id": 620,
+      "text": "L’administration intranasale peut entraîner une irritation locale des fosses nasales."
+    },
+    {
+      "id": 621,
+      "text": "Des céphalées légères ont été notées dans certains comptes rendus."
+    },
+    {
+      "id": 622,
+      "text": "Un inconfort digestif rare a été décrit."
+    },
+    {
+      "id": 623,
+      "text": "La tolérance globale apparaît favorable aux doses examinées, bien que les données humaines restent limitées."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 55,
+      "title": "Qu’est-ce que le Selank ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le Selank (Thr-Lys-Pro-Arg-Pro-Gly-Pro) est un peptide synthétique de sept acides aminés dérivé de la tuftsine et développé pour son profil anxiolytique et neuroprotecteur.\n- Soutient un état mental stable et équilibré sans altérer la conscience.\n- Non sédatif : n’induit ni somnolence ni ralentissement cognitif.\n- Non addictif : aucun potentiel de dépendance connu.\n- Non psychotrope : ne modifie pas la perception.\n- Peut compléter, mais ne remplace pas, un suivi médical approprié lorsque celui-ci est nécessaire."
+    },
+    {
+      "id": 56,
+      "title": "Optimiser les résultats expérimentaux",
+      "level": 2,
+      "position": 2,
+      "text": "Les effets observés du Selank tendent à s’optimiser dans le temps lorsqu’ils sont associés à un mode de vie globalement favorable.\n- La régularité et la patience sont nécessaires ; les bénéfices s’accumulent progressivement.\n- Intégrer un sommeil adéquat, une nutrition adaptée, une activité physique et des pratiques de gestion du stress.\n- Maintenir une hydratation suffisante tout au long de la journée.\n- Tenir un journal subjectif afin de permettre un éventuel affinage de la dose."
+    }
+  ],
+  "sourceInfo": {
+    "id": 29,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/selank",
+    "sourceSlug": "selank",
+    "sourceSku": "SK10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Cerveau & Cognition",
+    "editorialCategory": "Cognition & Neuro",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 18,
+    "documentId": "psjw9jog1lsc8vrt0ls3zqvd",
+    "slug": "cognition-neuro",
+    "label": "Cognition & neuro",
+    "icon": "brain",
+    "translations": {
+      "en": {
+        "label": "Cognition & neuroscience"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.858Z",
+    "updatedAt": "2026-11-16T17:36:16.858Z",
+    "publishedAt": "2026-11-16T17:36:16.853Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 47,
+      "label": "10 ml ",
+      "price": 39.99,
+      "image": {
+        "id": 143,
+        "documentId": "erqzfphsjtjqsz5p2doxqhh3",
+        "name": "WhatsApp Image 2026-11-11 at 17.05.01.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321.jpeg",
+            "hash": "large_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321",
+            "mime": "image/jpeg",
+            "name": "large_WhatsApp Image 2026-11-11 at 17.05.01.jpeg",
+            "path": null,
+            "size": 167.2,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 167198
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321.jpeg",
+            "hash": "small_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321",
+            "mime": "image/jpeg",
+            "name": "small_WhatsApp Image 2026-11-11 at 17.05.01.jpeg",
+            "path": null,
+            "size": 59.93,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 59931
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321.jpeg",
+            "hash": "medium_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321",
+            "mime": "image/jpeg",
+            "name": "medium_WhatsApp Image 2026-11-11 at 17.05.01.jpeg",
+            "path": null,
+            "size": 109.6,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 109598
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321.jpeg",
+            "hash": "thumbnail_Whats_App_Image_2026_11_11_at_17_05_01_37ce747321",
+            "mime": "image/jpeg",
+            "name": "thumbnail_WhatsApp Image 2026-11-11 at 17.05.01.jpeg",
+            "path": null,
+            "size": 10.1,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 10095
+          }
+        },
+        "hash": "Whats_App_Image_2026_11_11_at_17_05_01_37ce747321",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 214.26,
+        "url": "/uploads/Whats_App_Image_2026_11_11_at_17_05_01_37ce747321.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:11:01.456Z",
+        "updatedAt": "2026-11-18T13:11:01.456Z",
+        "publishedAt": "2026-11-18T13:11:01.456Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 29,
+    "cycleLabel": "8 sem. + 4 pause",
+    "cycleWeeks": 8,
+    "pauseWeeks": 4,
+    "timing": "Le matin, à jeun de préférence (1 fois par jour ; 1 à 2 fois par jour en usage intranasal)",
+    "halfLife": "Demi-vie plasmatique de quelques minutes (~2 à 3 min) ; grâce à la stabilisation Pro-Gly-Pro, les effets centraux (anxiolyse, BDNF) persistent plusieurs heures après la prise.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n300 mcg\nUsage courant\nDosage le plus utilisé\n300–600 mcg\nÉlevé\nUtilisateurs expérimentés\n600 mcg\nCycle 8 sem. + 4 pause\nTiming Le matin, à jeun de préférence (1 fois par jour ; 1 à 2 fois par jour en usage intranasal)\nDemi-vie Demi-vie plasmatique de quelques minutes (~2 à 3 min) ; grâce à la stabilisation Pro-Gly-Pro, les effets centraux (anxiolyse, BDNF) persistent plusieurs heures après la prise.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/selank#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 85,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "300 mcg",
+        "valueMin": 300,
+        "valueMax": 300,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 86,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "300–600 mcg",
+        "valueMin": 300,
+        "valueMax": 600,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 87,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "600 mcg",
+        "valueMin": 600,
+        "valueMax": 600,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 17,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=selank",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 47,
+        "title": "Logique des protocoles de recherche",
+        "text": "Comme pour tout peptide, une approche progressive est décrite.\n- Dosage décrit : 300 à 600 mcg par jour, 1 fois par jour, le matin à jeun de préférence.\n- Débuter à 300 mcg pour évaluer la réponse individuelle, puis ajuster selon les effets.\n- Voies décrites : sous-cutanée (effets durables 8-24 h) ou intranasale (action rapide 5-20 min).\n- Cycles décrits : 4 à 8 semaines d'utilisation puis 2 à 4 semaines de pause."
+      }
+    ],
+    "extraStats": []
+  }
+}

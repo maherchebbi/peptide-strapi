@@ -1,0 +1,258 @@
+{
+  "id": 77,
+  "documentId": "u0dx8685zmiul24nrhi3pe93",
+  "slug": "adamax",
+  "name": "Adamax",
+  "description": "Molécule peptidique expérimentale vendue comme dérivée du Semax. Sa structure précise et son profil biologique n'ont pas encore été établis.",
+  "short": null,
+  "price": 99.99,
+  "featured": false,
+  "subtitle": null,
+  "status": null,
+  "intro": "Adamax est proposé sur le marché de la recherche comme une variante modifiée du Semax, lui-même issu du fragment ACTH(4-10). Il s'adresse surtout aux laboratoires travaillant en neuropharmacologie. Les données publiées à son sujet sont toutefois rares : sa composition exacte et son mode d'action n'ont pas été validés par la littérature scientifique, ce qui impose de rester prudent face aux informations qui circulent. Réservé à la recherche en laboratoire.",
+  "purityNote": null,
+  "translations": null,
+  "createdAt": "2026-11-16T17:36:26.653Z",
+  "updatedAt": "2026-11-24T19:46:21.239Z",
+  "publishedAt": "2026-11-24T19:46:21.037Z",
+  "image": {
+    "id": 154,
+    "documentId": "yrhd90aag3nqa0e7ouletpww",
+    "name": "0BA35EDF-979A-4315-AFD0-3EF02F360C8A.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633.png",
+        "hash": "large_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633",
+        "mime": "image/png",
+        "name": "large_0BA35EDF-979A-4315-AFD0-3EF02F360C8A.png",
+        "path": null,
+        "size": 1786.54,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1786541
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633.png",
+        "hash": "small_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633",
+        "mime": "image/png",
+        "name": "small_0BA35EDF-979A-4315-AFD0-3EF02F360C8A.png",
+        "path": null,
+        "size": 506.67,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 506670
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633.png",
+        "hash": "medium_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633",
+        "mime": "image/png",
+        "name": "medium_0BA35EDF-979A-4315-AFD0-3EF02F360C8A.png",
+        "path": null,
+        "size": 1066.64,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1066638
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633.png",
+        "hash": "thumbnail_0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633",
+        "mime": "image/png",
+        "name": "thumbnail_0BA35EDF-979A-4315-AFD0-3EF02F360C8A.png",
+        "path": null,
+        "size": 60.19,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60188
+      }
+    },
+    "hash": "0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 635.71,
+    "url": "/uploads/0_BA_35_EDF_979_A_4315_AFD_0_3_EF_02_F360_C8_A_3b8942e633.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-22T15:46:25.449Z",
+    "updatedAt": "2026-11-22T15:46:25.449Z",
+    "publishedAt": "2026-11-22T15:46:25.450Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [],
+  "highlights": [
+    {
+      "id": 304,
+      "title": "Analogue du Semax",
+      "text": "Présenté commercialement comme un dérivé modifié du Semax, peptide issu du fragment ACTH(4-10)."
+    },
+    {
+      "id": 305,
+      "title": "Recherche neuropharmacologique",
+      "text": "S'inscrit dans le domaine exploratoire des peptides étudiés pour leurs interactions potentielles avec le système nerveux."
+    },
+    {
+      "id": 306,
+      "title": "Structure à confirmer",
+      "text": "La structure moléculaire exacte et la composition des produits commercialisés sous le nom Adamax ne sont pas uniformément documentées."
+    },
+    {
+      "id": 307,
+      "title": "Données scientifiques limitées",
+      "text": "Aucune efficacité biologique spécifique à Adamax n'est actuellement confirmée par des études indépendantes publiées."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 666,
+      "text": "Aucun mécanisme d'action spécifique à Adamax n'a été établi expérimentalement."
+    },
+    {
+      "id": 667,
+      "text": "Les mécanismes attribués au Semax, notamment ceux concernant les neurotrophines comme le BDNF, ne peuvent pas être directement extrapolés à Adamax."
+    },
+    {
+      "id": 668,
+      "text": "Les interactions potentielles avec les récepteurs neuronaux et les voies de signalisation intracellulaire restent à étudier."
+    }
+  ],
+  "history": [
+    {
+      "id": 128,
+      "year": "1980–1990",
+      "title": "Développement du Semax",
+      "text": "Développement et premières recherches sur le Semax, peptide synthétique dérivé du fragment ACTH(4-10)."
+    },
+    {
+      "id": 129,
+      "year": "2000",
+      "title": "Expansion de la recherche neuropharmacologique",
+      "text": "Développement des recherches sur les peptides neuroactifs et leurs interactions potentielles avec les mécanismes de signalisation neuronale."
+    },
+    {
+      "id": 130,
+      "year": "2010",
+      "title": "Apparition des descriptions commerciales d'Adamax",
+      "text": "Adamax commence à être présenté dans le marché des peptides de recherche comme un analogue modifié du Semax. Sa composition exacte ne bénéficie pas d'une caractérisation scientifique indépendante établie."
+    }
+  ],
+  "handling": [
+    {
+      "id": 669,
+      "text": "Manipuler uniquement dans un environnement de laboratoire adapté."
+    },
+    {
+      "id": 670,
+      "text": "Utiliser des équipements de protection individuelle appropriés lors de la manipulation du matériau."
+    },
+    {
+      "id": 671,
+      "text": "Éviter l'inhalation de poudre, le contact direct avec la peau et les yeux ainsi que toute contamination croisée."
+    },
+    {
+      "id": 672,
+      "text": "Vérifier l'identité du composé, son numéro de lot et son certificat d'analyse avant toute utilisation en recherche."
+    }
+  ],
+  "storage": [
+    {
+      "id": 95,
+      "label": "Température",
+      "text": "Respecter les conditions de température indiquées par le fabricant. Aucune température de conservation spécifique à Adamax n'est suffisamment documentée."
+    },
+    {
+      "id": 96,
+      "label": "Protection contre la lumière",
+      "text": "Conserver dans son conditionnement d'origine et à l'abri de la lumière directe."
+    },
+    {
+      "id": 97,
+      "label": "Contrôle de l'humidité",
+      "text": "Protéger de l'humidité et maintenir le flacon hermétiquement fermé."
+    },
+    {
+      "id": 98,
+      "label": "Stabilité",
+      "text": "La stabilité à long terme et la durée de conservation spécifiques à Adamax ne sont pas établies par des données scientifiques publiées."
+    }
+  ],
+  "safety": [
+    {
+      "id": 673,
+      "text": "Adamax ne dispose pas de données toxicologiques spécifiques suffisamment documentées."
+    },
+    {
+      "id": 674,
+      "text": "Son profil de tolérance et ses risques potentiels chez l'être humain restent inconnus."
+    },
+    {
+      "id": 675,
+      "text": "L'identité chimique et la pureté des produits commercialisés doivent être vérifiées par des analyses indépendantes."
+    },
+    {
+      "id": 676,
+      "text": "Les informations disponibles ne permettent pas d'établir un profil de sécurité clinique."
+    }
+  ],
+  "references": [],
+  "timeline": [],
+  "synergies": [
+    {
+      "id": 308,
+      "title": "Semax",
+      "text": "Relation structurelle revendiquée entre Adamax et Semax. Aucune étude comparative ne démontre une synergie ou une association bénéfique."
+    },
+    {
+      "id": 309,
+      "title": "Peptides neuroactifs",
+      "text": "Aucune association pharmacologique impliquant spécifiquement Adamax n'est documentée dans la littérature scientifique."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 677,
+      "text": "Les effets secondaires spécifiques à Adamax ne sont pas établis."
+    },
+    {
+      "id": 678,
+      "text": "Les risques neurologiques, cardiovasculaires et systémiques n'ont pas été suffisamment évalués."
+    },
+    {
+      "id": 679,
+      "text": "Les réactions allergiques et les éventuelles réactions d'hypersensibilité ne peuvent pas être exclues."
+    },
+    {
+      "id": 680,
+      "text": "L'absence de données cliniques ne signifie pas que le composé est dépourvu d'effets indésirables."
+    }
+  ],
+  "extraSections": [],
+  "sourceInfo": null,
+  "dosage": null,
+  "category": {
+    "id": 18,
+    "documentId": "psjw9jog1lsc8vrt0ls3zqvd",
+    "slug": "cognition-neuro",
+    "label": "Cognition & neuro",
+    "icon": "brain",
+    "translations": {
+      "en": {
+        "label": "Cognition & neuroscience"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.858Z",
+    "updatedAt": "2026-11-16T17:36:16.858Z",
+    "publishedAt": "2026-11-16T17:36:16.853Z",
+    "parent": null
+  }
+}

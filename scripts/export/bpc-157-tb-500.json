@@ -1,0 +1,578 @@
+{
+  "id": 41,
+  "documentId": "wekxmkugk7s63pmcwuydoik7",
+  "slug": "bpc-157-tb-500",
+  "name": "BPC-157 / TB-500 ",
+  "description": "Flacon combinant à parts égales deux peptides de recherche sur la réparation tissulaire : le BPC-157 et le TB-500.",
+  "short": null,
+  "price": 90,
+  "featured": false,
+  "subtitle": "Blend réparation & récupération (BPC-157 + fragment de Thymosine Bêta-4)",
+  "status": null,
+  "intro": "Ce produit rassemble deux molécules souvent étudiées côte à côte. Le BPC-157 est examiné pour son rôle dans la réparation locale des tissus (tendons, ligaments, muqueuse), alors que le TB-500, dérivé de la thymosine bêta-4, l'est pour son effet sur le déplacement des cellules. Chaque flacon de 20 mg contient les deux peptides au ratio 1:1, soit environ 10 mg de chacun. Réservé à la recherche en laboratoire.",
+  "purityNote": null,
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "This blend combines BPC-157 and TB-500 (a synthetic fragment of Thymosin Beta-4) – two of the most extensively studied recovery peptides, which are known to be complementary – in a single vial. BPC-157 targets the protection and localised repair of tissues (tendons, ligaments, digestive mucosa), whilst TB-500 promotes cell migration and more systemic regeneration. Together, they are sought after for their ability to accelerate recovery following injury and support tissue repair. The 20 mg vial contains a 1:1 mixture (i.e. approximately 10 mg of each peptide).",
+      "dosage": {
+        "notes": [],
+        "timing": "1 injection a day, preferably after training or before going to bed",
+        "halfLife": "Varies depending on the components: BPC-157 has a short plasma half-life (ranging from a few minutes to ~1–2 hours); TB-500 has a plasma half-life of a few hours with prolonged tissue retention (several days), which allows for injections to be administered at longer intervals.",
+        "cycleLabel": "6 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "20 mg vial + 2 ml BAC water = 10 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- 3 ml of BAC → 6.67 mg/ml of the blend (i.e. ~3.33 mg/ml of each peptide) → ~33 mcg of each per unit.\n- 2 ml of BAC → 10 mg/ml of blend (i.e. 5 mg/ml of each peptide) → 50 mcg of each per unit, reduced injection volume for the same dose.\n- Example: 0.5 mg of blend at 10 mg/ml (2 ml of BAC) = 0.05 ml, i.e. 5 units in a U-100 syringe.\n- Adjust the volume of BAC according to injection comfort and the target dose.",
+            "title": "Recommended dilution (20 mg vial, 1:1, U-100 syringe)"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding."
+        },
+        {
+          "text": "Active cancer or a history of cancer (angiogenesis / tissue proliferation)."
+        },
+        {
+          "text": "Known hypersensitivity to BPC-157, TB-500 or any of the excipients."
+        },
+        {
+          "text": "Pre-existing medical condition: seek medical advice before use."
+        }
+      ],
+      "stacks": [],
+      "history": [],
+      "storage": [
+        {
+          "text": "Freeze-dried powder: store in the fridge (2–8 °C), away from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "in the fridge (2–8 °C), away from light; use within ~28 days.",
+          "label": "After reconstitution (bacteriostatic water)"
+        },
+        {
+          "text": "Do not freeze; gently swirl the bottle without shaking it.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Always use bacteriostatic (BAC) water; gently swirl the vial without shaking it."
+        },
+        {
+          "text": "Vary the injection sites to avoid local irritation."
+        },
+        {
+          "text": "Start with the lowest dose and adjust according to the response."
+        },
+        {
+          "text": "Store in the fridge (2–8 °C); do not freeze; use within 28 days of reconstitution."
+        },
+        {
+          "text": "Combine quality sleep, hydration and an anti-inflammatory diet to maximise results."
+        }
+      ],
+      "subtitle": "Repair & Recovery Blend (BPC-157 + Thymosin Beta-4 fragment)",
+      "timeline": [
+        {
+          "text": "Reduced inflammation and pain, improved sense of mobility.",
+          "period": "1–3 days"
+        },
+        {
+          "text": "Visible signs of tissue repair and functional recovery.",
+          "period": "1–2 weeks"
+        },
+        {
+          "text": "More pronounced tissue regeneration, reduced pain and improved mobility.",
+          "period": "3–6 weeks"
+        },
+        {
+          "text": "Strengthening of repaired tissue and improved resilience to injury.",
+          "period": "6 weeks and over"
+        }
+      ],
+      "chemistry": [],
+      "mechanism": [
+        {
+          "text": "BPC-157: cytoprotection and localised tissue repair, support for the digestive mucosa and the regeneration of tendons and ligaments."
+        },
+        {
+          "text": "TB-500: promotes the migration of repair cells (fibroblasts, endothelial cells) to damaged areas."
+        },
+        {
+          "text": "Angiogenesis: both peptides support the formation of new blood vessels and improved tissue vascularisation."
+        },
+        {
+          "text": "Modulation of inflammation: reducing inflammatory signals to speed up resolution."
+        },
+        {
+          "text": "Complementary action: ‘targeted’ repair (BPC-157) and ‘comprehensive’ regeneration (TB-500) in a single administration."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Wound healing, skin and tendons; complements the blend’s restorative action. View product details & add →"
+        },
+        {
+          "text": "Recovery, tissue growth and sleep — an anti-ageing and performance-enhancing synergy. View details & add →"
+        },
+        {
+          "text": "Support collagen synthesis and the health of tendons and skin."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Combines the localised repair effects of BPC-157 with the systemic regenerative effects of TB-500.",
+          "title": "Repair synergy"
+        },
+        {
+          "text": "Supports faster recovery following injury, intense exercise or surgery.",
+          "title": "Accelerated recovery"
+        },
+        {
+          "text": "Helps to reduce inflammation and discomfort associated with tissue damage.",
+          "title": "Anti-inflammatory"
+        },
+        {
+          "text": "It specifically targets the health of tendons, ligaments and joints.",
+          "title": "Tendons & ligaments"
+        },
+        {
+          "text": "May improve mobility and flexibility as the course of treatment progresses.",
+          "title": "Mobility"
+        },
+        {
+          "text": "One vial, one injection for two complementary peptides.",
+          "title": "Practicality"
+        }
+      ],
+      "description": "A blend combining BPC-157 and TB-500. It is marketed for tissue repair, cell migration and recovery.",
+      "sideEffects": [
+        {
+          "text": "Redness or mild irritation at the injection site."
+        },
+        {
+          "text": "Mild headaches or temporary tiredness at the start of the treatment programme."
+        },
+        {
+          "text": "Nausea (rare)."
+        },
+        {
+          "text": "Blend is generally well tolerated; side effects are rare and temporary."
+        },
+        {
+          "text": "Pregnancy, breastfeeding or a pre-existing condition: seek medical advice."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "The two peptides act on complementary repair pathways. Combining them in a single vial simplifies the protocol whilst addressing both localised repair and systemic regeneration.\n- BPC-157: targeted repair (tendons, ligaments, intestine), cellular protection.\n- TB-500: cell migration and broader tissue regeneration.\n- Ideal for severe injuries, post-exercise recovery and post-operative care.",
+          "title": "Why a BPC-157/TB-500 blend?"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:20.790Z",
+  "updatedAt": "2026-11-24T19:50:09.763Z",
+  "publishedAt": "2026-11-24T19:50:09.301Z",
+  "image": {
+    "id": 84,
+    "documentId": "zcdgr23cxypxcoshm2fpudjd",
+    "name": "08CB4A51-AFAD-4A3F-AF63-5C3A9D3680EB.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4.png",
+        "hash": "large_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4",
+        "mime": "image/png",
+        "name": "large_08CB4A51-AFAD-4A3F-AF63-5C3A9D3680EB.png",
+        "path": null,
+        "size": 1772.07,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1772071
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4.png",
+        "hash": "small_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4",
+        "mime": "image/png",
+        "name": "small_08CB4A51-AFAD-4A3F-AF63-5C3A9D3680EB.png",
+        "path": null,
+        "size": 501.49,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 501492
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4.png",
+        "hash": "medium_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4",
+        "mime": "image/png",
+        "name": "medium_08CB4A51-AFAD-4A3F-AF63-5C3A9D3680EB.png",
+        "path": null,
+        "size": 1055.38,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1055381
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4.png",
+        "hash": "thumbnail_08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4",
+        "mime": "image/png",
+        "name": "thumbnail_08CB4A51-AFAD-4A3F-AF63-5C3A9D3680EB.png",
+        "path": null,
+        "size": 60.25,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60249
+      }
+    },
+    "hash": "08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 638.76,
+    "url": "/uploads/08_CB_4_A51_AFAD_4_A3_F_AF_63_5_C3_A9_D3680_EB_67137c21e4.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:11:42.057Z",
+    "updatedAt": "2026-11-16T22:11:42.057Z",
+    "publishedAt": "2026-11-16T22:11:42.057Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [],
+  "highlights": [
+    {
+      "id": 87,
+      "title": "Synergie de réparation",
+      "text": "Combine la réparation localisée du BPC-157 et la régénération systémique du TB-500."
+    },
+    {
+      "id": 88,
+      "title": "Récupération accélérée",
+      "text": "Soutient une récupération plus rapide après blessure, effort intense ou intervention."
+    },
+    {
+      "id": 89,
+      "title": "Anti-inflammatoire",
+      "text": "Contribue à réduire l'inflammation et l'inconfort associés aux lésions tissulaires."
+    },
+    {
+      "id": 90,
+      "title": "Tendons & ligaments",
+      "text": "Cible particulièrement la santé des tendons, ligaments et articulations."
+    },
+    {
+      "id": 91,
+      "title": "Mobilité",
+      "text": "Peut améliorer la mobilité et la souplesse au fil de la cure."
+    },
+    {
+      "id": 92,
+      "title": "Praticité",
+      "text": "Un seul flacon, une seule injection pour deux peptides complémentaires."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 223,
+      "text": "BPC-157 : cytoprotection et réparation tissulaire localisée, soutien de la muqueuse digestive et de la régénération des tendons/ligaments."
+    },
+    {
+      "id": 224,
+      "text": "TB-500 : favorise la migration des cellules réparatrices (fibroblastes, cellules endothéliales) vers les zones lésées."
+    },
+    {
+      "id": 225,
+      "text": "Angiogenèse : les deux peptides soutiennent la formation de nouveaux vaisseaux et une meilleure vascularisation des tissus."
+    },
+    {
+      "id": 226,
+      "text": "Modulation de l'inflammation : réduction des signaux inflammatoires pour accélérer la résolution."
+    },
+    {
+      "id": 227,
+      "text": "Action complémentaire : réparation « ciblée » (BPC-157) et régénération « globale » (TB-500) dans une même administration."
+    }
+  ],
+  "history": [],
+  "handling": [
+    {
+      "id": 228,
+      "text": "Utiliser toujours de l'eau bactériostatique (BAC) ; faire tourner doucement le flacon sans le secouer."
+    },
+    {
+      "id": 229,
+      "text": "Alterner les sites d'injection pour éviter les irritations locales."
+    },
+    {
+      "id": 230,
+      "text": "Commencer par la dose la plus basse et ajuster selon la réponse."
+    },
+    {
+      "id": 231,
+      "text": "Conserver au réfrigérateur (2 – 8 °C), ne pas congeler ; utiliser dans les 28 jours après reconstitution."
+    },
+    {
+      "id": 232,
+      "text": "Associer sommeil de qualité, hydratation et alimentation anti-inflammatoire pour maximiser les résultats."
+    }
+  ],
+  "storage": [
+    {
+      "id": 34,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière."
+    },
+    {
+      "id": 35,
+      "label": "Après reconstitution (eau bactériostatique)",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser dans les ~28 jours."
+    },
+    {
+      "id": 36,
+      "label": "Note",
+      "text": "Ne pas congeler ; faire tourner doucement le flacon sans le secouer."
+    }
+  ],
+  "safety": [
+    {
+      "id": 233,
+      "text": "Grossesse et allaitement."
+    },
+    {
+      "id": 234,
+      "text": "Cancer actif ou antécédent de cancer (angiogenèse / prolifération tissulaire)."
+    },
+    {
+      "id": 235,
+      "text": "Hypersensibilité connue au BPC-157, au TB-500 ou à un excipient."
+    },
+    {
+      "id": 236,
+      "text": "Pathologie préexistante : demander un avis médical avant usage."
+    }
+  ],
+  "references": [
+    {
+      "id": 32,
+      "label": "Recherche PubMed : BPC-157",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157"
+    },
+    {
+      "id": 33,
+      "label": "Recherche PubMed : thymosin beta-4",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=thymosin+beta-4"
+    },
+    {
+      "id": 34,
+      "label": "Thymosine bêta-4 — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Thymosin_beta-4"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 34,
+      "number": "01",
+      "period": "1 – 3 jours",
+      "text": "Réduction de l'inflammation et de la douleur, sensation de mobilité améliorée."
+    },
+    {
+      "id": 35,
+      "number": "02",
+      "period": "1 – 2 semaines",
+      "text": "Début visible de la réparation tissulaire et de la récupération fonctionnelle."
+    },
+    {
+      "id": 36,
+      "number": "03",
+      "period": "3 – 6 semaines",
+      "text": "Régénération plus marquée des tissus, réduction des douleurs et gain de mobilité."
+    },
+    {
+      "id": 37,
+      "number": "04",
+      "period": "6 semaines et +",
+      "text": "Consolidation des tissus réparés et meilleure résilience aux blessures."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 93,
+      "title": "GHK-Cu",
+      "text": "Cicatrisation, peau et tendons ; complète l'action réparatrice du blend. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 94,
+      "title": "CJC-1295 / Ipamorelin",
+      "text": "Récupération, croissance tissulaire et sommeil — synergie anti-âge et athlétique. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 95,
+      "title": "Collagène + Vitamine C",
+      "text": "Soutiennent la synthèse de collagène et la qualité des tendons et de la peau."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 237,
+      "text": "Rougeur ou légère irritation au site d'injection."
+    },
+    {
+      "id": 238,
+      "text": "Maux de tête légers ou fatigue passagère en début de protocole."
+    },
+    {
+      "id": 239,
+      "text": "Nausées (rare)."
+    },
+    {
+      "id": 240,
+      "text": "Blend généralement bien toléré ; effets rares et temporaires."
+    },
+    {
+      "id": 241,
+      "text": "Grossesse, allaitement ou pathologie préexistante : demander un avis médical."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 16,
+      "title": "Pourquoi un blend BPC-157 / TB-500 ?",
+      "level": 2,
+      "position": 1,
+      "text": "Les deux peptides agissent sur des voies complémentaires de la réparation. Les combiner dans un même flacon simplifie le protocole tout en couvrant à la fois la réparation localisée et la régénération systémique.\n- BPC-157 : réparation ciblée (tendons, ligaments, intestin), protection cellulaire.\n- TB-500 : migration cellulaire et régénération plus large des tissus.\n- Idéal pour les blessures sévères, la récupération post-effort et le post-opératoire."
+    }
+  ],
+  "sourceInfo": {
+    "id": 11,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/bpc157-tb500",
+    "sourceSlug": "bpc157-tb500",
+    "sourceSku": "BB20",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Réparation & Régénération",
+    "editorialCategory": "Réparation & Récupération",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 11,
+    "cycleLabel": "6 sem. + 4 pause",
+    "cycleWeeks": 6,
+    "pauseWeeks": 4,
+    "timing": "1 injection par jour, de préférence après l'entraînement ou avant le coucher",
+    "halfLife": "Variable selon les composants : le BPC-157 a une demi-vie plasmatique courte (de quelques minutes à ~1-2 h) ; le TB-500 a une demi-vie plasmatique de quelques heures avec une rétention tissulaire prolongée (plusieurs jours), ce qui autorise des injections plus espacées.",
+    "applicationText": null,
+    "sourceContent": "4\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n0.5 mg\nUsage courant\nDosage le plus utilisé\n0.5–1 mg\nÉlevé\nUtilisateurs expérimentés\n1.5 mg\nCycle 6 sem. + 4 pause\nTiming 1 injection par jour, de préférence après l'entraînement ou avant le coucher\nDemi-vie Variable selon les composants : le BPC-157 a une demi-vie plasmatique courte (de quelques minutes à ~1-2 h) ; le TB-500 a une demi-vie plasmatique de quelques heures avec une rétention tissulaire prolongée (plusieurs jours), ce qui autorise des injections plus espacées.\nReconstitution\n20 mg\nfiole\n+\n2 ml\neau BAC\n=\n10\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/bpc157-tb500#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 31,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "0.5 mg",
+        "valueMin": 0.5,
+        "valueMax": 0.5,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 32,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "0.5–1 mg",
+        "valueMin": 0.5,
+        "valueMax": 1,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 33,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "1.5 mg",
+        "valueMin": 1.5,
+        "valueMax": 1.5,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 5,
+      "vialAmountText": "20 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "10 mg/ml",
+      "resultValue": 10,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=bpc157-tb500",
+      "originalText": "20 mg fiole + 2 ml eau BAC = 10 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 24,
+        "title": "Dilution recommandée (fiole 20 mg 1:1, seringue U-100)",
+        "text": "- 3 ml de BAC → 6,67 mg/ml de blend (soit ~3,33 mg/ml de chaque peptide) → ~33 mcg de chaque par unité.\n- 2 ml de BAC → 10 mg/ml de blend (soit 5 mg/ml de chaque peptide) → 50 mcg de chaque par unité, volume d'injection réduit pour une même dose.\n- Exemple : 0,5 mg de blend à 10 mg/ml (2 ml de BAC) = 0,05 ml, soit 5 unités sur une seringue U-100.\n- Adapter le volume de BAC selon le confort de prélèvement et la dose visée."
+      }
+    ],
+    "extraStats": []
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "id": 52,
+  "documentId": "xvkjpulia5f81aqta1r5kv9q",
+  "slug": "klow",
+  "name": "KLOW ",
+  "description": "Variante de GLOW à laquelle on a ajouté le KPV, ce qui élargit l'étude à l'inflammation et à l'immunité.",
+  "short": null,
+  "price": 99.99,
+  "featured": false,
+  "subtitle": "Blend GHK-Cu + BPC-157 + TB-500 + KPV",
+  "status": null,
+  "intro": "KLOW reprend le trio de GLOW (GHK-Cu, BPC-157, TB-500) et y ajoute un quatrième peptide, le KPV, examiné pour ses propriétés anti-inflammatoires et immunomodulatrices. Il permet ainsi de travailler sur la peau et la réparation tissulaire comme sur l'inflammation et la muqueuse digestive. La répartition la plus courante est de 62,5 % de GHK-Cu, le reste étant partagé à parts égales de 12,5 % entre les autres peptides. Réservé à la recherche en laboratoire.",
+  "purityNote": null,
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "KLOW is the enhanced version of the GLOW stack: the core combination of GHK-Cu + TB-500 + BPC-157 is supplemented by KPV, a tripeptide with powerful anti-inflammatory and immunomodulatory properties. KLOW therefore addresses tissue repair, recovery and skin radiance, as well as providing anti-inflammatory support, digestive comfort, immunomodulation and overall balance. It is the most comprehensive stack for those suffering from chronic inflammation, digestive discomfort or immune imbalances. For research use only. In the most common KLOW blend, the breakdown is 62.5% GHK-Cu and 12.5% other peptides.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "We stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "In the evening or before bed (night-time recovery), after training, or as part of your daily routine for ongoing support. Regularity and consistency are key.",
+        "halfLife": "Varies depending on the compound: GHK-Cu, BPC-157 and KPV have a short plasma half-life (ranging from one minute to approximately 1–2 hours); TB-500 has a plasma half-life of a few hours with prolonged tissue retention (several days).",
+        "cycleLabel": "8 weeks + 2 breaks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "- Subcutaneous (SC) or intramuscular (IM) injection.\n- Recommended sites: abdomen, thighs, upper arms (back), hips.\n- Needles: 29G–31G, 4 to 8 mm (SC); 25G–27G (IM).\n- Reconstitute with bacteriostatic water; observe sterile technique; never reuse needles.",
+            "title": "Method of administration"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Weeks 1–2",
+            "durationLabel": "2 weeks"
+          },
+          {
+            "periodLabel": "Week 3",
+            "durationLabel": "1 week"
+          },
+          {
+            "periodLabel": "Week 4",
+            "durationLabel": "1 week"
+          },
+          {
+            "periodLabel": "Weeks 5–8",
+            "durationLabel": "4 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding."
+        },
+        {
+          "text": "Active cancer or a history of cancer (proliferation/angiogenesis: GHK-Cu, TB-500, BPC-157)."
+        },
+        {
+          "text": "Autoimmune disease or immunosuppression: exercise caution (KPV-related immunomodulation)."
+        },
+        {
+          "text": "Wilson’s disease or copper metabolism disorder (GHK-Cu); severe, uncontrolled infection."
+        },
+        {
+          "text": "Known hypersensitivity to any of the peptides."
+        }
+      ],
+      "stacks": [],
+      "history": [],
+      "storage": [
+        {
+          "text": "Freeze-dried powder: store in the fridge (2–8 °C), away from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "in the fridge (2–8 °C), away from light; use within the following weeks (up to ~8–10 weeks depending on storage conditions).",
+          "label": "After reconstitution (bacteriostatic water)"
+        },
+        {
+          "text": "Never freeze the reconstituted solution.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Start with a low dose and adjust according to the individual’s response."
+        },
+        {
+          "text": "Consistency is key: moderate and consistent doses deliver better long-term results."
+        },
+        {
+          "text": "Reconstitute with bacteriostatic water; never freeze reconstituted peptides."
+        },
+        {
+          "text": "Store in the fridge (2°C – 8°C), away from light; use within approximately 10 weeks of reconstitution."
+        },
+        {
+          "text": "Use a fine needle (29G–31G, 4–8 mm for SC) and sterile equipment; never reuse needles."
+        },
+        {
+          "text": "Follow the cycles and allow for appropriate breaks between each cycle."
+        }
+      ],
+      "subtitle": "GHK-Cu + BPC-157 + TB-500 + KPV blend",
+      "timeline": [
+        {
+          "text": "Improved sleep, less pain and digestive discomfort, and more flexible joints.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Faster recovery, reduced inflammation, improved mobility, and better digestion.",
+          "period": "Weeks 3–4"
+        },
+        {
+          "text": "Stronger tissues, visible healing, healthier skin, improved overall balance.",
+          "period": "Weeks 5–6"
+        },
+        {
+          "text": "Long-lasting results, ongoing regeneration, improved digestive and immune health.",
+          "period": "In the long term"
+        }
+      ],
+      "chemistry": [],
+      "mechanism": [
+        {
+          "text": "GHK-Cu (Copper Peptide): stimulates fibroblasts, increases the synthesis of collagen (I, III, IV), elastin and glycosaminoglycans; a powerful antioxidant; accelerates wound healing and supports hair health."
+        },
+        {
+          "text": "TB-500: promotes cell migration and systemic tissue repair, improves flexibility and mobility, supports recovery, and reduces inflammation and tissue stress."
+        },
+        {
+          "text": "BPC-157: localised repair of soft tissues, muscles, tendons and ligaments; stimulates angiogenesis; protects and repairs the gastric and intestinal mucosa; has anti-inflammatory and wound-healing effects."
+        },
+        {
+          "text": "KPV (Lysine–Proline–Valine): inhibits pro-inflammatory cytokines (TNF-α, IL-6, IL-1β), modulates the NF-κB and MAPK signalling pathways and neutrophil migration, soothes the intestinal mucosa, regulates the immune response and supports mental clarity."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Antioxidants, omega-3s and polyphenols enhance the effects of KPV."
+        },
+        {
+          "text": "A co-factor in collagen synthesis."
+        },
+        {
+          "text": "Support the immune system, tissue repair and recovery."
+        },
+        {
+          "text": "Deep repair and immune regulation."
+        },
+        {
+          "text": "Version without KPV, focusing on skin, aesthetics and recovery if the anti-inflammatory component is not required. View the product details & add →"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Supports the repair of muscles, tendons, ligaments and connective tissue.",
+          "title": "Tissue repair"
+        },
+        {
+          "text": "Protects and repairs the intestinal lining; soothes digestive discomfort (KPV).",
+          "title": "Digestive comfort"
+        },
+        {
+          "text": "Anti-inflammatory and immunomodulatory action (KPV) to promote overall balance in the body.",
+          "title": "Anti-inflammatory & balance"
+        },
+        {
+          "text": "Stimulates collagen, elastin and glycosaminoglycans for firmer, more radiant skin.",
+          "title": "Healthy, radiant skin"
+        },
+        {
+          "text": "Faster recovery, greater flexibility and reduced stiffness.",
+          "title": "Recovery & mobility"
+        }
+      ],
+      "description": "A version of the GLOW blend to which the KPV peptide has been added. It is described as also covering areas of research relating to inflammation and immunomodulation.",
+      "sideEffects": [
+        {
+          "text": "As this is a blend (GHK-Cu + BPC-157 + TB-500 + KPV), the reported effects are the combined effects of its components."
+        },
+        {
+          "text": "Reactions at the injection site (redness, discomfort), exacerbated by the addition of KPV, are frequently reported."
+        },
+        {
+          "text": "The following may be observed: nausea or transient dizziness, often associated with TB-500."
+        },
+        {
+          "text": "A metallic taste or local irritation associated with the copper in GHK-Cu; rare hypersensitivity reactions linked to KPV."
+        },
+        {
+          "text": "Temporary fatigue reported at the start of use."
+        },
+        {
+          "text": "Caution is advised with prolonged use: there are reports of a theoretical copper overload (GHK-Cu). Avoid use in cases of active cancer or severe infection."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "KLOW = the core combination of GHK-Cu + TB-500 + BPC-157, enriched with KPV. Together, they support repair, recovery, regeneration AND anti-inflammatory, digestive and immune functions.\n- GHK-Cu — Restructuring & regeneration: collagen, elastin, skin radiance, wound healing, hair health.\n- TB-500 — Recovery & mobility: muscle and tendon recovery, flexibility, tissue regeneration.\n- BPC-157 — Repair & comfort: tissue repair, digestive comfort, reduction of inflammation.\n- KPV — Anti-inflammatory & immunity: pro-inflammatory cytokines, intestinal mucosa, immunomodulation.",
+          "title": "The complete stack (core + KPV)"
+        },
+        {
+          "text": "KPV provides the missing piece for those whose results are hampered by inflammation or digestive issues.\n- Digestive discomfort: bloating, IBS, leaky gut.\n- Inflammation: joint pain, tendinitis, bursitis.\n- Sensitive skin: inflammatory acne, eczema, psoriasis, rosacea.\n- Immune imbalance and the pursuit of overall wellbeing.",
+          "title": "Who is KLOW for?"
+        },
+        {
+          "text": "KLOW is described as optimising the body’s natural ability to recover, whilst a healthy lifestyle remains the foundation of any lasting transformation.\n- Sleep: 7 to 9 hours of good-quality sleep.\n- Anti-inflammatory diet: protein, antioxidants, omega-3, zinc, vitamin C, magnesium.\n- Hydration: aim for 30 to 40 ml of water per kg of body weight per day.\n- Stress management and regular physical activity.",
+          "title": "There can be no regeneration without foundations"
+        },
+        {
+          "text": "- For research use only — not intended for human or animal consumption.\n- Highly purified peptides (purity > 98 per cent), traceable by batch.\n- Consult a healthcare professional before use.",
+          "title": "Safety, quality & transparency"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:23.706Z",
+  "updatedAt": "2026-11-24T19:58:08.488Z",
+  "publishedAt": "2026-11-24T19:58:08.096Z",
+  "image": {
+    "id": 76,
+    "documentId": "j8msqam0wxas30e6p14xeqkw",
+    "name": "07133D79-5246-4B06-9D19-27E33673A796.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4.png",
+        "hash": "large_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4",
+        "mime": "image/png",
+        "name": "large_07133D79-5246-4B06-9D19-27E33673A796.png",
+        "path": null,
+        "size": 1768.23,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1768234
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4.png",
+        "hash": "small_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4",
+        "mime": "image/png",
+        "name": "small_07133D79-5246-4B06-9D19-27E33673A796.png",
+        "path": null,
+        "size": 495.1,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 495098
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4.png",
+        "hash": "medium_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4",
+        "mime": "image/png",
+        "name": "medium_07133D79-5246-4B06-9D19-27E33673A796.png",
+        "path": null,
+        "size": 1047.89,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1047888
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4.png",
+        "hash": "thumbnail_07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4",
+        "mime": "image/png",
+        "name": "thumbnail_07133D79-5246-4B06-9D19-27E33673A796.png",
+        "path": null,
+        "size": 58.52,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 58522
+      }
+    },
+    "hash": "07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 690.35,
+    "url": "/uploads/07133_D79_5246_4_B06_9_D19_27_E33673_A796_e14167b8b4.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:34:09.848Z",
+    "updatedAt": "2026-11-16T21:34:09.848Z",
+    "publishedAt": "2026-11-16T21:34:09.849Z"
+  },
+  "facts": [],
+  "chemistry": [],
+  "highlights": [
+    {
+      "id": 198,
+      "title": "Réparation tissulaire",
+      "text": "Soutien de la réparation des muscles, tendons, ligaments et tissus conjonctifs."
+    },
+    {
+      "id": 199,
+      "title": "Confort digestif",
+      "text": "Protection et réparation de la muqueuse intestinale, apaisement des inconforts digestifs (KPV)."
+    },
+    {
+      "id": 200,
+      "title": "Anti-inflammatoire & équilibre",
+      "text": "Action anti-inflammatoire et immunomodulatrice (KPV) pour un équilibre global du corps."
+    },
+    {
+      "id": 201,
+      "title": "Peau saine & éclatante",
+      "text": "Stimulation du collagène, de l'élastine et des glycosaminoglycanes pour une peau plus ferme et éclatante."
+    },
+    {
+      "id": 202,
+      "title": "Récupération & mobilité",
+      "text": "Récupération plus rapide, meilleure flexibilité et réduction des raideurs."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 458,
+      "text": "GHK-Cu (Copper Peptide) : stimule les fibroblastes, augmente la synthèse de collagène (I, III, IV), d'élastine et de glycosaminoglycanes, puissant antioxydant, accélère la cicatrisation et soutient la santé capillaire."
+    },
+    {
+      "id": 459,
+      "text": "TB-500 : favorise la migration cellulaire et la réparation systémique des tissus, améliore la souplesse et la mobilité, soutient la récupération, réduit l'inflammation et le stress tissulaire."
+    },
+    {
+      "id": 460,
+      "text": "BPC-157 : réparation localisée des tissus mous, muscles, tendons et ligaments, stimule l'angiogenèse, protège et répare la muqueuse gastrique/intestinale, effet anti-inflammatoire et cicatrisant."
+    },
+    {
+      "id": 461,
+      "text": "KPV (Lysine–Proline–Valine) : inhibe les cytokines pro-inflammatoires (TNF-α, IL-6, IL-1β), module les voies NF-κB / MAPK et la migration des neutrophiles, apaise la muqueuse intestinale, régule la réponse immunitaire et soutient la clarté mentale."
+    }
+  ],
+  "history": [],
+  "handling": [
+    {
+      "id": 462,
+      "text": "Commencer par une dose basse et ajuster selon la réponse individuelle."
+    },
+    {
+      "id": 463,
+      "text": "La régularité est la clé : des doses modérées et constantes offrent de meilleurs résultats à long terme."
+    },
+    {
+      "id": 464,
+      "text": "Reconstituer avec de l'eau bactériostatique ; ne jamais congeler les peptides reconstitués."
+    },
+    {
+      "id": 465,
+      "text": "Conserver au réfrigérateur (2°C – 8°C), à l'abri de la lumière ; utiliser dans les ~10 semaines après reconstitution."
+    },
+    {
+      "id": 466,
+      "text": "Utiliser une aiguille fine (29G – 31G, 4 à 8 mm pour SC) et du matériel stérile ; ne jamais réutiliser les aiguilles."
+    },
+    {
+      "id": 467,
+      "text": "Respecter les cycles et prévoir des pauses adaptées entre chaque cycle."
+    }
+  ],
+  "storage": [
+    {
+      "id": 68,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière."
+    },
+    {
+      "id": 69,
+      "label": "Après reconstitution (eau bactériostatique)",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser dans les semaines suivantes (jusqu'à ~8-10 semaines selon conservation)."
+    },
+    {
+      "id": 70,
+      "label": "Note",
+      "text": "Ne jamais congeler la solution reconstituée."
+    }
+  ],
+  "safety": [
+    {
+      "id": 468,
+      "text": "Grossesse et allaitement."
+    },
+    {
+      "id": 469,
+      "text": "Cancer actif ou antécédent de cancer (prolifération / angiogenèse : GHK-Cu, TB-500, BPC-157)."
+    },
+    {
+      "id": 470,
+      "text": "Maladie auto-immune ou immunodépression : prudence (immunomodulation liée au KPV)."
+    },
+    {
+      "id": 471,
+      "text": "Maladie de Wilson ou trouble du métabolisme du cuivre (GHK-Cu) ; infection sévère non maîtrisée."
+    },
+    {
+      "id": 472,
+      "text": "Hypersensibilité connue à l'un des peptides."
+    }
+  ],
+  "references": [
+    {
+      "id": 64,
+      "label": "GHK-Cu — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/GHK-Cu"
+    },
+    {
+      "id": 65,
+      "label": "Recherche PubMed : BPC-157",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157"
+    },
+    {
+      "id": 66,
+      "label": "Recherche PubMed : KPV peptide anti-inflammatory",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=KPV+peptide+anti-inflammatory"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 79,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Amélioration du sommeil, moins de douleurs et d'inconfort digestif, articulations plus souples."
+    },
+    {
+      "id": 80,
+      "number": "02",
+      "period": "Semaines 3-4",
+      "text": "Récupération plus rapide, inflammation réduite, meilleure mobilité, digestion apaisée."
+    },
+    {
+      "id": 81,
+      "number": "03",
+      "period": "Semaines 5-6",
+      "text": "Tissus plus forts, cicatrisation visible, peau plus saine, équilibre global amélioré."
+    },
+    {
+      "id": 82,
+      "number": "04",
+      "period": "À long terme",
+      "text": "Résultats durables, régénération continue, meilleur confort digestif et immunitaire."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 203,
+      "title": "Alimentation anti-inflammatoire",
+      "text": "Antioxydants, oméga-3 et polyphénols renforcent l'action du KPV."
+    },
+    {
+      "id": 204,
+      "title": "Vitamine C",
+      "text": "Cofacteur de la synthèse du collagène."
+    },
+    {
+      "id": 205,
+      "title": "Zinc & Magnésium",
+      "text": "Soutiennent l'immunité, la réparation et la récupération."
+    },
+    {
+      "id": 206,
+      "title": "Sommeil de qualité",
+      "text": "Réparation en profondeur et régulation immunitaire."
+    },
+    {
+      "id": 207,
+      "title": "GLOW",
+      "text": "Version sans KPV, axée peau/esthétique/récupération si le volet anti-inflammatoire n'est pas nécessaire. Voir la fiche & ajouter →"
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 474,
+      "text": "S'agissant d'un blend (GHK-Cu + BPC-157 + TB-500 + KPV), les effets rapportés cumulent ceux des composants."
+    },
+    {
+      "id": 475,
+      "text": "Réactions au point d'injection (rougeur, gêne), majorées par l'ajout de KPV, fréquemment décrites."
+    },
+    {
+      "id": 476,
+      "text": "Peuvent être observés : nausées ou étourdissements transitoires, souvent rattachés au TB-500."
+    },
+    {
+      "id": 477,
+      "text": "Goût métallique ou irritation locale associés au cuivre du GHK-Cu ; rares réactions d'hypersensibilité liées au KPV."
+    },
+    {
+      "id": 478,
+      "text": "Fatigue passagère décrite en début d'utilisation."
+    },
+    {
+      "id": 479,
+      "text": "Prudence en cas d'usage prolongé : une surcharge théorique en cuivre (GHK-Cu) est évoquée. À éviter en cas de cancer actif ou d'infection sévère."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 37,
+      "title": "Le stack complet (core + KPV)",
+      "level": 2,
+      "position": 1,
+      "text": "KLOW = le cœur commun GHK-Cu + TB-500 + BPC-157, enrichi du KPV. Ensemble, ils couvrent réparation, récupération, régénération ET anti-inflammatoire/digestif/immunitaire.\n- GHK-Cu — Restructurer & régénérer : collagène, élastine, éclat de la peau, cicatrisation, santé capillaire.\n- TB-500 — Récupération & mobilité : récupération musculaire et tendineuse, souplesse, régénération des tissus.\n- BPC-157 — Réparation & confort : réparation des tissus, confort digestif, réduction de l'inflammation.\n- KPV — Anti-inflammatoire & immunité : cytokines pro-inflammatoires, muqueuse intestinale, immunomodulation."
+    },
+    {
+      "id": 38,
+      "title": "KLOW pour qui ?",
+      "level": 2,
+      "position": 2,
+      "text": "Le KPV apporte la pièce manquante pour ceux dont l'inflammation ou la digestion freine les résultats.\n- Inconfort digestif : ballonnements, SII, perméabilité intestinale.\n- Inflammations : douleurs articulaires, tendinites, bursites.\n- Peau réactive : acné inflammatoire, eczéma, psoriasis, rosacée.\n- Déséquilibre immunitaire et recherche d'un bien-être global."
+    },
+    {
+      "id": 39,
+      "title": "Aucune régénération sans fondations",
+      "level": 2,
+      "position": 3,
+      "text": "KLOW est décrit comme optimisant les capacités naturelles de récupération, l'hygiène de vie restant le socle de toute transformation durable.\n- Sommeil : 7 à 9 heures de qualité.\n- Nutrition anti-inflammatoire : protéines, antioxydants, oméga-3, zinc, vitamine C, magnésium.\n- Hydratation : viser 30 à 40 ml d'eau par kg de poids corporel par jour.\n- Gestion du stress et activité physique régulière."
+    },
+    {
+      "id": 40,
+      "title": "Sécurité, qualité & transparence",
+      "level": 2,
+      "position": 4,
+      "text": "- À usage recherche uniquement — non destiné à la consommation humaine ni animale.\n- Peptides hautement purifiés (pureté > 98 %), traçabilité lot par lot.\n- Consulter un professionnel de santé avant toute utilisation."
+    }
+  ],
+  "sourceInfo": {
+    "id": 22,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/klow",
+    "sourceSlug": "klow",
+    "sourceSku": "KLOW80",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Immunité & Inflammation",
+    "editorialCategory": "Blends · Peau, Récupération & Régénération",
+    "sourceBadge": "Non approuvé",
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "KLOW est la version enrichie du stack GLOW : au cœur commun GHK-Cu + TB-500 + BPC-157 s'ajoute le KPV, un tripeptide aux puissantes propriétés anti-inflammatoires et immunomodulatrices. KLOW couvre ainsi à la fois la réparation tissulaire, la récupération et l'éclat de la peau ET un volet anti-inflammatoire, confort digestif, immunomodulation et équilibre global. C'est le stack le plus complet pour ceux qui souffrent d'inflammation chronique, d'inconfort digestif ou de déséquilibres immunitaires. À usage recherche uniquement. Dans un mélange KLOW le plus courant, la répartition est de 62,5% pour le GHK-Cu et 12,5% pour les autres Peptides. À usage recherche uniquement — non destiné à la consommation humaine ni animale.\nPeptides hautement purifiés (pureté > 98 %), traçabilité lot par lot.\nConsulter un professionnel de santé avant toute utilisation. ⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 14,
+    "documentId": "p1b3fef8xe4fbi5slwec9hgv",
+    "slug": "peau-esthetique",
+    "label": "Peau & esthétique",
+    "icon": "droplet",
+    "translations": {
+      "en": {
+        "label": "Skin & Beauty"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.801Z",
+    "updatedAt": "2026-11-16T17:36:16.801Z",
+    "publishedAt": "2026-11-16T17:36:16.798Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 45,
+      "label": "80 ml ",
+      "price": 99.99,
+      "image": {
+        "id": 138,
+        "documentId": "pidl8zbx3a5ls4xyfhv5hxvm",
+        "name": "klow-80.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_klow_80_f43a5be073.jpeg",
+            "hash": "large_klow_80_f43a5be073",
+            "mime": "image/jpeg",
+            "name": "large_klow-80.jpeg",
+            "path": null,
+            "size": 178.26,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 178257
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_klow_80_f43a5be073.jpeg",
+            "hash": "small_klow_80_f43a5be073",
+            "mime": "image/jpeg",
+            "name": "small_klow-80.jpeg",
+            "path": null,
+            "size": 61.49,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 61489
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_klow_80_f43a5be073.jpeg",
+            "hash": "medium_klow_80_f43a5be073",
+            "mime": "image/jpeg",
+            "name": "medium_klow-80.jpeg",
+            "path": null,
+            "size": 115.92,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 115915
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_klow_80_f43a5be073.jpeg",
+            "hash": "thumbnail_klow_80_f43a5be073",
+            "mime": "image/jpeg",
+            "name": "thumbnail_klow-80.jpeg",
+            "path": null,
+            "size": 9.89,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9891
+          }
+        },
+        "hash": "klow_80_f43a5be073",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 234.11,
+        "url": "/uploads/klow_80_f43a5be073.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:06:59.888Z",
+        "updatedAt": "2026-11-18T13:06:59.888Z",
+        "publishedAt": "2026-11-18T13:06:59.889Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 22,
+    "cycleLabel": "8 sem. + 2 pause",
+    "cycleWeeks": 8,
+    "pauseWeeks": 2,
+    "timing": "Le soir ou avant le coucher (récupération nocturne), après l'entraînement, ou au quotidien pour un soutien continu. La régularité et la constance sont la clé.",
+    "halfLife": "Variable selon les composants : GHK-Cu, BPC-157 et KPV ont une demi-vie plasmatique courte (de la minute à ~1-2 h) ; TB-500 a une demi-vie plasmatique de quelques heures avec une rétention tissulaire prolongée (plusieurs jours).",
+    "applicationText": null,
+    "sourceContent": "4\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n2 mg\nUsage courant\nDosage le plus utilisé\n2–5 mg\nÉlevé\nUtilisateurs expérimentés\n5 mg\nCycle 8 sem. + 2 pause\nTiming Le soir ou avant le coucher (récupération nocturne), après l'entraînement, ou au quotidien pour un soutien continu. La régularité et la constance sont la clé.\nDemi-vie Variable selon les composants : GHK-Cu, BPC-157 et KPV ont une demi-vie plasmatique courte (de la minute à ~1-2 h) ; TB-500 a une demi-vie plasmatique de quelques heures avec une rétention tissulaire prolongée (plusieurs jours).\nProtocole de titration\n1\nSemaines 1-2\n2 sem.\n2 mg\n2\nSemaine 3\n1 sem.\n3 mg\n3\nSemaine 4\n1 sem.\n4 mg\n4\nSemaines 5-8\n4 sem.\n5 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/klow#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 64,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 65,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "2–5 mg",
+        "valueMin": 2,
+        "valueMax": 5,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 66,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "5 mg",
+        "valueMin": 5,
+        "valueMax": 5,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 37,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Semaines 1-2",
+        "periodUnit": "semaine",
+        "periodStart": 1,
+        "periodEnd": 2,
+        "openEnded": false,
+        "durationLabel": "2 sem.",
+        "durationWeeks": 2,
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 38,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Semaine 3",
+        "periodUnit": "semaine",
+        "periodStart": 3,
+        "periodEnd": 3,
+        "openEnded": false,
+        "durationLabel": "1 sem.",
+        "durationWeeks": 1,
+        "valueText": "3 mg",
+        "valueMin": 3,
+        "valueMax": 3,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 39,
+        "step": 3,
+        "position": 3,
+        "periodLabel": "Semaine 4",
+        "periodUnit": "semaine",
+        "periodStart": 4,
+        "periodEnd": 4,
+        "openEnded": false,
+        "durationLabel": "1 sem.",
+        "durationWeeks": 1,
+        "valueText": "4 mg",
+        "valueMin": 4,
+        "valueMax": 4,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 40,
+        "step": 4,
+        "position": 4,
+        "periodLabel": "Semaines 5-8",
+        "periodUnit": "semaine",
+        "periodStart": 5,
+        "periodEnd": 8,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "5 mg",
+        "valueMin": 5,
+        "valueMax": 5,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 473,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 38,
+        "title": "Mode d'administration",
+        "text": "- Injection sous-cutanée (SC) ou intramusculaire (IM).\n- Zones conseillées : abdomen, cuisses, haut des bras (arrière), hanches.\n- Aiguilles : 29G – 31G, 4 à 8 mm (SC) ; 25G – 27G (IM).\n- Reconstituer avec de l'eau bactériostatique ; hygiène stérile, ne jamais réutiliser les aiguilles."
+      }
+    ],
+    "extraStats": []
+  }
+}

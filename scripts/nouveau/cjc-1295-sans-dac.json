@@ -1,0 +1,229 @@
+{
+  "slug": "cjc-1295-sans-dac",
+  "fr": {
+    "subtitle": "Analogue de la GHRH, forme sans DAC (Mod GRF 1-29)",
+    "short": "Analogue de 29 acides aminés de la GHRH, connu aussi sous le nom de Mod GRF (1-29), étudié en laboratoire pour la libération d’hormone de croissance.",
+    "description": "Le CJC-1295 sans DAC, ou Mod GRF (1-29), reprend les 29 premiers acides aminés de la GHRH avec quelques modifications. Les essais cliniques connus portent surtout sur la version avec DAC, dont le développement a été interrompu après une phase II. Composé de recherche, non approuvé comme médicament.",
+    "intro": "Mod GRF (1-29), plus connu sous la dénomination CJC-1295 sans DAC, reprend les 29 premiers acides aminés de la GHRH, l’hormone qui commande la libération d’hormone de croissance (GH) par l’hypophyse, avec quelques substitutions qui le stabilisent. Contrairement à la version avec DAC, il ne porte pas le motif qui le lie à l’albumine : sa demi-vie est donc nettement plus courte. Les résultats cliniques souvent cités (hausse prolongée de la GH et de l’IGF-1 chez l’adulte sain) concernent la version avec DAC et ne peuvent pas être attribués telle quelle à la forme sans DAC. Les chercheurs l’associent régulièrement à un sécrétagogue de type GHRP, comme l’ipamorelin, dont le mécanisme est différent. Réservé à la recherche en laboratoire.",
+    "purityNote": "Une pureté HPLC élevée indique que l’essentiel du signal mesuré correspond au peptide visé, et non à des fragments ou à des impuretés. Ce n’est pas la quantité de peptide contenue dans le flacon : la poudre pèse aussi les contre-ions issus de la synthèse (acétate ou TFA) et un peu d’eau résiduelle. Pour calculer une concentration réelle après reconstitution, il faut donc se référer à la teneur nette en peptide indiquée sur le certificat d’analyse.",
+    "facts": [
+      { "label": "Longueur", "value": "29 acides aminés", "note": "Analogue amidé de la GHRH(1-29)" },
+      { "label": "Forme", "value": "Sans DAC", "note": "Demi-vie plus courte que la version avec DAC" },
+      { "label": "Version avec DAC", "value": "Développement interrompu", "note": "Arrêtée après une phase II, à la suite du décès d’un participant jugé sans lien" },
+      { "label": "Données chez l’humain", "value": "Limitées", "note": "Résultats surtout issus de la version avec DAC" }
+    ],
+    "chemistry": [
+      { "label": "Séquence", "value": "YADAIFTQSYRKVLAQLSARKLLQDILSR-NH₂ (D-Ala en position 2)" },
+      { "label": "Formule moléculaire", "value": "C152H252N44O42" },
+      { "label": "Poids moléculaire", "value": "≈ 3367,9 g/mol" },
+      { "label": "Synonymes", "value": "Mod GRF (1-29), CJC-1295 sans DAC" }
+    ],
+"highlights": [
+  {
+    "title": "Stimulation de la voie GHRH",
+    "text": "Le CJC-1295 sans DAC est présenté comme un analogue de la GHRH, une hormone qui participe naturellement à la stimulation de la sécrétion de GH par l’hypophyse."
+  },
+  {
+    "title": "Intérêt pour la sécrétion de GH",
+    "text": "Son mécanisme théorique repose sur l’activation des récepteurs de la GHRH, impliqués dans la régulation de la libération de l’hormone de croissance."
+  },
+  {
+    "title": "Profil distinct de la forme avec DAC",
+    "text": "L’absence du complexe DAC le distingue de la forme à action prolongée étudiée dans les essais humains, notamment concernant son interaction avec l’albumine."
+  },
+  {
+    "title": "Recherche sur la régulation hormonale",
+    "text": "Le CJC-1295 sans DAC présente un intérêt théorique pour l’étude des mécanismes qui contrôlent la sécrétion naturelle de l’hormone de croissance."
+  },
+  {
+    "title": "Influence sur l’axe GH-IGF-1 à étudier",
+    "text": "Une éventuelle influence sur les concentrations d’IGF-1 est évoquée à partir de son mécanisme supposé, mais elle n’a pas été suffisamment caractérisée dans des études humaines spécifiques."
+  },
+  {
+    "title": "Potentiel physiologique non confirmé",
+    "text": "Ses effets sur la composition corporelle, la récupération musculaire, le sommeil et les performances physiques restent à démontrer, faute de données cliniques directes suffisantes."
+  }
+],
+    "mechanism": [
+      { "text": "Se lie aux récepteurs de la GHRH sur l’hypophyse et stimule la libération d’hormone de croissance." },
+      { "text": "Une hausse secondaire de l’IGF-1 est rapportée avec la version avec DAC ; elle n’est pas documentée de la même façon pour la forme sans DAC." },
+      { "text": "Le DAC lie la molécule à l’albumine et prolonge sa circulation ; la forme sans DAC en est dépourvue et reste de courte durée d’action." },
+      { "text": "Les GHRP agissent sur une voie distincte (récepteur de la ghréline), d’où l’intérêt d’étudier ces deux familles ensemble ; l’association n’est pas validée cliniquement." },
+      { "text": "Ces mécanismes proviennent d’études précliniques et d’essais anciens ; ils ne sont pas confirmés pour la forme sans DAC chez l’humain." }
+    ],
+    "history": [
+      { "year": "Années 2000", "title": "Développement chez ConjuChem", "text": "La société canadienne ConjuChem conçoit le CJC-1295 à partir d’un GHRH(1-29) modifié, couplé à sa technologie DAC de liaison à l’albumine." },
+      { "year": "2006", "title": "Essai de phase 1/2 (avec DAC)", "text": "Teichman et ses collègues rapportent dans le JCEM une hausse prolongée de la GH et de l’IGF-1 chez des adultes sains après dose unique de la version avec DAC." },
+      { "year": "Après la phase II", "title": "Développement interrompu", "text": "Le développement de la version avec DAC est arrêté après la mort d’un participant, attribuée par le médecin à une maladie coronarienne sans lien avec le produit ; la recherche est interrompue par précaution." },
+      { "year": "2023", "title": "Catégorie 2 de la FDA", "text": "Selon des suivis réglementaires publiés, le CJC-1295 est classé en catégorie 2 des substances en vrac (section 503A) et n’est pas autorisé pour la préparation magistrale aux États-Unis." },
+      { "year": "Aujourd’hui", "title": "Jamais approuvé", "text": "Aucune approbation réglementaire n’a été délivrée : il reste un peptide de recherche." }
+    ],
+    "handling": [
+      { "text": "Manipuler la poudre lyophilisée dans un environnement propre, avec des gants et du matériel stérile." },
+      { "text": "Reconstituer avec le solvant prévu par le protocole du laboratoire, en faisant tourner doucement le flacon sans le secouer." },
+      { "text": "Répartir la solution en aliquotes afin d’éviter les prélèvements répétés dans un même flacon." },
+      { "text": "Étiqueter chaque préparation : date, concentration, numéro de lot." },
+      { "text": "Consulter le certificat d’analyse du lot et appliquer les règles de sécurité habituelles du laboratoire." }
+    ],
+    "storage": [
+      { "label": "Poudre lyophilisée", "text": "Conserver fermée, à l’abri de la lumière et de l’humidité : au réfrigérateur (2–8 °C) ou au congélateur (−20 °C) pour le long terme ; de courtes périodes à température ambiante lors du transport sont tolérées." },
+      { "label": "Après reconstitution", "text": "Garder au réfrigérateur (2–8 °C), à l’abri de la lumière, et utiliser sous quelques semaines au maximum ; ce peptide de type GHRH est plus fragile en solution." },
+      { "label": "À éviter", "text": "Congélations et décongélations répétées de la solution, agitation vigoureuse, chaleur et lumière directe." }
+    ],
+    "safety": [
+      { "text": "Aucune donnée de sécurité clinique propre à la forme sans DAC n’a été publiée." },
+      { "text": "Le développement de la version avec DAC a été interrompu après le décès d’un participant à un essai, jugé sans lien par le médecin ; aucune conclusion de sécurité n’en découle dans un sens ni dans l’autre." },
+      { "text": "Prudence théorique liée à l’axe GH / IGF-1 : son effet n’a pas été évalué en présence d’une tumeur ou d’un antécédent de cancer sensible à ces hormones." },
+      { "text": "Prudence théorique sur la glycémie en cas de diabète ou d’insulinorésistance." },
+      { "text": "Aucune donnée sur la grossesse, l’allaitement ou l’usage chez l’enfant." },
+      { "text": "Substance inscrite à la liste S2 de l’AMA : interdite à tout moment aux sportifs soumis aux règles antidopage." },
+      { "text": "Produit destiné à la recherche en laboratoire uniquement. Il n’est pas destiné à un usage humain ou vétérinaire et ne remplace ni traitement ni avis médical." }
+    ],
+    "references": [
+      { "label": "CJC-1295 : fiche de référence (Wikipédia, en anglais)", "href": "https://en.wikipedia.org/wiki/CJC-1295" },
+      { "label": "CJC-1295 sans DAC : fiche produit de recherche (Cayman Chemical)", "href": "https://www.caymanchem.com/product/32704" },
+      { "label": "FDA — substances en vrac 503A", "href": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act" }
+    ],
+    "timeline": [],
+    "synergies": [
+      { "title": "Ipamorelin", "text": "Sécrétagogue de GH agissant sur le récepteur de la ghréline, souvent étudié avec un analogue de la GHRH. Aucun essai clinique ne valide l’association. Voir la fiche & ajouter →" },
+      { "title": "GHRP-6", "text": "Autre sécrétagogue de GH, souvent décrit comme stimulant l’appétit. Son association avec le CJC-1295 n’est pas documentée par des essais cliniques dans nos sources." }
+    ],
+    "stacks": [],
+    "sideEffects": [
+      { "text": "Aucune donnée clinique de sécurité propre à la forme sans DAC : tolérance, effets à long terme et interactions restent inconnus." },
+      { "text": "Les effets mentionnés hors cadre scientifique (rétention d’eau, somnolence, bouffées de chaleur, picotements, gêne locale) proviennent de témoignages, pas d’essais contrôlés." },
+      { "text": "Une hypersensibilité au produit ou à un excipient ne peut pas être exclue." }
+    ],
+    "extraSections": [
+      {
+        "title": "Ce qu’il n’est pas",
+        "level": 2,
+        "position": 1,
+        "text": "- Ce n’est pas un stéroïde : c’est un fragment peptidique d’une hormone hypothalamique.\n- Ce n’est pas de la GH exogène : il agit sur le récepteur de la GHRH, pas sur celui de la GH.\n- Ce n’est pas un médicament approuvé : aucune autorité ne l’a validé.\n- Ce n’est pas un produit aux effets démontrés : les données chez l’humain sont limitées."
+      },
+      {
+        "title": "Sans DAC et avec DAC",
+        "level": 2,
+        "position": 2,
+        "text": "- Sans DAC (Mod GRF 1-29) : demi-vie courte, sans liaison à l’albumine.\n- Avec DAC : liaison à l’albumine et demi-vie de plusieurs jours chez l’humain ; hausse de GH et d’IGF-1 maintenue pendant plusieurs jours dans l’essai de 2006.\n- Les résultats cliniques publiés viennent surtout de la version avec DAC : ils ne s’appliquent pas directement à la forme sans DAC."
+      },
+      {
+        "title": "Ce que l’on sait, et ce que l’on ignore",
+        "level": 2,
+        "position": 3,
+        "text": "- Connu : la séquence, la masse et la cible (récepteur de la GHRH) du peptide.\n- Connu : la version avec DAC a été abandonnée après une phase II.\n- Inconnu : l’efficacité chez l’humain de la forme sans DAC, sa sécurité clinique, ses effets à long terme.\n- Inconnu : l’intérêt réel de son association avec un GHRP.\n- À retenir : aucune approbation, et des résultats cliniques qui ne concernent pas directement cette forme."
+      }
+    ]
+  },
+  "en": {
+    "subtitle": "GHRH analogue, DAC-free form (Mod GRF 1-29)",
+    "short": "A 29-amino-acid GHRH analogue, also known as Mod GRF (1-29), studied in the laboratory for growth hormone release.",
+    "description": "CJC-1295 without DAC, or Mod GRF (1-29), reproduces the first 29 amino acids of GHRH with a few modifications. Known clinical trials mostly concern the DAC version, whose development was stopped after a phase II. A research compound, not approved as a medicine.",
+    "intro": "Mod GRF (1-29), better known as CJC-1295 without DAC, reproduces the first 29 amino acids of GHRH, the hormone that commands the release of growth hormone (GH) by the pituitary gland, with a few substitutions that stabilise it. Unlike the DAC version, it does not carry the moiety that binds it to albumin, so its half-life is much shorter. The clinical results often quoted (a prolonged rise in GH and IGF-1 in healthy adults) concern the DAC version and cannot be attributed as such to the DAC-free form. Researchers regularly combine it with a GHRP-type secretagogue, such as ipamorelin, whose mechanism is different. For laboratory research use only.",
+    "purityNote": "A high HPLC purity means that most of the measured signal comes from the target peptide rather than from fragments or impurities. It is not the amount of peptide in the vial: the powder also weighs the counter-ions left by synthesis (acetate or TFA) and some residual water. To work out a real concentration after reconstitution, use the net peptide content stated on the certificate of analysis.",
+    "facts": [
+      { "label": "Length", "value": "29 amino acids", "note": "Amidated GHRH(1-29) analogue" },
+      { "label": "Form", "value": "Without DAC", "note": "Shorter half-life than the DAC version" },
+      { "label": "DAC version", "value": "Development stopped", "note": "Halted after a phase II, following the death of a participant judged unrelated" },
+      { "label": "Human data", "value": "Limited", "note": "Results mostly from the DAC version" }
+    ],
+    "chemistry": [
+      { "label": "Sequence", "value": "YADAIFTQSYRKVLAQLSARKLLQDILSR-NH₂ (D-Ala at position 2)" },
+      { "label": "Molecular formula", "value": "C152H252N44O42" },
+      { "label": "Molecular weight", "value": "≈ 3367.9 g/mol" },
+      { "label": "Synonyms", "value": "Mod GRF (1-29), CJC-1295 without DAC" }
+    ],
+"highlights": [
+  {
+    "title": "GHRH Pathway Stimulation",
+    "text": "CJC-1295 without DAC is described as a GHRH analogue, a hormone that naturally contributes to stimulating GH secretion from the pituitary gland."
+  },
+  {
+    "title": "Interest in GH Secretion",
+    "text": "Its proposed mechanism involves activating GHRH receptors, which play a role in regulating growth hormone release."
+  },
+  {
+    "title": "A Different Profile from the DAC Form",
+    "text": "The absence of the DAC complex distinguishes it from the long-acting form studied in human trials, particularly regarding its interaction with albumin."
+  },
+  {
+    "title": "Research on Hormonal Regulation",
+    "text": "CJC-1295 without DAC has theoretical relevance to the study of mechanisms controlling natural growth hormone secretion."
+  },
+  {
+    "title": "Potential Influence on the GH-IGF-1 Axis",
+    "text": "A possible influence on IGF-1 levels has been suggested based on its proposed mechanism, but it has not been adequately characterized in specific human studies."
+  },
+  {
+    "title": "Physiological Potential Not Yet Confirmed",
+    "text": "Its effects on body composition, muscle recovery, sleep, and physical performance remain to be demonstrated due to insufficient direct clinical evidence."
+  }
+],
+    "mechanism": [
+      { "text": "Binds GHRH receptors on the pituitary gland and stimulates the release of growth hormone." },
+      { "text": "A secondary rise in IGF-1 is reported with the DAC version; it is not documented in the same way for the DAC-free form." },
+      { "text": "DAC binds the molecule to albumin and prolongs its circulation; the DAC-free form lacks it and remains short-acting." },
+      { "text": "GHRPs act through a distinct pathway (the ghrelin receptor), hence the interest in studying the two families together; the combination is not clinically validated." },
+      { "text": "These mechanisms come from preclinical studies and older trials; they are not confirmed for the DAC-free form in humans." }
+    ],
+    "history": [
+      { "title": "Development at ConjuChem", "text": "The Canadian company ConjuChem designs CJC-1295 from a modified GHRH(1-29), coupled with its DAC albumin-binding technology." },
+      { "title": "Phase 1/2 trial (DAC version)", "text": "Teichman and colleagues report in the JCEM a prolonged rise in GH and IGF-1 in healthy adults after a single dose of the DAC version." },
+      { "title": "Development stopped", "text": "Development of the DAC version is halted after the death of a participant, attributed by the physician to coronary artery disease unrelated to the product; research is stopped as a precaution." },
+      { "title": "FDA Category 2", "text": "According to published regulatory trackers, CJC-1295 is placed in Category 2 of bulk substances (section 503A) and is not authorised for compounding in the United States." },
+      { "title": "Never approved", "text": "No regulatory approval has been granted: it remains a research peptide." }
+    ],
+    "handling": [
+      { "text": "Handle the freeze-dried powder in a clean environment, with gloves and sterile equipment." },
+      { "text": "Reconstitute with the solvent specified by the laboratory protocol, gently swirling the vial without shaking it." },
+      { "text": "Divide the solution into aliquots to avoid repeated withdrawals from the same vial." },
+      { "text": "Label each preparation: date, concentration, lot number." },
+      { "text": "Check the lot’s certificate of analysis and follow standard laboratory safety rules." }
+    ],
+    "storage": [
+      { "label": "Freeze-dried powder", "text": "Keep closed, away from light and moisture: in the fridge (2–8 °C) or the freezer (−20 °C) for the long term; short periods at room temperature during transport are tolerated." },
+      { "label": "After reconstitution", "text": "Keep in the fridge (2–8 °C), away from light, and use within a few weeks at most; this GHRH-type peptide is more fragile in solution." },
+      { "label": "Avoid", "text": "Repeated freezing and thawing of the solution, vigorous shaking, heat and direct light." }
+    ],
+    "safety": [
+      { "text": "No clinical safety data specific to the DAC-free form have been published." },
+      { "text": "Development of the DAC version was stopped after the death of a trial participant, judged unrelated by the physician; no safety conclusion follows in either direction." },
+      { "text": "Theoretical caution linked to the GH / IGF-1 axis: its effect has not been assessed in the presence of a tumour or a history of cancer sensitive to these hormones." },
+      { "text": "Theoretical caution on blood glucose in diabetes or insulin resistance." },
+      { "text": "No data on pregnancy, breastfeeding or use in children." },
+      { "text": "Substance on the WADA S2 list: prohibited at all times for athletes subject to anti-doping rules." },
+      { "text": "For laboratory research use only. Not intended for human or veterinary use and not a substitute for treatment or medical advice." }
+    ],
+    "references": [
+      { "label": "CJC-1295: reference entry (Wikipedia)" },
+      { "label": "CJC-1295 without DAC: research product sheet (Cayman Chemical)" },
+      { "label": "FDA — 503A bulk substances" }
+    ],
+    "timeline": [],
+    "synergies": [
+      { "title": "Ipamorelin", "text": "A GH secretagogue acting on the ghrelin receptor, often studied with a GHRH analogue. No clinical trial validates the combination. View the factsheet & add →" },
+      { "title": "GHRP-6", "text": "Another GH secretagogue, often described as stimulating appetite. Its combination with CJC-1295 is not documented by clinical trials in our sources." }
+    ],
+    "stacks": [],
+    "sideEffects": [
+      { "text": "No clinical safety data specific to the DAC-free form: tolerance, long-term effects and interactions remain unknown." },
+      { "text": "Effects mentioned outside scientific settings (water retention, drowsiness, hot flushes, tingling, local discomfort) come from anecdotal reports, not controlled trials." },
+      { "text": "Hypersensitivity to the product or to an excipient cannot be ruled out." }
+    ],
+    "extraSections": [
+      {
+        "title": "What it is not",
+        "text": "- It is not a steroid: it is a peptide fragment of a hypothalamic hormone.\n- It is not exogenous GH: it acts on the GHRH receptor, not the GH receptor.\n- It is not an approved medicine: no authority has validated it.\n- It is not a product with demonstrated effects: human data are limited."
+      },
+      {
+        "title": "Without DAC and with DAC",
+        "text": "- Without DAC (Mod GRF 1-29): short half-life, no albumin binding.\n- With DAC: albumin binding and a half-life of several days in humans; GH and IGF-1 rises sustained for several days in the 2006 trial.\n- Published clinical results mostly come from the DAC version: they do not apply directly to the DAC-free form."
+      },
+      {
+        "title": "What is known, and what is not",
+        "text": "- Known: the sequence, mass and target (GHRH receptor) of the peptide.\n- Known: the DAC version was abandoned after a phase II.\n- Unknown: efficacy of the DAC-free form in humans, its clinical safety, long-term effects.\n- Unknown: the real value of combining it with a GHRP.\n- Worth remembering: no approval, and clinical results that do not directly concern this form."
+      }
+    ]
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "id": 50,
+  "documentId": "b99xs688vpe547509rjr1amn",
+  "slug": "ghk-cu",
+  "name": "GHK-Cu",
+  "description": "Complexe entre le tripeptide GHK et le cuivre, observé dans les travaux sur la peau, le collagène et le follicule pileux.",
+  "short": null,
+  "price": null,
+  "featured": true,
+  "subtitle": "Glycyl-L-Histidyl-L-Lysine Copper",
+  "status": null,
+  "intro": "Le GHK est un tripeptide (glycine, histidine, lysine) que l'on retrouve naturellement dans le sang, la salive et l'urine. Associé au cuivre, il forme le GHK-Cu, un complexe de signalisation largement documenté en laboratoire. Les études examinent son rôle dans la réparation des tissus, la production de collagène et d'élastine, la croissance du cheveu et la modulation de l'inflammation. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "GHK-Cu (Glycyl-L-Histidyl-L-Lysine Copper) is a peptide naturally present in the human body, found in plasma, urine and saliva. A signalling peptide which, by binding to copper, activates essential biological processes: tissue repair and regeneration, stimulation of collagen and elastin, improvement in skin quality, support for hair growth and reduction of inflammation. A versatile peptide with profound effects on the skin, hair and overall recovery.",
+      "dosage": {
+        "notes": [],
+        "timing": "Recommended daily use",
+        "halfLife": "Very short plasma half-life (in the order of a few minutes); acts as a transient signal, with the regenerative effects developing gradually in the tissues.",
+        "cycleLabel": "4 weeks + 4 days off",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "50 mg vial + 3 ml BAC water = 16.67 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- Gradual approach: start with a low dose to assess tolerance, then adjust as necessary.\n- Usual recommended dose: 2 mg per day, taken daily (7 days a week).\n- Cycle the treatment to manage copper load: ~4 weeks of treatment followed by ~4 weeks’ break.\n- Routes of administration described: subcutaneous, intradermal or topical, depending on the formulation.\n- Regularity and consistency are key: regeneration is a gradual process.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "An active skin infection or an infected wound at the site of application or injection."
+        },
+        {
+          "text": "Disorders of copper metabolism (e.g. Wilson’s disease) or a known allergy to copper."
+        },
+        {
+          "text": "Pregnancy and breastfeeding for injectable formulations (insufficient data)."
+        },
+        {
+          "text": "Avoid using this product at the same time as active ingredients with a low pH (acidic vitamin C, AHAs/BHAs) which break the copper bond."
+        },
+        {
+          "text": "Very sensitive skin: start with a low dose; there is a risk of temporary irritation or redness."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "Two-stage skin regeneration: GHK-Cu remodels collagen whilst KPV soothes skin inflammation.\nGHK-Cu: Collagen, firmness, healing, radiance; KPV: Anti-inflammatory for the skin — soothes redness and irritation\nWhy it works: GHK-Cu stimulates collagen remodelling and skin repair whilst KPV calms inflammation: this combination aims to achieve clearer, firmer and soothed skin. Two distinct molecules, with no overlap.\nCycle GHK-Cu to manage copper levels (~4 weeks on / 4 weeks off).\nTopical GHK-Cu can be used as a complement to the injectable form.",
+          "title": "Skin, radiance & anti-ageing"
+        }
+      ],
+      "history": [
+        {
+          "text": "Loren Pickart isolated the tripeptide glycyl-L-histidyl-L-lysine (GHK) from human plasma whilst studying factors involved in tissue regeneration.",
+          "title": "Pickart’s discovery of GHK"
+        },
+        {
+          "text": "It has been established that GHK has a high affinity for copper, forming the GHK-Cu complex, which accelerates wound healing.",
+          "title": "Formation of the copper complex"
+        },
+        {
+          "text": "Studies show that GHK-Cu stimulates the synthesis of collagen and glycosaminoglycans, opening up its use in skincare.",
+          "title": "Matrix and cosmetic stimulation"
+        },
+        {
+          "text": "Research is examining the effect of GHK-Cu on the expression of genes linked to tissue repair, inflammation and antioxidant activity.",
+          "title": "Modulation of gene expression"
+        },
+        {
+          "text": "Pickart publishes reviews summarising the effects of GHK-Cu on oxidative stress, ageing and tissue repair.",
+          "title": "Review articles"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8 °C), away from light (copper is light-sensitive).",
+          "label": "Before reconstitution / sealed vial"
+        },
+        {
+          "text": "Store at 2–8 °C, away from light; use within ~50 days (copper oxidises more quickly than the average peptide).",
+          "label": "After reconstitution (for injection)"
+        },
+        {
+          "text": "Store in a cool place away from light; unopened products are usually stable for 12–18 months; use within 6–12 months of opening.",
+          "label": "Topical serum"
+        },
+        {
+          "text": "Avoid heat, direct light and cycles of freezing and thawing.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Daily skin moisturising."
+        },
+        {
+          "text": "Use SPF 30+ sun cream every day."
+        },
+        {
+          "text": "Combine this with a gentle, consistent routine."
+        },
+        {
+          "text": "Supporting the skin from within (water, sleep, nutrition)."
+        },
+        {
+          "text": "Be consistent: regeneration is a gradual process."
+        },
+        {
+          "text": "A gradual approach: start with a low dose and increase it gradually to assess tolerance (weeks 1–2), adaptation (weeks 3–6) and optimisation (weeks 6+)."
+        },
+        {
+          "text": "Take the bottle out of the fridge 10 minutes before use."
+        },
+        {
+          "text": "Use a new, sterile syringe for each injection and inject slowly."
+        },
+        {
+          "text": "Store in the fridge at between 2°C and 8°C, away from direct light; stable for up to 50 days after reconstitution."
+        },
+        {
+          "text": "For hair: scalp microneedling (improves absorption), an adequate intake of protein and amino acids, zinc, iron, copper, selenium and B vitamins."
+        }
+      ],
+      "subtitle": "Glycyl-L-histidyl-L-lysine copper",
+      "timeline": [
+        {
+          "text": "Improved hydration, softer skin, visible radiance.",
+          "period": "Skin—Weeks 1–2"
+        },
+        {
+          "text": "Smoother texture, reduced redness, refined skin texture.",
+          "period": "Skin—Weeks 3–6"
+        },
+        {
+          "text": "Improved firmness, less visible fine lines, increased elasticity.",
+          "period": "Skin—Weeks 6–12"
+        },
+        {
+          "text": "Overall improvement, firmer and more resilient skin, visible anti-ageing effects.",
+          "period": "Skin—12 weeks and over"
+        },
+        {
+          "text": "A soothed scalp, less itching, and improved hydration.",
+          "period": "Hair — Weeks 2–4"
+        },
+        {
+          "text": "Reduced hair loss, stronger hair, visible fine regrowth.",
+          "period": "Hair — Weeks 6–8"
+        },
+        {
+          "text": "Improved density, thicker hair, better coverage.",
+          "period": "Hair — Weeks 12–16"
+        },
+        {
+          "text": "Visible results, optimised growth, healthier hair.",
+          "period": "Hair — 16 weeks and over"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "GHK (Gly-His-Lys, copper complex)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "401.91 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Signalling: GHK-Cu binds to copper and enters the cells."
+        },
+        {
+          "text": "Activation: it activates genes involved in repair and regeneration."
+        },
+        {
+          "text": "Stimulation: increases the production of collagen, elastin and hyaluronic acid."
+        },
+        {
+          "text": "Repair: improves skin structure and accelerates tissue repair."
+        },
+        {
+          "text": "Protection: reduces inflammation and oxidative stress, and strengthens the skin barrier."
+        },
+        {
+          "text": "Stimulates the production of growth factors."
+        },
+        {
+          "text": "Promotes angiogenesis and microcirculation."
+        },
+        {
+          "text": "Strengthens the local immunity of tissues."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "GHK-Cu is more effective when combined with appropriate physical activity."
+        },
+        {
+          "text": "Restful sleep and stress management enhance regeneration."
+        },
+        {
+          "text": "A sufficient supply of protein and amino acids (keratin) to support repair."
+        },
+        {
+          "text": "Helps restore tissue balance and enhance performance."
+        },
+        {
+          "text": "Co-factors that enhance hair care results."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Promotes tissue repair and healing.",
+          "title": "Repair"
+        },
+        {
+          "text": "Stimulates cell renewal and collagen production.",
+          "title": "Regenerate"
+        },
+        {
+          "text": "Improves the quality of the fabric for long-lasting results.",
+          "title": "Optimise"
+        },
+        {
+          "text": "Improves the skin’s elasticity, texture and radiance.",
+          "title": "Skin"
+        },
+        {
+          "text": "Supports the density, growth and health of the scalp.",
+          "title": "Hair"
+        },
+        {
+          "text": "Speeds up recovery and strengthens tissue resilience.",
+          "title": "Recovery"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A copper-binding signalling peptide. It is associated with research into tissue repair, collagen, elastin, and the quality of the skin and hair.",
+      "sideEffects": [
+        {
+          "text": "There is a risk of irritation if the dose is too high or if the product is applied to sensitive skin."
+        },
+        {
+          "text": "Possible reactions at the injection sites; alternate the injection sites."
+        },
+        {
+          "text": "Combining it with harsh active ingredients without adjusting the formulation may irritate the skin."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "GHK-Cu is a signalling peptide naturally present in the body, which binds to copper to activate tissue repair and regeneration processes. It enhances these processes without replacing them.\n- Origin: natural human peptide (plasma, urine, saliva), complexed with copper.\n- Main function: signalling tissue repair, remodelling and regeneration.\n- Suitable for men and women of all ages (skin, hair, recovery).\n- It is neither a steroid nor a product with immediate or ‘miracle’ effects.\n- It is not a substitute for a healthy lifestyle.",
+          "title": "What is GHK-Cu?"
+        },
+        {
+          "text": "GHK-Cu has an effect on a range of tissues, from skin appearance to overall recovery.\n- Skin: stimulates collagen and elastin, refines skin texture, moisturises and strengthens the skin barrier.\n- Anti-ageing: improves firmness and elasticity, reduces redness and fine lines.\n- Hair & scalp: prolongs the anagen phase, strengthens follicles and improves microcirculation.\n- Tissue regeneration: supports healing, remodelling and the integrity of the extracellular matrix.\n- Recovery & resilience: supports tendons and ligaments and helps restore balance after exercise.\n- GHK-Cu does not mask damage: it is a biological accelerator of repair.",
+          "title": "Areas and targets for action"
+        },
+        {
+          "text": "The effects of GHK-Cu are described as being optimised by a holistic approach.\n- Daily skin hydration and sun protection (SPF 30+).\n- A gentle and consistent skincare routine, free from harsh, unsuitable active ingredients.\n- Support from within: water, restful sleep, stress management, nutrition.\n- Adequate intake of protein and cofactors (zinc, iron, copper, selenium, B vitamins).\n- For the hair: scalp microneedling improves absorption.",
+          "title": "Optimising results"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:23.261Z",
+  "updatedAt": "2026-11-24T19:54:46.114Z",
+  "publishedAt": "2026-11-24T19:54:45.647Z",
+  "image": {
+    "id": 92,
+    "documentId": "l20or5u3jh5mslc4tyyqplid",
+    "name": "8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec.png",
+        "hash": "large_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec",
+        "mime": "image/png",
+        "name": "large_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+        "path": null,
+        "size": 1783.78,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1783775
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec.png",
+        "hash": "small_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec",
+        "mime": "image/png",
+        "name": "small_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+        "path": null,
+        "size": 505.95,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 505947
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec.png",
+        "hash": "medium_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec",
+        "mime": "image/png",
+        "name": "medium_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+        "path": null,
+        "size": 1063.71,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1063711
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec.png",
+        "hash": "thumbnail_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec",
+        "mime": "image/png",
+        "name": "thumbnail_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+        "path": null,
+        "size": 60.59,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60593
+      }
+    },
+    "hash": "8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 646.63,
+    "url": "/uploads/8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_5e3d9df2ec.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:35:39.666Z",
+    "updatedAt": "2026-11-16T22:35:39.666Z",
+    "publishedAt": "2026-11-16T22:35:39.667Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 71,
+      "label": "Séquence",
+      "value": "GHK (Gly-His-Lys, complexe cuivre)"
+    },
+    {
+      "id": 72,
+      "label": "Formule moléculaire",
+      "value": "C14H22CuN6O4"
+    },
+    {
+      "id": 73,
+      "label": "Poids moléculaire",
+      "value": "401.91 g/mol"
+    },
+    {
+      "id": 74,
+      "label": "N° CAS",
+      "value": "89030-95-5"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 176,
+      "title": "Réparer",
+      "text": "Favorise la réparation tissulaire et la cicatrisation."
+    },
+    {
+      "id": 177,
+      "title": "Régénérer",
+      "text": "Stimule le renouvellement cellulaire et la production de collagène."
+    },
+    {
+      "id": 178,
+      "title": "Optimiser",
+      "text": "Améliore la qualité des tissus pour des résultats durables."
+    },
+    {
+      "id": 179,
+      "title": "Peau",
+      "text": "Améliore l'élasticité, la texture et l'éclat de la peau."
+    },
+    {
+      "id": 180,
+      "title": "Cheveux",
+      "text": "Soutient la densité, la croissance et la santé du cuir chevelu."
+    },
+    {
+      "id": 181,
+      "title": "Récupération",
+      "text": "Accélère la récupération et renforce la résilience des tissus."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 411,
+      "text": "Signalisation : le GHK-Cu se lie au cuivre et pénètre dans les cellules."
+    },
+    {
+      "id": 412,
+      "text": "Activation : il active des gènes impliqués dans la réparation et la régénération."
+    },
+    {
+      "id": 413,
+      "text": "Stimulation : augmente la production de collagène, d'élastine et d'acide hyaluronique."
+    },
+    {
+      "id": 414,
+      "text": "Réparation : améliore la structure cutanée et accélère la réparation des tissus."
+    },
+    {
+      "id": 415,
+      "text": "Protection : réduit l'inflammation, le stress oxydatif et renforce la barrière cutanée."
+    },
+    {
+      "id": 416,
+      "text": "Stimule la production de facteurs de croissance."
+    },
+    {
+      "id": 417,
+      "text": "Favorise l'angiogenèse et la microcirculation."
+    },
+    {
+      "id": 418,
+      "text": "Renforce l'immunité locale des tissus."
+    }
+  ],
+  "history": [
+    {
+      "id": 80,
+      "year": "1973",
+      "title": "Découverte du GHK par Pickart",
+      "text": "Loren Pickart isole le tripeptide glycyl-L-histidyl-L-lysine (GHK) du plasma humain en étudiant des facteurs de régénération tissulaire."
+    },
+    {
+      "id": 81,
+      "year": "Années 1980",
+      "title": "Formation du complexe cuivre",
+      "text": "On établit la forte affinité du GHK pour le cuivre, formant le complexe GHK-Cu qui accélère la cicatrisation des plaies."
+    },
+    {
+      "id": 82,
+      "year": "Années 1990",
+      "title": "Stimulation matricielle et cosmétique",
+      "text": "Les études montrent que le GHK-Cu stimule la synthèse de collagène et de glycosaminoglycanes, ouvrant son usage en soins de la peau."
+    },
+    {
+      "id": 83,
+      "year": "Années 2000",
+      "title": "Modulation de l'expression génique",
+      "text": "Des travaux examinent l'action du GHK-Cu sur l'expression de gènes liés à la réparation tissulaire, l'inflammation et l'antioxydation."
+    },
+    {
+      "id": 84,
+      "year": "2012",
+      "title": "Revues de synthèse",
+      "text": "Pickart publie des revues rassemblant les effets du GHK-Cu sur le stress oxydatif, le vieillissement et la réparation tissulaire."
+    }
+  ],
+  "handling": [
+    {
+      "id": 419,
+      "text": "Hydratation cutanée quotidienne."
+    },
+    {
+      "id": 420,
+      "text": "Utilisez un écran solaire SPF 30+ chaque jour."
+    },
+    {
+      "id": 421,
+      "text": "Associez à une routine douce et cohérente."
+    },
+    {
+      "id": 422,
+      "text": "Soutien de la peau de l'intérieur (eau, sommeil, nutrition)."
+    },
+    {
+      "id": 423,
+      "text": "Soyez constant : la régénération est un processus progressif."
+    },
+    {
+      "id": 424,
+      "text": "Approche progressive : commencer avec une faible dose et augmenter progressivement pour évaluer la tolérance (semaines 1-2), adaptation (semaines 3-6), optimisation (semaines 6+)."
+    },
+    {
+      "id": 425,
+      "text": "Sortir le flacon du réfrigérateur 10 minutes avant utilisation."
+    },
+    {
+      "id": 426,
+      "text": "Utiliser une seringue stérile neuve à chaque injection et injecter lentement."
+    },
+    {
+      "id": 427,
+      "text": "Conserver au réfrigérateur entre 2°C et 8°C, à l'abri de la lumière directe ; stabilité jusqu'à 50 jours après reconstitution."
+    },
+    {
+      "id": 428,
+      "text": "Pour les cheveux : microneedling du cuir chevelu (améliore l'absorption), apport suffisant en protéines et acides aminés, zinc, fer, cuivre, sélénium et vitamines du groupe B."
+    }
+  ],
+  "storage": [
+    {
+      "id": 61,
+      "label": "Avant reconstitution / flacon scellé",
+      "text": "poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière (le cuivre est photosensible)."
+    },
+    {
+      "id": 62,
+      "label": "Après reconstitution (injectable)",
+      "text": "réfrigérer à 2-8 °C, à l'abri de la lumière ; utiliser sous ~50 jours (le cuivre s'oxyde plus vite que la moyenne des peptides)."
+    },
+    {
+      "id": 63,
+      "label": "Sérum topique",
+      "text": "conserver au frais et à l'abri de la lumière ; produit non ouvert souvent stable 12-18 mois, à utiliser dans les 6-12 mois après ouverture."
+    },
+    {
+      "id": 64,
+      "label": "Note",
+      "text": "Éviter chaleur, lumière directe et cycles de congélation/décongélation."
+    }
+  ],
+  "safety": [
+    {
+      "id": 429,
+      "text": "Infection cutanée active ou plaie infectée sur la zone d'application/injection."
+    },
+    {
+      "id": 430,
+      "text": "Troubles du métabolisme du cuivre (ex. maladie de Wilson) ou allergie connue au cuivre."
+    },
+    {
+      "id": 431,
+      "text": "Grossesse et allaitement pour les usages injectables (données insuffisantes)."
+    },
+    {
+      "id": 432,
+      "text": "Éviter l'association simultanée avec des actifs à pH bas (vitamine C acide, AHA/BHA) qui rompent la liaison cuivre."
+    },
+    {
+      "id": 433,
+      "text": "Peau très sensible : commencer à faible dose, risque d'irritation/rougeur transitoire."
+    }
+  ],
+  "references": [
+    {
+      "id": 59,
+      "label": "Recherche PubMed : GHK-Cu skin regeneration (Pickart)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=GHK-Cu+copper+peptide+skin+regeneration"
+    },
+    {
+      "id": 60,
+      "label": "GHK-Cu — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/GHK-Cu"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 67,
+      "number": "01",
+      "period": "Peau—Semaines 1-2",
+      "text": "Hydratation améliorée, peau plus douce, éclat visible."
+    },
+    {
+      "id": 68,
+      "number": "02",
+      "period": "Peau—Semaines 3-6",
+      "text": "Texture plus lisse, réduction des rougeurs, grain de peau affiné."
+    },
+    {
+      "id": 69,
+      "number": "03",
+      "period": "Peau—Semaines 6-12",
+      "text": "Fermeté améliorée, ridules moins visibles, élasticité accrue."
+    },
+    {
+      "id": 70,
+      "number": "04",
+      "period": "Peau—12 semaines et +",
+      "text": "Amélioration globale, peau plus dense et résistante, effets anti-âge visibles."
+    },
+    {
+      "id": 71,
+      "number": "05",
+      "period": "Cheveux — Semaines 2-4",
+      "text": "Cuir chevelu apaisé, moins de démangeaisons, meilleure hydratation."
+    },
+    {
+      "id": 72,
+      "number": "06",
+      "period": "Cheveux — Semaines 6-8",
+      "text": "Réduction de la chute, cheveux plus forts, repousse fine visible."
+    },
+    {
+      "id": 73,
+      "number": "07",
+      "period": "Cheveux — Semaines 12-16",
+      "text": "Densité améliorée, cheveux plus épais, meilleure couverture."
+    },
+    {
+      "id": 74,
+      "number": "08",
+      "period": "Cheveux — 16 semaines et +",
+      "text": "Résultats visibles, croissance optimisée, cheveux plus sains."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 182,
+      "title": "Activité physique adaptée",
+      "text": "Le GHK-Cu est plus efficace lorsqu'il est associé à une activité physique adaptée."
+    },
+    {
+      "id": 183,
+      "title": "Sommeil de qualité",
+      "text": "Sommeil réparateur et gestion du stress amplifient la régénération."
+    },
+    {
+      "id": 184,
+      "title": "Alimentation riche en protéines",
+      "text": "Apport suffisant en protéines et acides aminés (kératine) pour soutenir la réparation."
+    },
+    {
+      "id": 185,
+      "title": "Récupération active",
+      "text": "Favorise le retour à l'équilibre tissulaire et la performance."
+    },
+    {
+      "id": 186,
+      "title": "Zinc, fer, cuivre, sélénium, vitamines B",
+      "text": "Cofacteurs qui amplifient les résultats capillaires."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 187,
+      "title": "Peau, éclat & anti-âge",
+      "text": "Régénération cutanée en deux temps : le GHK-Cu remodèle le collagène pendant que le KPV apaise l'inflammation de la peau.\nGHK-Cu Collagène, fermeté, cicatrisation, éclat KPV Anti-inflammatoire cutané — apaise rougeurs et irritations\nPourquoi ça marche Le GHK-Cu stimule le remodelage du collagène et la réparation cutanée tandis que le KPV calme l'inflammation : l'association vise une peau plus nette, ferme et apaisée. Deux molécules distinctes, sans recouvrement.\nCycler le GHK-Cu pour gérer la charge en cuivre (~4 sem on / 4 sem off).\nGHK-Cu topique possible en complément de l'injectable."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 434,
+      "text": "Risque d'irritation en cas de dose trop élevée ou d'application sur peau sensible."
+    },
+    {
+      "id": 435,
+      "text": "Réactions possibles aux sites d'injection ; alterner les zones d'injection."
+    },
+    {
+      "id": 436,
+      "text": "Combiner avec des actifs agressifs sans adaptation peut irriter la peau."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 30,
+      "title": "Qu'est-ce que le GHK-Cu ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le GHK-Cu est un peptide de signalisation naturellement présent dans le corps, qui se lie au cuivre pour activer les processus de réparation et de régénération des tissus. Il amplifie les efforts sans les remplacer.\n- Origine : peptide humain naturel (plasma, urine, salive), complexé au cuivre.\n- Fonction principale : signalisation de la réparation, du remodelage et de la régénération tissulaire.\n- Concerne hommes et femmes, à tout âge (peau, cheveux, récupération).\n- Ce n'est ni un stéroïde, ni un produit à effet immédiat ou miracle.\n- Ce n'est pas un substitut à une bonne hygiène de vie."
+    },
+    {
+      "id": 31,
+      "title": "Domaines et cibles d'action",
+      "level": 2,
+      "position": 2,
+      "text": "Le GHK-Cu agit sur plusieurs tissus, de l'apparence cutanée à la récupération globale.\n- Peau : stimule collagène et élastine, affine le grain, hydrate et renforce la barrière cutanée.\n- Anti-âge : améliore fermeté et élasticité, atténue rougeurs et ridules.\n- Cheveux & cuir chevelu : prolonge la phase anagène, renforce les follicules, améliore la micro-circulation.\n- Régénération tissulaire : soutient cicatrisation, remodelage et intégrité de la matrice extracellulaire.\n- Récupération & résilience : soutient tendons, ligaments et retour à l'équilibre après l'effort.\n- Le GHK-Cu ne masque pas les dommages : c'est un accélérateur biologique de la réparation."
+    },
+    {
+      "id": 32,
+      "title": "Optimiser les résultats",
+      "level": 2,
+      "position": 3,
+      "text": "Les effets du GHK-Cu sont décrits comme optimisés par une approche globale.\n- Hydratation cutanée quotidienne et protection solaire (SPF 30+).\n- Routine douce et cohérente, sans actifs agressifs mal adaptés.\n- Soutien de l'intérieur : eau, sommeil réparateur, gestion du stress, nutrition.\n- Apport suffisant en protéines et cofacteurs (zinc, fer, cuivre, sélénium, vitamines B).\n- Pour les cheveux : le microneedling du cuir chevelu améliore l'absorption."
+    }
+  ],
+  "sourceInfo": {
+    "id": 20,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/ghk-cu",
+    "sourceSlug": "ghk-cu",
+    "sourceSku": "CU50",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Esthétique & Cosmétique",
+    "editorialCategory": "Peau & Anti-âge",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 14,
+    "documentId": "p1b3fef8xe4fbi5slwec9hgv",
+    "slug": "peau-esthetique",
+    "label": "Peau & esthétique",
+    "icon": "droplet",
+    "translations": {
+      "en": {
+        "label": "Skin & Beauty"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.801Z",
+    "updatedAt": "2026-11-16T17:36:16.801Z",
+    "publishedAt": "2026-11-16T17:36:16.798Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 42,
+      "label": "50 mg",
+      "price": 29.99,
+      "image": {
+        "id": 115,
+        "documentId": "rf5sgo2mrrhcfq515oole4kx",
+        "name": "8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e.png",
+            "hash": "large_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e",
+            "mime": "image/png",
+            "name": "large_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+            "path": null,
+            "size": 1783.78,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1783775
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e.png",
+            "hash": "small_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e",
+            "mime": "image/png",
+            "name": "small_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+            "path": null,
+            "size": 505.95,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 505947
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e.png",
+            "hash": "medium_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e",
+            "mime": "image/png",
+            "name": "medium_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+            "path": null,
+            "size": 1063.71,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1063711
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e.png",
+            "hash": "thumbnail_8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e",
+            "mime": "image/png",
+            "name": "thumbnail_8502BF39-ADB2-4323-A687-176D6A21D8EF.png",
+            "path": null,
+            "size": 60.59,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60593
+          }
+        },
+        "hash": "8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 646.63,
+        "url": "/uploads/8502_BF_39_ADB_2_4323_A687_176_D6_A21_D8_EF_7978dbb62e.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T17:16:55.887Z",
+        "updatedAt": "2026-11-17T17:16:55.887Z",
+        "publishedAt": "2026-11-17T17:16:55.891Z"
+      }
+    },
+    {
+      "id": 43,
+      "label": "100 mg",
+      "price": 49.99,
+      "image": {
+        "id": 116,
+        "documentId": "qaci0kfx3jc8vwl734i2lpm7",
+        "name": "DAC75AD1-88D8-4952-9CB5-97AD0C4F07AE.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774.png",
+            "hash": "large_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774",
+            "mime": "image/png",
+            "name": "large_DAC75AD1-88D8-4952-9CB5-97AD0C4F07AE.png",
+            "path": null,
+            "size": 1747.31,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1747314
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774.png",
+            "hash": "small_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774",
+            "mime": "image/png",
+            "name": "small_DAC75AD1-88D8-4952-9CB5-97AD0C4F07AE.png",
+            "path": null,
+            "size": 497.79,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 497792
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774.png",
+            "hash": "medium_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774",
+            "mime": "image/png",
+            "name": "medium_DAC75AD1-88D8-4952-9CB5-97AD0C4F07AE.png",
+            "path": null,
+            "size": 1043.26,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1043263
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774.png",
+            "hash": "thumbnail_DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774",
+            "mime": "image/png",
+            "name": "thumbnail_DAC75AD1-88D8-4952-9CB5-97AD0C4F07AE.png",
+            "path": null,
+            "size": 59.95,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 59948
+          }
+        },
+        "hash": "DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 636.27,
+        "url": "/uploads/DAC_75_AD_1_88_D8_4952_9_CB_5_97_AD_0_C4_F07_AE_d0bfca2774.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T17:19:04.248Z",
+        "updatedAt": "2026-11-17T17:19:04.248Z",
+        "publishedAt": "2026-11-17T17:19:04.248Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 20,
+    "cycleLabel": "4 sem. + 4 pause",
+    "cycleWeeks": 4,
+    "pauseWeeks": 4,
+    "timing": "Utilisation quotidienne recommandée",
+    "halfLife": "Demi-vie plasmatique très courte (de l'ordre de quelques minutes) ; agit comme signal transitoire, les effets régénératifs s'installant progressivement dans les tissus.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n1 mg\nUsage courant\nDosage le plus utilisé\n2 mg\nÉlevé\nUtilisateurs expérimentés\n2 mg\nCycle 4 sem. + 4 pause\nTiming Utilisation quotidienne recommandée\nDemi-vie Demi-vie plasmatique très courte (de l'ordre de quelques minutes) ; agit comme signal transitoire, les effets régénératifs s'installant progressivement dans les tissus.\nReconstitution\n50 mg\nfiole\n+\n3 ml\neau BAC\n=\n16.67\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/ghk-cu#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 58,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "1 mg",
+        "valueMin": 1,
+        "valueMax": 1,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 59,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 60,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 12,
+      "vialAmountText": "50 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "3 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "16.67 mg/ml",
+      "resultValue": 16.67,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=ghk-cu",
+      "originalText": "50 mg fiole + 3 ml eau BAC = 16.67 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 36,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Approche progressive : débuter à faible dose pour évaluer la tolérance, puis optimiser.\n- Dose usuelle décrite : 2 mg par jour, utilisation quotidienne (7 j / 7).\n- Cycler pour gérer la charge en cuivre : ~4 semaines d'utilisation puis ~4 semaines de pause.\n- Voies décrites : sous-cutanée, intradermique ou topique selon la formulation.\n- La régularité et la constance priment : la régénération est un processus progressif."
+      }
+    ],
+    "extraStats": []
+  }
+}

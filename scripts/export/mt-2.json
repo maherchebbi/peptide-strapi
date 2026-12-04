@@ -1,0 +1,790 @@
+{
+  "id": 54,
+  "documentId": "ubpj5sq1xorq94vtnhdo42in",
+  "slug": "mt-2",
+  "name": "MT-2 (Melanotan 2)",
+  "description": "Peptide cyclique dérivé de l'α-MSH, étudié pour la synthèse de mélanine et la pigmentation cutanée.",
+  "short": null,
+  "price": 40,
+  "featured": false,
+  "subtitle": "Melanotan 2",
+  "status": null,
+  "intro": "Le MT-2 est un analogue cyclique de l'α-MSH. À la différence du MT-1, il interagit avec plusieurs récepteurs de la mélanocortine, dont le MC1R des mélanocytes, et favorise la synthèse d'eumélanine, la mélanine foncée. Il est étudié en laboratoire pour comprendre la mélanogenèse et la pigmentation de la peau. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "MT2 (Melanotan 2) is a peptide analogue of α-MSH (melanotropic hormone). It acts primarily on MC1R (melanocortin 1 receptor) receptors present in the skin’s melanocytes and stimulates the production of eumelanin (dark melanin). It is being studied strictly for research purposes to investigate its effects on melanogenesis and skin pigmentation, as well as its reported effects on UV resistance and skin quality. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "We stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "1 injection per day during the induction and exposure phases; 2 to 3 injections per week during the maintenance phase.",
+        "halfLife": "Short plasma half-life (of the order of 1 hour); a cyclic heptapeptide that is slightly more stable than native α-MSH, with a pigmentary effect that persists for several days after clearance.",
+        "cycleLabel": "3 weeks + 1 break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "The doses described vary according to phototype and research objectives.\n- Induction: 250 to 500 mcg/day for 5 to 7 days — initiation of melanogenesis.\n- Intense pigmentation: 500 to 1,000 mcg/day for 10 to 14 days.\n- Maintenance: 250 to 500 mcg, 2 to 3 times a week.\n- Start with the lowest dose to assess tolerance, then increase gradually.\n- Alternate injection sites to avoid irritation and lipodystrophy.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Initiation (melanogenesis)",
+            "durationLabel": "1 week"
+          },
+          {
+            "periodLabel": "Optimal tanning",
+            "durationLabel": "2 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "A personal or family history of melanoma or other skin cancer."
+        },
+        {
+          "text": "Atypical, numerous or changing naevi: dermatological monitoring is essential."
+        },
+        {
+          "text": "Pregnancy and breastfeeding."
+        },
+        {
+          "text": "Risk of priapism / severe erectile dysfunction (central MC4R activation) and uncontrolled cardiovascular disease: use with caution."
+        },
+        {
+          "text": "Known hypersensitivity to the peptide or to any of the excipients."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Melanotan II was developed by Victor Hruby and Mac Hadley as a cyclic, lactam-bridged heptapeptide, an analogue of α-MSH designed to promote a photoprotective tan.",
+          "title": "Chemistry at the University of Arizona"
+        },
+        {
+          "text": "The University of Arizona files the foundational patents covering Melanotan II and related melanocortin analogues.",
+          "title": "University certificate"
+        },
+        {
+          "text": "The pilot study by Dorr et al. examined not only pigmentation but also spontaneous erections, revealing the compound’s sexual activity.",
+          "title": "Phase I clinical trial"
+        },
+        {
+          "text": "The effect on sexual arousal is isolated and developed separately as PT-141 / bremelanotide.",
+          "title": "The development of bremelanotide"
+        },
+        {
+          "text": "Melanotan II has never been approved as a medicine; it is sold illegally as an unlicensed tanning product, with warnings from the health authorities.",
+          "title": "No approval"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Keep the freeze-dried powder away from light and moisture, preferably in the fridge (2–8 °C).",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "in the fridge (2–8 °C), away from light; use within ~4 weeks.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Never freeze; gently rotate the bottle without shaking it.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Adequate hydration supports healthy skin."
+        },
+        {
+          "text": "Sun protection is described in cases where pigmentation is not desired."
+        },
+        {
+          "text": "Regular exfoliation (once or twice a week) is associated with more even skin tone."
+        },
+        {
+          "text": "A diet rich in antioxidants (vitamins C and E, beta-carotene) is described as a co-factor."
+        },
+        {
+          "text": "Getting enough sleep promotes cell regeneration."
+        },
+        {
+          "text": "A healthy lifestyle is said to maximise the effects of MT2."
+        }
+      ],
+      "subtitle": "Melanotan 2",
+      "timeline": [
+        {
+          "text": "At the start of exposure to the compound, no pigmentation is visible.",
+          "period": "Day 0"
+        },
+        {
+          "text": "The first signs of pigmentation described.",
+          "period": "Day 1"
+        },
+        {
+          "text": "Initial phase: melanogenesis is initiated.",
+          "period": "Days 5 to 7"
+        },
+        {
+          "text": "Well-established pigmentation in the models.",
+          "period": "Day 7"
+        },
+        {
+          "text": "Phase of increased pigmentation.",
+          "period": "Days 10 to 14"
+        },
+        {
+          "text": "Maximum pigmentation described.",
+          "period": "Day 14+"
+        },
+        {
+          "text": "Maintenance phase: the pigmentation achieved is prolonged.",
+          "period": "Live"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Ac-Nle-cyclo[Asp-His-D-Phe-Arg-Trp-Lys]-NH₂ (cyclic heptapeptide)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "1024.2 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "MT2 is a NON-selective melanocortin receptor agonist: it activates both the MC1R (melanocytes) and the MC3R/MC4R (central nervous system)."
+        },
+        {
+          "text": "Via MC1R: stimulation of the enzyme tyrosinase, increased melanin production followed by transfer to keratinocytes → faster, darker and longer-lasting tanning."
+        },
+        {
+          "text": "The MC1R gene directs melanin production towards eumelanin (dark melanin) rather than pheomelanin (red/yellow melanin)."
+        },
+        {
+          "text": "Via the MC4R pathway: this central activation is being studied for its effects on erectile function and libido."
+        },
+        {
+          "text": "Again via the MC4R: a reduction in appetite and a modulation of food intake are described."
+        },
+        {
+          "text": "This non-selective spectrum of action explains the additional systemic effects (nausea, hot flushes, ↑ libido) that are not seen with a purely pigmentary agonist."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Tanning & Skin: optimal tanning, recovery and tissue regeneration."
+        },
+        {
+          "text": "Anti-ageing & Protection: cellular protection, longevity and vitality."
+        },
+        {
+          "text": "Performance & Recovery: muscle recovery, reduction of oxidative stress."
+        },
+        {
+          "text": "Overall health: immunity, cardiovascular health and general wellbeing."
+        },
+        {
+          "text": "Optimal tanning: intense tanning, regeneration and protection."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Studied for its potent stimulation of melanogenesis, which research has linked to faster, deeper and more even pigmentation.",
+          "title": "Stimulation of melanogenesis"
+        },
+        {
+          "text": "Formulated to increase the skin’s resistance to UV rays, whilst reducing the risk of cellular damage.",
+          "title": "UV resistance"
+        },
+        {
+          "text": "Antioxidant action described as helping to maintain the skin’s elasticity, hydration and overall condition.",
+          "title": "Anti-ageing & regenerating effect"
+        },
+        {
+          "text": "Studied for its potential effects on recovery, energy and metabolism via its hormonal actions.",
+          "title": "Metabolic effects investigated"
+        },
+        {
+          "text": "Studies suggest benefits in terms of neuronal protection and cognitive health.",
+          "title": "Potential neuroprotective effects"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "An analogue of α-MSH being studied for its effects on melanin production and skin pigmentation.",
+      "sideEffects": [
+        {
+          "text": "Nausea, particularly at the start of the treatment regimen (an effect linked to MC4R activation, which is more pronounced than with MT1)."
+        },
+        {
+          "text": "Hot flushes and flushing are frequently reported."
+        },
+        {
+          "text": "Changes in libido (increase) reported via the MC4R pathway."
+        },
+        {
+          "text": "Temporary loss of appetite."
+        },
+        {
+          "text": "Spots / moles and darkening of naevi (increased melanocyte activity): to be monitored."
+        },
+        {
+          "text": "Reactions at the injection site (redness, discomfort)."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "MT-2 (Melanotan 2) is an α-MSH analogue peptide being studied for its effect on melanogenesis and skin pigmentation. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION.\n- Acts on the MC1R receptors in melanocytes to produce eumelanin (dark melanin).\n- Non-selective agonist: also activates the MC3R and MC4R pathways (systemic effects).\n- Studied for faster, deeper and longer-lasting tanning.\n- Areas of study: rapid tanning, improved sun tolerance, skin quality.\n- Does not replace sun protection: responsible sun exposure remains essential.",
+          "title": "What is the MT-2?"
+        },
+        {
+          "text": "- Melanogenesis: faster, deeper and more even pigmentation.\n- UV resistance: increased skin resistance to UV rays.\n- Anti-ageing: antioxidant action that preserves elasticity and hydration.\n- Results depending on skin type: from a golden tan (light) to ebony black (very dark).\n- Systemic effects described via MC4R: increased libido, temporary reduction in appetite.\n- Potential neuroprotective effects being investigated.",
+          "title": "Areas and targets for action"
+        },
+        {
+          "text": "Consistency and moderation are described as the keys to stable, long-lasting tanning.\n- Gradual progression: increase sun exposure gradually to allow the skin to adapt.\n- Hydration and a diet rich in antioxidants (vitamins C, E, beta-carotene, zinc).\n- Broad-spectrum sun protection after the initial phase.\n- Regular exfoliation (1–2 times a week) for even pigmentation.\n- Sufficient sleep and rest days to allow the skin to regenerate.",
+          "title": "Optimising results"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:24.493Z",
+  "updatedAt": "2026-11-24T20:00:18.181Z",
+  "publishedAt": "2026-11-24T20:00:17.741Z",
+  "image": {
+    "id": 95,
+    "documentId": "jhu21vnx88oz4ucqs0r8jnce",
+    "name": "399C9C36-8598-43EC-BEEC-EA24452476D1.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64.png",
+        "hash": "large_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64",
+        "mime": "image/png",
+        "name": "large_399C9C36-8598-43EC-BEEC-EA24452476D1.png",
+        "path": null,
+        "size": 1834.6,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1834595
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64.png",
+        "hash": "small_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64",
+        "mime": "image/png",
+        "name": "small_399C9C36-8598-43EC-BEEC-EA24452476D1.png",
+        "path": null,
+        "size": 519.88,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 519884
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64.png",
+        "hash": "medium_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64",
+        "mime": "image/png",
+        "name": "medium_399C9C36-8598-43EC-BEEC-EA24452476D1.png",
+        "path": null,
+        "size": 1092.47,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1092470
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64.png",
+        "hash": "thumbnail_399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64",
+        "mime": "image/png",
+        "name": "thumbnail_399C9C36-8598-43EC-BEEC-EA24452476D1.png",
+        "path": null,
+        "size": 61.56,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 61561
+      }
+    },
+    "hash": "399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 641.23,
+    "url": "/uploads/399_C9_C36_8598_43_EC_BEEC_EA_24452476_D1_6681e10b64.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:41:11.983Z",
+    "updatedAt": "2026-11-16T22:41:11.983Z",
+    "publishedAt": "2026-11-16T22:41:11.983Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 79,
+      "label": "Séquence",
+      "value": "Ac-Nle-cyclo[Asp-His-D-Phe-Arg-Trp-Lys]-NH2 (heptapeptide cyclique)"
+    },
+    {
+      "id": 80,
+      "label": "Formule moléculaire",
+      "value": "C50H69N15O9"
+    },
+    {
+      "id": 81,
+      "label": "Poids moléculaire",
+      "value": "1024.2 g/mol"
+    },
+    {
+      "id": 82,
+      "label": "N° CAS",
+      "value": "121062-08-6"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 219,
+      "title": "Stimulation de la mélanogenèse",
+      "text": "Étudié pour sa forte stimulation de la mélanogenèse, associée dans la recherche à une pigmentation plus rapide, profonde et uniforme."
+    },
+    {
+      "id": 220,
+      "title": "Résistance aux UV",
+      "text": "Étudié pour l'augmentation de la résistance cutanée aux rayons UV, associée à une réduction du risque de dommages cellulaires."
+    },
+    {
+      "id": 221,
+      "title": "Effet anti-âge & régénérant",
+      "text": "Action antioxydante décrite comme préservant l'élasticité, l'hydratation et la qualité globale de la peau."
+    },
+    {
+      "id": 222,
+      "title": "Effets métaboliques explorés",
+      "text": "Étudié pour d'éventuels effets sur la récupération, l'énergie et le métabolisme via ses actions hormonales."
+    },
+    {
+      "id": 223,
+      "title": "Effets neuroprotecteurs potentiels",
+      "text": "Des études suggèrent des bénéfices sur la protection neuronale et la santé cognitive."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 502,
+      "text": "Le MT2 est un agoniste NON sélectif des récepteurs à la mélanocortine : il active à la fois le MC1R (mélanocytes) et les MC3R / MC4R (système nerveux central)."
+    },
+    {
+      "id": 503,
+      "text": "Via le MC1R : stimulation de l'enzyme tyrosinase, augmentation de la production de mélanine puis transfert aux kératinocytes → bronzage plus rapide, plus foncé et plus durable."
+    },
+    {
+      "id": 504,
+      "text": "Le MC1R oriente la production vers l'eumélanine (mélanine foncée) plutôt que la phéomélanine (mélanine rousse/jaune)."
+    },
+    {
+      "id": 505,
+      "text": "Via la voie MC4R : cette activation centrale est étudiée pour ses effets sur la fonction érectile et la libido."
+    },
+    {
+      "id": 506,
+      "text": "Toujours via le MC4R : une réduction de l'appétit et une modulation de la prise alimentaire sont décrites."
+    },
+    {
+      "id": 507,
+      "text": "Ce spectre d'action non sélectif explique des effets systémiques additionnels (nausées, bouffées de chaleur, ↑ libido) absents d'un agoniste purement pigmentaire."
+    }
+  ],
+  "history": [
+    {
+      "id": 90,
+      "year": "Années 1980",
+      "title": "Synthèse à l'Université d'Arizona",
+      "text": "Melanotan II est conçu par Victor Hruby et Mac Hadley comme heptapeptide cyclique à pont lactame, analogue de l'α-MSH visant un bronzage photoprotecteur."
+    },
+    {
+      "id": 91,
+      "year": "1991",
+      "title": "Brevet universitaire",
+      "text": "L'Université d'Arizona dépose les brevets fondateurs couvrant Melanotan II et les analogues mélanocortines apparentés."
+    },
+    {
+      "id": 92,
+      "year": "1996",
+      "title": "Étude clinique de phase I",
+      "text": "L'étude pilote de Dorr et coll. observe non seulement la pigmentation mais aussi des érections spontanées, révélant l'activité sexuelle du composé."
+    },
+    {
+      "id": 93,
+      "year": "Années 1990",
+      "title": "Naissance du bremélanotide",
+      "text": "L'effet d'excitation sexuelle est isolé et développé séparément en tant que PT-141 / bremélanotide."
+    },
+    {
+      "id": 94,
+      "year": "Années 2020",
+      "title": "Aucune approbation",
+      "text": "Melanotan II n'a jamais été approuvé comme médicament ; il circule illégalement comme agent bronzant non homologué, avec des mises en garde des autorités sanitaires."
+    }
+  ],
+  "handling": [
+    {
+      "id": 508,
+      "text": "Une hydratation suffisante soutient la santé de la peau."
+    },
+    {
+      "id": 509,
+      "text": "La protection solaire est décrite lorsque la pigmentation n'est pas recherchée."
+    },
+    {
+      "id": 510,
+      "text": "Une exfoliation régulière (1 à 2 fois par semaine) est associée à une pigmentation plus uniforme."
+    },
+    {
+      "id": 511,
+      "text": "Une alimentation riche en antioxydants (vit. C, E, bêta-carotène) est décrite comme un cofacteur."
+    },
+    {
+      "id": 512,
+      "text": "Un sommeil suffisant favorise la régénération cellulaire."
+    },
+    {
+      "id": 513,
+      "text": "Un mode de vie sain est décrit comme maximisant les effets du MT2."
+    }
+  ],
+  "storage": [
+    {
+      "id": 74,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée à l'abri de la lumière et de l'humidité, de préférence au réfrigérateur (2-8 °C)."
+    },
+    {
+      "id": 75,
+      "label": "Après reconstitution",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser dans les ~4 semaines."
+    },
+    {
+      "id": 76,
+      "label": "Note",
+      "text": "Ne jamais congeler ; faire tourner doucement le flacon sans l'agiter."
+    }
+  ],
+  "safety": [
+    {
+      "id": 514,
+      "text": "Antécédents personnels ou familiaux de mélanome ou d'autre cancer cutané."
+    },
+    {
+      "id": 515,
+      "text": "Naevi atypiques, nombreux ou évolutifs : surveillance dermatologique impérative."
+    },
+    {
+      "id": 516,
+      "text": "Grossesse et allaitement."
+    },
+    {
+      "id": 517,
+      "text": "Risque de priapisme / troubles érectiles sévères (activation centrale MC4R) et maladies cardiovasculaires non contrôlées : prudence."
+    },
+    {
+      "id": 518,
+      "text": "Hypersensibilité connue au peptide ou à un excipient."
+    }
+  ],
+  "references": [
+    {
+      "id": 70,
+      "label": "Melanotan II — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Melanotan_II"
+    },
+    {
+      "id": 71,
+      "label": "Melanotan II — DermNet",
+      "href": "https://dermnetnz.org/topics/melanotan-ii"
+    },
+    {
+      "id": 72,
+      "label": "Recherche PubMed : melanotan dysplastic nevi",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=melanotan+dysplastic+nevi"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 87,
+      "number": "01",
+      "period": "Jour 0",
+      "text": "Début de l'exposition au composé, aucune pigmentation visible."
+    },
+    {
+      "id": 88,
+      "number": "02",
+      "period": "Jour 1",
+      "text": "Premiers signes de pigmentation décrits."
+    },
+    {
+      "id": 89,
+      "number": "03",
+      "period": "Jours 5 à 7",
+      "text": "Phase d'amorçage : la mélanogenèse est initiée."
+    },
+    {
+      "id": 90,
+      "number": "04",
+      "period": "Jour 7",
+      "text": "Pigmentation bien établie dans les modèles."
+    },
+    {
+      "id": 91,
+      "number": "05",
+      "period": "Jours 10 à 14",
+      "text": "Phase d'intensification de la pigmentation."
+    },
+    {
+      "id": 92,
+      "number": "06",
+      "period": "Jour 14+",
+      "text": "Pigmentation maximale décrite."
+    },
+    {
+      "id": 93,
+      "number": "07",
+      "period": "En continu",
+      "text": "Phase de maintien : la pigmentation obtenue est prolongée."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 224,
+      "title": "MT2 + CJC-1295 / IPAMORELIN + TB-500",
+      "text": "Bronzage & Peau : bronzage optimal, récupération et régénération tissulaire."
+    },
+    {
+      "id": 225,
+      "title": "MT2 + NAD+ / NR + Resvératrol",
+      "text": "Anti-âge & Protection : protection cellulaire, longévité et vitalité."
+    },
+    {
+      "id": 226,
+      "title": "MT2 + BPC-157 + Magnésium",
+      "text": "Performance & Récup : récupération musculaire, réduction du stress oxydatif."
+    },
+    {
+      "id": 227,
+      "title": "MT2 + Vitamine D3 + Oméga-3",
+      "text": "Santé globale : immunité, santé cardiovasculaire et bien-être général."
+    },
+    {
+      "id": 228,
+      "title": "MT2 + α-MSH + TB-500",
+      "text": "Bronzage optimal : bronzage intense, régénération et protection."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 520,
+      "text": "Nausées, particulièrement en début de protocole (effet lié à l'activation MC4R, plus marqué qu'avec le MT1)."
+    },
+    {
+      "id": 521,
+      "text": "Bouffées de chaleur et rougeurs (flush) fréquemment décrites."
+    },
+    {
+      "id": 522,
+      "text": "Modification de la libido (augmentation) rapportée via la voie MC4R."
+    },
+    {
+      "id": 523,
+      "text": "Baisse d'appétit transitoire."
+    },
+    {
+      "id": 524,
+      "text": "Taches / grains de beauté et assombrissement de naevi (augmentation de l'activité des mélanocytes) : à surveiller."
+    },
+    {
+      "id": 525,
+      "text": "Réactions au point d'injection (rougeur, gêne)."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 44,
+      "title": "Qu'est-ce que le MT-2 ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le MT-2 (Melanotan 2) est un peptide analogue de l'α-MSH étudié pour son action sur la mélanogenèse et la pigmentation cutanée. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION.\n- Agit sur les récepteurs MC1R des mélanocytes pour produire de l'eumélanine (mélanine foncée).\n- Agoniste non sélectif : active aussi les voies MC3R / MC4R (effets systémiques).\n- Étudié pour un bronzage plus rapide, plus profond et plus durable.\n- Contextes étudiés : bronzage rapide, meilleure tolérance au soleil, qualité de la peau.\n- Ne remplace pas la protection solaire : une exposition responsable reste essentielle."
+    },
+    {
+      "id": 45,
+      "title": "Domaines et cibles d'action",
+      "level": 2,
+      "position": 2,
+      "text": "- Mélanogenèse : pigmentation plus rapide, profonde et uniforme.\n- Résistance aux UV : augmentation de la résistance cutanée aux rayons UV.\n- Anti-âge : action antioxydante préservant élasticité et hydratation.\n- Résultats selon le phototype : du bronzage doré (clair) au noir ébène (très foncé).\n- Effets systémiques décrits via MC4R : hausse de la libido, baisse d'appétit transitoire.\n- Effets neuroprotecteurs potentiels explorés."
+    },
+    {
+      "id": 46,
+      "title": "Optimiser les résultats",
+      "level": 2,
+      "position": 3,
+      "text": "La régularité et la modération sont décrites comme les clés d'une pigmentation stable et durable.\n- Progressivité : augmenter l'exposition lumineuse graduellement pour l'adaptation cutanée.\n- Hydratation et alimentation riche en antioxydants (vit. C, E, bêta-carotène, zinc).\n- Protection solaire à large spectre après la phase d'amorçage.\n- Exfoliation régulière (1 à 2 fois / semaine) pour une pigmentation uniforme.\n- Sommeil suffisant et jours de repos pour la régénération cutanée."
+    }
+  ],
+  "sourceInfo": {
+    "id": 24,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/mt-2",
+    "sourceSlug": "mt-2",
+    "sourceSku": "ML10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Pigmentation",
+    "editorialCategory": "Bronzage & Peau",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "Le MT2 (Melanotan 2) est un peptide analogue de l'α-MSH (hormone mélanotrope). Il agit principalement sur les récepteurs MC1R (Melanocortin 1 Receptor) présents dans les mélanocytes de la peau et stimule la production d'eumélanine (mélanine foncée). Il est étudié à des fins strictement de recherche pour son action sur la mélanogenèse et la pigmentation cutanée, ainsi que pour ses effets décrits sur la résistance aux UV et la qualité de la peau. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION. Le MT-2 (Melanotan 2) est un peptide analogue de l'α-MSH étudié pour son action sur la mélanogenèse et la pigmentation cutanée. RESEARCH USE ONLY – NOT FOR HUMAN CONSUMPTION. ⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 14,
+    "documentId": "p1b3fef8xe4fbi5slwec9hgv",
+    "slug": "peau-esthetique",
+    "label": "Peau & esthétique",
+    "icon": "droplet",
+    "translations": {
+      "en": {
+        "label": "Skin & Beauty"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.801Z",
+    "updatedAt": "2026-11-16T17:36:16.801Z",
+    "publishedAt": "2026-11-16T17:36:16.798Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 24,
+    "cycleLabel": "3 sem. + 1 pause",
+    "cycleWeeks": 3,
+    "pauseWeeks": 1,
+    "timing": "1 injection / jour en phase d'amorçage et d'exposition ; 2 à 3 injections / semaine en phase d'entretien.",
+    "halfLife": "Demi-vie plasmatique courte (de l'ordre de 1 h) ; heptapeptide cyclique un peu plus stable que l'α-MSH native, avec un effet pigmentaire qui persiste plusieurs jours après l'élimination.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n250 mcg\nUsage courant\nDosage le plus utilisé\n500–1000 mcg\nÉlevé\nUtilisateurs expérimentés\n1000 mcg\nCycle 3 sem. + 1 pause\nTiming 1 injection / jour en phase d'amorçage et d'exposition ; 2 à 3 injections / semaine en phase d'entretien.\nDemi-vie Demi-vie plasmatique courte (de l'ordre de 1 h) ; heptapeptide cyclique un peu plus stable que l'α-MSH native, avec un effet pigmentaire qui persiste plusieurs jours après l'élimination.\nProtocole de titration\n1\nAmorçage (mélanogenèse)\n1 sem.\n250 mcg\n2\nBronzage optimal\n2 sem.\n500 mcg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/mt-2#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 70,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "250 mcg",
+        "valueMin": 250,
+        "valueMax": 250,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 71,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "500–1000 mcg",
+        "valueMin": 500,
+        "valueMax": 1000,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 72,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "1000 mcg",
+        "valueMin": 1000,
+        "valueMax": 1000,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 41,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Amorçage (mélanogenèse)",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "1 sem.",
+        "durationWeeks": 1,
+        "valueText": "250 mcg",
+        "valueMin": 250,
+        "valueMax": 250,
+        "unit": "mcg",
+        "description": null
+      },
+      {
+        "id": 42,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Bronzage optimal",
+        "periodUnit": null,
+        "periodStart": null,
+        "periodEnd": null,
+        "openEnded": false,
+        "durationLabel": "2 sem.",
+        "durationWeeks": 2,
+        "valueText": "500 mcg",
+        "valueMin": 500,
+        "valueMax": 500,
+        "unit": "mcg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 519,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 40,
+        "title": "Logique des protocoles de recherche",
+        "text": "Les doses décrites varient selon le phototype et les objectifs de recherche.\n- Amorçage : 250 à 500 mcg/jour sur 5 à 7 jours — initiation de la mélanogenèse.\n- Pigmentation intense : 500 à 1000 mcg/jour sur 10 à 14 jours.\n- Maintien : 250 à 500 mcg, 2 à 3 fois / semaine.\n- Débuter à la dose la plus basse pour évaluer la tolérance, puis progresser.\n- Alterner les sites d'injection pour éviter irritations et lipodystrophies."
+      }
+    ],
+    "extraStats": []
+  }
+}

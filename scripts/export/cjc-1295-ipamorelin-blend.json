@@ -1,0 +1,585 @@
+{
+  "id": 43,
+  "documentId": "eri89sz0ek6i4kue2t8k0s7d",
+  "slug": "cjc-1295-ipamorelin-blend",
+  "name": "CJC-1295 / Ipamorelin Blend",
+  "description": "Flacon associant le CJC-1295 sans DAC et l'Ipamorelin, deux peptides qui visent des récepteurs différents de l'hypophyse, utilisés pour étudier la sécrétion de GH.",
+  "short": null,
+  "price": 65,
+  "featured": false,
+  "subtitle": "Blend GHRH + GHRP (Mod GRF 1-29 + Ipamorelin)",
+  "status": null,
+  "intro": "Ce mélange regroupe deux molécules aux mécanismes distincts. Le CJC-1295 sans DAC (Mod GRF 1-29) est un analogue de la GHRH, alors que l'Ipamorelin est un mimétique de la ghréline appartenant à la famille des GHRP. Comme ils se fixent sur des récepteurs différents de l'hypophyse, les chercheurs les associent pour observer l'effet combiné de ces deux voies sur la libération pulsatile d'hormone de croissance (GH). Les travaux les rattachent aussi au sommeil, à la récupération et à la composition corporelle. Chaque flacon de 20 mg contient les deux peptides au ratio 1:1, soit environ 10 mg de chacun. Réservé à la recherche en laboratoire.",
+  "purityNote": null,
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "This blend combines CJC-1295 (without DAC / Mod GRF 1-29), a GHRH analogue, and Ipamorelin, a ghrelin-mimetic GHRP, in a single vial. The two peptides act on distinct but complementary receptors in the pituitary gland: their combination is the gold standard for amplifying the natural growth hormone (GH) pulse, whilst maintaining physiological pulsatility. Sought after for recovery, deep sleep and optimising body composition. The 20 mg vial contains a 1:1 mixture (i.e. approximately 10 mg of each peptide).",
+      "dosage": {
+        "notes": [],
+        "timing": "On an empty stomach, before bed (and/or around the time of your workout), 1 to 2 times a day",
+        "halfLife": "This varies depending on the components: CJC-1295 without DAC (Mod GRF 1-29) has a short half-life (~30 mins), whilst Ipamorelin has a half-life of approximately 2 hours; together, they produce a brief GH peak that mirrors the physiological pulsatile pattern.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "20 mg vial + 3 ml water BAC = 6.67 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- 2 ml of BAC → 10 mg/ml of blend (i.e. 5 mg/ml of each peptide) → 50 mcg of each per unit.\n- 3 ml of BAC → 6.67 mg/ml of blend (i.e. ~3.33 mg/ml of each peptide) → ~33 mcg of each per unit, larger injection volume.\n- Example: 200 mcg of each peptide = 4 units at 2 ml of BAC, or 6 units at 3 ml.\n- Inject on an empty stomach, preferably before bedtime, to maximise the nocturnal GH peak.",
+            "title": "Recommended dilution (20 mg vial, 1:1, U-100 syringe)"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding."
+        },
+        {
+          "text": "Active cancer or a history of a GH/IGF-1-sensitive tumour."
+        },
+        {
+          "text": "Uncontrolled diabetes or marked insulin resistance (may affect blood glucose levels): use with caution."
+        },
+        {
+          "text": "Active proliferative retinopathy."
+        },
+        {
+          "text": "Known hypersensitivity to CJC-1295, Ipamorelin or any of the excipients."
+        }
+      ],
+      "stacks": [],
+      "history": [],
+      "storage": [
+        {
+          "text": "Freeze-dried powder: store in the fridge (2–8 °C), away from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "in the fridge (2–8 °C), away from light; use within the next few weeks.",
+          "label": "After reconstitution (bacteriostatic water)"
+        },
+        {
+          "text": "Do not freeze; gently swirl the bottle without shaking it.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Injecting on an empty stomach: a spike in insulin or carbohydrates attenuates the GH response."
+        },
+        {
+          "text": "It is best to take it before bedtime to coincide with the night-time GH peak."
+        },
+        {
+          "text": "Wait 20–30 minutes before eating after the injection."
+        },
+        {
+          "text": "Start small, take it slowly, and maintain good sleep habits."
+        },
+        {
+          "text": "Store in the fridge (2–8 °C); do not freeze; gently swirl the bottle."
+        }
+      ],
+      "subtitle": "GHRH + GHRP Blend (Mod GRF 1-29 + Ipamorelin)",
+      "timeline": [
+        {
+          "text": "Sleep is often deeper, and you feel more refreshed.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Faster muscle recovery, more consistent energy levels, and reduced muscle soreness.",
+          "period": "Weeks 3–6"
+        },
+        {
+          "text": "Gradual optimisation of body composition and tissue regeneration.",
+          "period": "Weeks 6–12"
+        },
+        {
+          "text": "Benefits focused on recovery and vitality, leading to more lasting results.",
+          "period": "12 weeks and over"
+        }
+      ],
+      "chemistry": [],
+      "mechanism": [
+        {
+          "text": "CJC-1295 (without DAC) binds to GHRH receptors on the pituitary gland to trigger a surge in GH secretion."
+        },
+        {
+          "text": "Ipamorelin stimulates ghrelin receptors (GHS-R), a complementary pathway that amplifies this pulse."
+        },
+        {
+          "text": "Dual stimulation (GHRH + GHRP) produces a greater GH response than either peptide alone."
+        },
+        {
+          "text": "A secondary increase in IGF-1, which mediates regeneration and protein synthesis."
+        },
+        {
+          "text": "Selective profile: Ipamorelin does not significantly increase cortisol, prolactin or appetite."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Promotes tissue regeneration and supports the recovery process. View product details & add to basket →"
+        },
+        {
+          "text": "Tissue repair and overall recovery in synergy. View the details & add →"
+        },
+        {
+          "text": "Maximise body composition and metabolic health."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "GHRH (CJC-1295) and GHRP (Ipamorelin) act synergistically to enhance GH release.",
+          "title": "Amplified GH pulse"
+        },
+        {
+          "text": "Promotes deeper sleep, a key phase in the night-time secretion of GH.",
+          "title": "Deep sleep"
+        },
+        {
+          "text": "Supports tissue repair and recovery after exercise.",
+          "title": "Recovery"
+        },
+        {
+          "text": "By increasing IGF-1 levels, it helps to preserve lean body mass and mobilise fat.",
+          "title": "Body composition"
+        },
+        {
+          "text": "The short duration of action limits receptor saturation and preserves the natural rhythm of GH.",
+          "title": "Pulsatility maintained"
+        },
+        {
+          "text": "Just one vial and one injection for the GHRH + GHRP combination.",
+          "title": "Practicality"
+        }
+      ],
+      "description": "A combination of CJC-1295 without DAC and Ipamorelin, which are said to act on distinct receptors linked to growth hormone secretion. The areas mentioned include recovery and sleep.",
+      "sideEffects": [
+        {
+          "text": "Mild, temporary water retention may occur."
+        },
+        {
+          "text": "Drowsiness or tiredness, particularly after the evening injection."
+        },
+        {
+          "text": "Hot flushes and temporary redness and tingling."
+        },
+        {
+          "text": "Redness or local discomfort at the injection site."
+        },
+        {
+          "text": "Pregnancy, breastfeeding and a history of GH-sensitive tumours: exercise caution; consult a healthcare professional if in doubt."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "GHRH (CJC-1295) and GHRP (Ipamorelin) stimulate GH via two different pathways. Combining them produces a stronger and more pronounced GH pulse than with either peptide alone.\n- CJC-1295 (without DAC): triggers the surge via the GHRH receptor.\n- Ipamorelin: amplifies this surge via the ghrelin receptor, without any significant effect on cortisol or appetite.\n- Result: a synergistic GH response whilst maintaining the natural pulsatile pattern.",
+          "title": "Why combine GHRH and GHRP?"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:21.306Z",
+  "updatedAt": "2026-11-24T20:07:57.163Z",
+  "publishedAt": "2026-11-24T20:07:56.788Z",
+  "image": {
+    "id": 87,
+    "documentId": "dh4b76u5gbr054bgrch3hz2x",
+    "name": "852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "large_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "large_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 1763.02,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1763024
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "small_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "small_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 503.16,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 503163
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "medium_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "medium_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 1054.5,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1054501
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "thumbnail_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "thumbnail_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 60.38,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60376
+      }
+    },
+    "hash": "852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 619.27,
+    "url": "/uploads/852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:24:04.464Z",
+    "updatedAt": "2026-11-16T22:24:04.464Z",
+    "publishedAt": "2026-11-16T22:24:04.465Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [],
+  "highlights": [
+    {
+      "id": 104,
+      "title": "Pulse de GH amplifié",
+      "text": "La GHRH (CJC-1295) et le GHRP (Ipamorelin) agissent en synergie pour amplifier la libération de GH."
+    },
+    {
+      "id": 105,
+      "title": "Sommeil profond",
+      "text": "Favorise un sommeil plus profond, phase clé de la sécrétion nocturne de GH."
+    },
+    {
+      "id": 106,
+      "title": "Récupération",
+      "text": "Soutient la réparation des tissus et la récupération après l'effort."
+    },
+    {
+      "id": 107,
+      "title": "Composition corporelle",
+      "text": "Via la hausse d'IGF-1, aide à préserver la masse maigre et à mobiliser les graisses."
+    },
+    {
+      "id": 108,
+      "title": "Pulsatilité respectée",
+      "text": "La courte durée d'action limite la saturation des récepteurs et préserve le rythme naturel de GH."
+    },
+    {
+      "id": 109,
+      "title": "Praticité",
+      "text": "Un seul flacon et une seule injection pour la combinaison GHRH + GHRP."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 263,
+      "text": "CJC-1295 (sans DAC) se lie aux récepteurs de la GHRH sur l'hypophyse pour déclencher un pulse de sécrétion de GH."
+    },
+    {
+      "id": 264,
+      "text": "Ipamorelin stimule les récepteurs de la ghréline (GHS-R), une voie complémentaire qui amplifie ce pulse."
+    },
+    {
+      "id": 265,
+      "text": "La double stimulation (GHRH + GHRP) produit une réponse GH supérieure à celle de chaque peptide isolé."
+    },
+    {
+      "id": 266,
+      "text": "Élévation secondaire de l'IGF-1, médiateur de la régénération et de la synthèse protéique."
+    },
+    {
+      "id": 267,
+      "text": "Profil sélectif : l'Ipamorelin n'augmente pas significativement le cortisol, la prolactine ni l'appétit."
+    }
+  ],
+  "history": [],
+  "handling": [
+    {
+      "id": 268,
+      "text": "Injecter à jeun : un pic d'insuline ou de glucides atténue la réponse en GH."
+    },
+    {
+      "id": 269,
+      "text": "Privilégier une prise avant le coucher pour s'aligner sur le pic de GH nocturne."
+    },
+    {
+      "id": 270,
+      "text": "Attendre 20-30 minutes avant de manger après l'injection."
+    },
+    {
+      "id": 271,
+      "text": "Commencer bas, aller lentement, et maintenir une bonne hygiène de sommeil."
+    },
+    {
+      "id": 272,
+      "text": "Conserver au réfrigérateur (2 – 8 °C), ne pas congeler ; faire tourner doucement le flacon."
+    }
+  ],
+  "storage": [
+    {
+      "id": 40,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière."
+    },
+    {
+      "id": 41,
+      "label": "Après reconstitution (eau bactériostatique)",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser dans les semaines suivantes."
+    },
+    {
+      "id": 42,
+      "label": "Note",
+      "text": "Ne pas congeler ; faire tourner doucement le flacon sans le secouer."
+    }
+  ],
+  "safety": [
+    {
+      "id": 273,
+      "text": "Grossesse et allaitement."
+    },
+    {
+      "id": 274,
+      "text": "Cancer actif ou antécédent de tumeur sensible à la GH / IGF-1."
+    },
+    {
+      "id": 275,
+      "text": "Diabète non contrôlé ou insulinorésistance marquée (effet possible sur la glycémie) : prudence."
+    },
+    {
+      "id": 276,
+      "text": "Rétinopathie proliférante active."
+    },
+    {
+      "id": 277,
+      "text": "Hypersensibilité connue au CJC-1295, à l'Ipamorelin ou à un excipient."
+    }
+  ],
+  "references": [
+    {
+      "id": 38,
+      "label": "Recherche PubMed : CJC-1295 growth hormone",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=CJC-1295+growth+hormone"
+    },
+    {
+      "id": 39,
+      "label": "Recherche PubMed : ipamorelin",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=ipamorelin"
+    },
+    {
+      "id": 40,
+      "label": "Recherche PubMed : GHRH GHRP growth hormone secretion",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=GHRH+GHRP+growth+hormone+secretion"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 42,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Sommeil souvent plus profond, sensation de meilleure récupération."
+    },
+    {
+      "id": 43,
+      "number": "02",
+      "period": "Semaines 3-6",
+      "text": "Récupération musculaire accélérée, énergie plus stable, courbatures réduites."
+    },
+    {
+      "id": 44,
+      "number": "03",
+      "period": "Semaines 6-12",
+      "text": "Optimisation progressive de la composition corporelle et de la régénération des tissus."
+    },
+    {
+      "id": 45,
+      "number": "04",
+      "period": "12 semaines et +",
+      "text": "Bénéfices installés sur la récupération et la vitalité, résultats plus durables."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 110,
+      "title": "BPC-157",
+      "text": "Favorise la régénération tissulaire et complète l'action de récupération. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 111,
+      "title": "TB-500",
+      "text": "Réparation des tissus et récupération globale en synergie. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 112,
+      "title": "Alimentation contrôlée & entraînement",
+      "text": "Maximisent la recomposition corporelle et la santé métabolique."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 278,
+      "text": "Rétention d'eau légère et transitoire possible."
+    },
+    {
+      "id": 279,
+      "text": "Somnolence ou fatigue, surtout après l'injection du soir."
+    },
+    {
+      "id": 280,
+      "text": "Bouffées de chaleur / rougeurs (flush) et picotements passagers."
+    },
+    {
+      "id": 281,
+      "text": "Rougeur ou gêne locale au point d'injection."
+    },
+    {
+      "id": 282,
+      "text": "Grossesse, allaitement et antécédents de tumeurs sensibles à la GH : prudence ; consulter un professionnel de santé en cas de doute."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 19,
+      "title": "Pourquoi associer GHRH et GHRP ?",
+      "level": 2,
+      "position": 1,
+      "text": "La GHRH (CJC-1295) et le GHRP (Ipamorelin) stimulent la GH par deux voies différentes. Les combiner produit un pulse de GH plus fort et plus net qu'avec un seul des deux peptides.\n- CJC-1295 (sans DAC) : déclenche le pulse via le récepteur de la GHRH.\n- Ipamorelin : amplifie ce pulse via le récepteur de la ghréline, sans effet marqué sur le cortisol ou l'appétit.\n- Résultat : réponse GH synergique tout en respectant la pulsatilité naturelle."
+    }
+  ],
+  "sourceInfo": {
+    "id": 13,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cjc1295-ipamorelin",
+    "sourceSlug": "cjc1295-ipamorelin",
+    "sourceSku": "CP20",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Croissance & Performance",
+    "editorialCategory": "Récupération & Composition",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 13,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "À jeun, avant le coucher (et/ou autour de l'entraînement), 1 à 2 fois par jour",
+    "halfLife": "Variable selon les composants : le CJC-1295 sans DAC (Mod GRF 1-29) a une demi-vie courte (~30 min), l'Ipamorelin d'environ 2 h ; l'ensemble produit un pic de GH bref respectant la pulsatilité physiologique.",
+    "applicationText": null,
+    "sourceContent": "4\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n200 mcg\nUsage courant\nDosage le plus utilisé\n200–400 mcg\nÉlevé\nUtilisateurs expérimentés\n600 mcg\nCycle 12 sem. + 4 pause\nTiming À jeun, avant le coucher (et/ou autour de l'entraînement), 1 à 2 fois par jour\nDemi-vie Variable selon les composants : le CJC-1295 sans DAC (Mod GRF 1-29) a une demi-vie courte (~30 min), l'Ipamorelin d'environ 2 h ; l'ensemble produit un pic de GH bref respectant la pulsatilité physiologique.\nReconstitution\n20 mg\nfiole\n+\n3 ml\neau BAC\n=\n6.67\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cjc1295-ipamorelin#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 37,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "200 mcg",
+        "valueMin": 200,
+        "valueMax": 200,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 38,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "200–400 mcg",
+        "valueMin": 200,
+        "valueMax": 400,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 39,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "600 mcg",
+        "valueMin": 600,
+        "valueMax": 600,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 7,
+      "vialAmountText": "20 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "3 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "6.67 mg/ml",
+      "resultValue": 6.67,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=cjc1295-ipamorelin",
+      "originalText": "20 mg fiole + 3 ml eau BAC = 6.67 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 26,
+        "title": "Dilution recommandée (fiole 20 mg 1:1, seringue U-100)",
+        "text": "- 2 ml de BAC → 10 mg/ml de blend (soit 5 mg/ml de chaque peptide) → 50 mcg de chaque par unité.\n- 3 ml de BAC → 6,67 mg/ml de blend (soit ~3,33 mg/ml de chaque peptide) → ~33 mcg de chaque par unité, volume d'injection plus grand.\n- Exemple : 200 mcg de chaque peptide = 4 unités à 2 ml de BAC, ou 6 unités à 3 ml.\n- Injecter à jeun, de préférence avant le coucher, pour maximiser le pic de GH nocturne."
+      }
+    ],
+    "extraStats": []
+  }
+}

@@ -1,0 +1,867 @@
+{
+  "id": 47,
+  "documentId": "hjkj5brvixlua58gcy99feel",
+  "slug": "epitalon",
+  "name": "Épitalon (Epithalon / Epithalone)",
+  "description": "Tétrapeptide synthétique Ala-Glu-Asp-Gly, étudié pour ses interactions possibles avec la télomérase, la mélatonine et les rythmes circadiens.",
+  "short": null,
+  "price": 29.99,
+  "featured": true,
+  "subtitle": "Epithalon / Epithalone — tétrapeptide pinéal (Ala-Glu-Asp-Gly)",
+  "status": null,
+  "intro": "L'Épitalon est un peptide synthétique composé de quatre acides aminés : alanine, acide glutamique, acide aspartique et glycine. Développé à partir des recherches sur l'épithalamine, il est principalement étudié pour ses liens possibles avec la fonction pinéale, la sécrétion de mélatonine et les mécanismes cellulaires associés aux télomères. Ces pistes demeurent expérimentales et ne démontrent pas un effet anti-âge clinique établi.",
+  "purityNote": "La pureté mesurée par HPLC correspond à la proportion relative du peptide cible parmi les composés détectés. Elle ne représente pas nécessairement la quantité nette de peptide dans le flacon, car des sels et contre-ions (par exemple acétate ou TFA) peuvent contribuer à la masse totale. Cette distinction compte lors de l'interprétation des données de pureté et du calcul de la concentration après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Structure",
+          "value": "Ala-Glu-Asp-Gly (AEDG) tetrapeptide"
+        },
+        {
+          "label": "Research background",
+          "value": "Synthetic derivative linked to epithalamin research"
+        },
+        {
+          "label": "Targets investigated",
+          "value": "Telomerase, telomeres and melatonin"
+        },
+        {
+          "label": "Status",
+          "value": "Experimental compound without established therapeutic approval"
+        }
+      ],
+      "intro": "Epithalon is a synthetic peptide made up of four amino acids: alanine, glutamic acid, aspartic acid and glycine. Developed from research into epithalamin, it is mainly investigated for possible links with pineal function, melatonin secretion and cellular mechanisms involving telomeres. These lines of research remain experimental and do not establish a clinically proven anti-ageing effect.",
+      "dosage": {
+        "notes": [],
+        "timing": "Ideally in the evening, 1 to 2 hours before bedtime, to coincide with the physiological peak in melatonin levels; taken daily for the duration of the course of treatment",
+        "halfLife": "Very short plasma half-life (in the order of a few minutes); the reported effects persist beyond the peptide’s presence in the blood, which justifies repeated short courses of treatment.",
+        "cycleLabel": "2 weeks + 16 days’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- 2 ml of BAC → 5 mg/ml → 100 units = 5 mg (standard protocol).\n- 1 ml of BAC → 10 mg/ml → injection volume halved for the same dose.\n- For a 5 mg dose: approximately 100 units at 5 mg/ml, or 50 units at 10 mg/ml.\n- Store the reconstituted solution in the fridge and use it within the recommended time frame.",
+            "title": "Recommended dilution (10 mg vial, U-100 syringe)"
+          },
+          {
+            "text": "Unlike many peptides that are used on a continuous basis, Épitalon is generally administered in short, intensive courses of treatment.\n- Typical course of treatment: 10 to 20 consecutive days, with one injection per day.\n- 1 to 2 courses of treatment per year, spaced several months apart.\n- Regularity of injections during the course of treatment is more important than high doses.",
+            "title": "Treatment courses and frequency of use"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: avoid as a precaution."
+        },
+        {
+          "text": "History of tumour-related conditions or active cancer: caution is advised and medical advice is required (due to observations on telomerase and the cell cycle)."
+        },
+        {
+          "text": "If you are currently undergoing hormone treatment, seek medical advice before use."
+        },
+        {
+          "text": "Known hypersensitivity to the compound; use is not recommended in children."
+        },
+        {
+          "text": "An investigational compound not yet approved (by the FDA/EMA), with data derived predominantly from a single research group."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Vladimir Khavinson is developing Epithalamine in Russia, a polypeptide extract from the bovine pineal gland, which forms the conceptual basis for Epitalon.",
+          "title": "Origin in the Epithalamion"
+        },
+        {
+          "text": "Épitalon (Ala-Glu-Asp-Gly, AEDG) is synthesised as a short analogue that replicates the activity of the pineal extract.",
+          "title": "Synthesis of the tetrapeptide"
+        },
+        {
+          "text": "Khavinson and his colleagues report the induction of telomerase and telomere lengthening in cultured human somatic cells.",
+          "title": "Telomerase activation"
+        },
+        {
+          "text": "Épitalon remains a peptide under investigation; the data on it come mainly from Khavinson’s group and it has not received any regulatory approval.",
+          "title": "Unapproved peptide"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8 °C), away from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C) and use whilst undergoing treatment (within ~28 days).",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution; protect it from light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "It is best to take the injection in the evening, 1 to 2 hours before bedtime, to coincide with the natural peak in melatonin levels."
+        },
+        {
+          "text": "Follow short courses of treatment (10 to 20 days), repeated once or twice a year, rather than using the product continuously."
+        },
+        {
+          "text": "Reconstitute carefully and store the solution in the fridge between injections."
+        },
+        {
+          "text": "Start with the lowest dose within the recommended range to assess individual tolerance."
+        },
+        {
+          "text": "Maintain good sleep hygiene (darkness, regular sleep patterns) to maximise the effect on the circadian rhythm."
+        }
+      ],
+      "subtitle": "Epithalon / Epithalone — pineal tetrapeptide (Ala-Glu-Asp-Gly)",
+      "timeline": [
+        {
+          "text": "A gradual improvement in the quality of sleep and the feeling of having recovered overnight.",
+          "period": "During the treatment (10 to 20 days)"
+        },
+        {
+          "text": "A sleep-wake cycle that is often perceived as more regular, with more stable energy levels throughout the day.",
+          "period": "End of treatment"
+        },
+        {
+          "text": "Effects reported to persist beyond the period of administration, despite the peptide’s short half-life.",
+          "period": "Weeks following the treatment"
+        },
+        {
+          "text": "Aim: to provide long-term, cumulative support for healthy cellular ageing.",
+          "period": "Over the course of several treatment courses (1 to 2 per year)"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Ala-Glu-Asp-Gly (AEDG)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "390.35 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Tetrapeptide (Ala-Glu-Asp-Gly) derived from epithalamine, a peptide extract from the bovine pineal gland."
+        },
+        {
+          "text": "May influence the activity of telomerase, the enzyme that regulates the lengthening of telomeres at the ends of chromosomes."
+        },
+        {
+          "text": "Partially restores pineal function and the physiological secretion of melatonin, which is often reduced with age."
+        },
+        {
+          "text": "It modulates the expression of certain genes associated with the cell cycle and senescence."
+        },
+        {
+          "text": "It influences the activity of interleukin-2 and certain enzymes (including acetylcholinesterase), suggesting a systemic effect that extends beyond the pineal gland alone."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Possible synergy between the regulation of the circadian rhythm and sleep quality."
+        },
+        {
+          "text": "Commonly used as part of a holistic approach to cellular longevity. View the factsheet & add →"
+        },
+        {
+          "text": "A combination sometimes used in anti-ageing research, across complementary areas (skin and cellular). View the factsheet & add →"
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Epithalon is studied for possible effects on mechanisms involved in maintaining telomere length.",
+          "title": "Telomere biology"
+        },
+        {
+          "text": "Experiments have examined possible modulation of this enzyme involved in chromosome biology.",
+          "title": "Telomerase activity"
+        },
+        {
+          "text": "Potential interaction with pineal function and melatonin production is a research focus.",
+          "title": "Melatonin secretion"
+        },
+        {
+          "text": "Studies explore a possible link with mechanisms coordinating the sleep-wake cycle.",
+          "title": "Biological clock"
+        },
+        {
+          "text": "The compound is investigated in models related to cellular ageing.",
+          "title": "Cellular senescence"
+        },
+        {
+          "text": "Preliminary work has also considered selected immune markers and enzymes.",
+          "title": "Biological signalling"
+        }
+      ],
+      "purityNote": "HPLC purity indicates the relative proportion of the target peptide among detected compounds. It does not necessarily represent the net peptide amount in the vial, because salts and counter-ions (for example acetate or TFA) may contribute to total mass. This distinction is important when interpreting purity data and calculating concentration after reconstitution.",
+      "description": "A synthetic Ala-Glu-Asp-Gly tetrapeptide investigated for possible interactions with telomerase, melatonin and circadian rhythms.",
+      "sideEffects": [
+        {
+          "text": "A peptide that is generally well tolerated during short courses of treatment."
+        },
+        {
+          "text": "Redness, mild pain or temporary discomfort at the injection site."
+        },
+        {
+          "text": "Drowsiness or a feeling of tiredness may occur, particularly if the injection is administered late."
+        },
+        {
+          "text": "Some users have reported occasional headaches or dizziness."
+        },
+        {
+          "text": "Pregnancy and breastfeeding: avoid as a precaution."
+        },
+        {
+          "text": "History of cancer or current hormone therapy: seek medical advice before use."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "Épitalon is a synthetic tetrapeptide that replicates the active sequence of epithalamine, a peptide extract from the pineal gland. It is primarily being studied for its effect on cellular ageing and pineal function.\n- A tetrapeptide consisting of 4 amino acids: Ala-Glu-Asp-Gly (AEDG).\n- A synthetic derivative of epithalamine (extracted from the bovine pineal gland).\n- Studied for its effect on telomerase and the regulation of melatonin.\n- Used in research in the form of short, repeated courses of treatment, rather than continuously.",
+          "title": "What is Épitalon?"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:22.418Z",
+  "updatedAt": "2026-11-24T19:54:14.790Z",
+  "publishedAt": "2026-11-24T19:54:14.392Z",
+  "image": {
+    "id": 75,
+    "documentId": "w56mjfpnbaphk3bywvrvvxf9",
+    "name": "FCE5CBBE-6D3C-49DB-87B7-E932D62EFB2D.jpeg",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881.jpeg",
+        "hash": "large_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881",
+        "mime": "image/jpeg",
+        "name": "large_FCE5CBBE-6D3C-49DB-87B7-E932D62EFB2D.jpeg",
+        "path": null,
+        "size": 171.96,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 171959
+      },
+      "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881.jpeg",
+        "hash": "small_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881",
+        "mime": "image/jpeg",
+        "name": "small_FCE5CBBE-6D3C-49DB-87B7-E932D62EFB2D.jpeg",
+        "path": null,
+        "size": 60.72,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 60716
+      },
+      "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881.jpeg",
+        "hash": "medium_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881",
+        "mime": "image/jpeg",
+        "name": "medium_FCE5CBBE-6D3C-49DB-87B7-E932D62EFB2D.jpeg",
+        "path": null,
+        "size": 111.62,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 111619
+      },
+      "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881.jpeg",
+        "hash": "thumbnail_FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881",
+        "mime": "image/jpeg",
+        "name": "thumbnail_FCE5CBBE-6D3C-49DB-87B7-E932D62EFB2D.jpeg",
+        "path": null,
+        "size": 10.21,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 10206
+      }
+    },
+    "hash": "FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881",
+    "ext": ".jpeg",
+    "mime": "image/jpeg",
+    "size": 246.1,
+    "url": "/uploads/FCE_5_CBBE_6_D3_C_49_DB_87_B7_E932_D62_EFB_2_D_2601633881.jpeg",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:27:51.854Z",
+    "updatedAt": "2026-11-16T21:27:51.854Z",
+    "publishedAt": "2026-11-16T21:27:51.855Z"
+  },
+  "facts": [
+    {
+      "label": "Structure",
+      "value": "Tétrapeptide Ala-Glu-Asp-Gly (AEDG)"
+    },
+    {
+      "label": "Origine scientifique",
+      "value": "Dérivé synthétique issu des recherches sur l'épithalamine"
+    },
+    {
+      "label": "Cibles étudiées",
+      "value": "Télomérase, télomères et mélatonine"
+    },
+    {
+      "label": "Statut",
+      "value": "Composé expérimental sans approbation thérapeutique établie"
+    }
+  ],
+  "chemistry": [
+    {
+      "id": 60,
+      "label": "Séquence",
+      "value": "Ala-Glu-Asp-Gly (AEDG)"
+    },
+    {
+      "id": 61,
+      "label": "Formule moléculaire",
+      "value": "C14H22N4O9"
+    },
+    {
+      "id": 62,
+      "label": "Poids moléculaire",
+      "value": "390.35 g/mol"
+    },
+    {
+      "id": 63,
+      "label": "N° CAS",
+      "value": "307297-39-8"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 147,
+      "title": "Biologie des télomères",
+      "text": "L'Épitalon est étudié pour ses effets possibles sur les mécanismes de maintien de la longueur des télomères."
+    },
+    {
+      "id": 148,
+      "title": "Activité télomérase",
+      "text": "Des expériences ont examiné une éventuelle modulation de cette enzyme impliquée dans la biologie chromosomique."
+    },
+    {
+      "id": 149,
+      "title": "Sécrétion de mélatonine",
+      "text": "Son interaction potentielle avec la fonction pinéale et la production de mélatonine est un axe de recherche."
+    },
+    {
+      "id": 150,
+      "title": "Horloge biologique",
+      "text": "Les études s'intéressent à un lien possible avec les mécanismes coordonnant le cycle veille-sommeil."
+    },
+    {
+      "id": 151,
+      "title": "Sénescence cellulaire",
+      "text": "La molécule est explorée dans des modèles consacrés au vieillissement cellulaire."
+    },
+    {
+      "id": 152,
+      "title": "Signalisation biologique",
+      "text": "Des travaux préliminaires portent aussi sur certains marqueurs immunitaires et enzymatiques."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 346,
+      "text": "Tétrapeptide (Ala-Glu-Asp-Gly) dérivé de l'épithalamine, un extrait peptidique de la glande pinéale bovine."
+    },
+    {
+      "id": 347,
+      "text": "Peut moduler l'activité de la télomérase, l'enzyme qui régule l'allongement des télomères aux extrémités des chromosomes."
+    },
+    {
+      "id": 348,
+      "text": "Restaure en partie la fonction pinéale et la sécrétion physiologique de mélatonine, souvent pourrait contribuer à modulere avec l'âge."
+    },
+    {
+      "id": 349,
+      "text": "Module l'expression de certains gènes liés au cycle cellulaire et à la sénescence."
+    },
+    {
+      "id": 350,
+      "text": "Influence l'activité de l'interleukine-2 et de certaines enzymes (dont l'acétylcholinestérase), suggérant une action systémique plus large que la seule sphère pinéale."
+    }
+  ],
+  "history": [
+    {
+      "id": 67,
+      "year": "Années 1980",
+      "title": "Origine dans l'Épithalamine",
+      "text": "Vladimir Khavinson développe en Russie l'Épithalamine, un extrait polypeptidique de glande pinéale bovine, base conceptuelle de l'L'Épitalon."
+    },
+    {
+      "id": 68,
+      "year": "Années 1990",
+      "title": "Synthèse du tétrapeptide",
+      "text": "L'Épitalon (Ala-Glu-Asp-Gly, AEDG) est synthétisé comme analogue court reproduisant l'activité de l'extrait pinéal."
+    },
+    {
+      "id": 69,
+      "year": "2003",
+      "title": "Activation de la télomérase",
+      "text": "Khavinson et ses collègues rapportent une induction de la télomérase et un allongement des télomères dans des cellules somatiques humaines en culture."
+    },
+    {
+      "id": 70,
+      "year": "2026",
+      "title": "Peptide non approuvé",
+      "text": "L'Épitalon reste un peptide de recherche, ses données provenant surtout du groupe de Khavinson et n'ayant reçu aucune approbation réglementaire."
+    }
+  ],
+  "handling": [
+    {
+      "id": 351,
+      "text": "Privilégier une injection en soirée, 1 à 2h avant le coucher, pour s'aligner sur le pic naturel de mélatonine."
+    },
+    {
+      "id": 352,
+      "text": "Respecter des cures courtes (10 à 20 jours), répétées 1 à 2 fois par an, plutôt qu'une utilisation continue."
+    },
+    {
+      "id": 353,
+      "text": "Reconstituer avec précaution et conserver la solution au réfrigérateur entre les injections."
+    },
+    {
+      "id": 354,
+      "text": "Commencer par la dose la plus basse de la fourchette recherche pour évaluer la tolérance individuelle."
+    },
+    {
+      "id": 355,
+      "text": "Maintenir une bonne hygiène de sommeil (obscurité, régularité des horaires) pour optimiser l'effet sur le rythme circadien."
+    }
+  ],
+  "storage": [
+    {
+      "id": 52,
+      "label": "Avant reconstitution",
+      "text": "conserver la poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière et de l'humidité."
+    },
+    {
+      "id": 53,
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C) et utiliser pendant la cure (sous ~28 jours)."
+    },
+    {
+      "id": 54,
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée ; la protéger de la lumière."
+    }
+  ],
+  "safety": [
+    {
+      "id": 356,
+      "text": "Grossesse et allaitement : à éviter par précaution."
+    },
+    {
+      "id": 357,
+      "text": "Antécédents de pathologie tumorale ou cancer actif : prudence et avis médical requis (action sur la télomérase et le cycle cellulaire)."
+    },
+    {
+      "id": 358,
+      "text": "Traitement hormonal en cours : demander un avis médical avant utilisation."
+    },
+    {
+      "id": 359,
+      "text": "Hypersensibilité connue au composé ; usage déconseillé chez l'enfant."
+    },
+    {
+      "id": 360,
+      "text": "Composé de recherche non approuvé (FDA/EMA), données majoritairement issues d'un seul groupe de recherche."
+    }
+  ],
+  "references": [
+    {
+      "id": 50,
+      "label": "Epitalon — tétrapeptide pinéal (PMC)",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11943447/"
+    },
+    {
+      "id": 51,
+      "label": "Recherche PubMed : epitalon OR epithalon",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=epitalon+OR+epithalon"
+    },
+    {
+      "id": 52,
+      "label": "Epitalon — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Epitalon"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 57,
+      "number": "01",
+      "period": "Pendant la cure (10 à 20 jours)",
+      "text": "Amélioration progressive de la qualité du sommeil et de la sensation de récupération nocturne."
+    },
+    {
+      "id": 58,
+      "number": "02",
+      "period": "Fin de cure",
+      "text": "Rythme veille-sommeil souvent perçu comme plus régulier, énergie plus stable en journée."
+    },
+    {
+      "id": 59,
+      "number": "03",
+      "period": "Semaines suivant la cure",
+      "text": "Effets rapportés comme se prolongeant au-delà de la période d'administration, malgré la courte demi-vie du peptide."
+    },
+    {
+      "id": 60,
+      "number": "04",
+      "period": "Sur plusieurs cures (1 à 2 par an)",
+      "text": "Objectif recherché : soutien cumulatif du vieillissement cellulaire sain sur le long terme."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 153,
+      "title": "Mélatonine",
+      "text": "Synergie possible sur la régulation du rythme circadien et la qualité du sommeil."
+    },
+    {
+      "id": 154,
+      "title": "NAD+",
+      "text": "Association fréquente dans une approche globale de longévité cellulaire. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 155,
+      "title": "le complexe GHK-cuivre",
+      "text": "Combinaison parfois utilisée en recherche anti-âge, sur des axes complémentaires (peau / cellulaire). Voir la fiche & ajouter →"
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 361,
+      "text": "Peptide généralement bien toléré sur des cures courtes."
+    },
+    {
+      "id": 362,
+      "text": "Rougeur, légère douleur ou gêne passagère au point d'injection."
+    },
+    {
+      "id": 363,
+      "text": "Somnolence ou sensation de fatigue possible, en particulier en cas d'injection tardive."
+    },
+    {
+      "id": 364,
+      "text": "Maux de tête ou vertiges passagers rapportés par certains utilisateurs."
+    },
+    {
+      "id": 365,
+      "text": "Grossesse et allaitement : à éviter par précaution."
+    },
+    {
+      "id": 366,
+      "text": "Antécédents de pathologie tumorale ou traitement hormonal en cours : demander un avis médical avant toute utilisation."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 26,
+      "title": "Qu'est-ce que l'L'Épitalon ?",
+      "level": 2,
+      "position": 1,
+      "text": "L'Épitalon est un tétrapeptide de synthèse reproduisant la séquence active de l'épithalamine, un extrait peptidique de la glande pinéale. Il est étudié principalement pour son influence sur le vieillissement cellulaire et la fonction pinéale.\n- Tétrapeptide de 4 acides aminés : Ala-Glu-Asp-Gly (AEDG).\n- Dérivé synthétique de l'épithalamine (extrait de glande pinéale bovine).\n- Étudié pour son action sur la télomérase et la régulation de la mélatonine.\n- Utilisé en recherche sous forme de cures courtes et répétées, plutôt qu'en continu."
+    }
+  ],
+  "sourceInfo": {
+    "id": 17,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/epitalon",
+    "sourceSlug": "epitalon",
+    "sourceSku": "EP10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Longévité & Santé cellulaire",
+    "editorialCategory": "Longévité & Énergie",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 13,
+    "documentId": "ks5mmnnwbm9av0urzfkz3g4d",
+    "slug": "longevite-energie",
+    "label": "Longévité & énergie",
+    "icon": "hourglass",
+    "translations": {
+      "en": {
+        "label": "Longevity & energy"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.789Z",
+    "updatedAt": "2026-11-16T17:36:16.789Z",
+    "publishedAt": "2026-11-16T17:36:16.786Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 38,
+      "label": "10 ml ",
+      "price": 29.99,
+      "image": {
+        "id": 134,
+        "documentId": "cz55hoi285s7vyrjm4u8tggw",
+        "name": "epitalon-10.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_epitalon_10_4eda33dbd4.jpeg",
+            "hash": "large_epitalon_10_4eda33dbd4",
+            "mime": "image/jpeg",
+            "name": "large_epitalon-10.jpeg",
+            "path": null,
+            "size": 176.49,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 176490
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_epitalon_10_4eda33dbd4.jpeg",
+            "hash": "small_epitalon_10_4eda33dbd4",
+            "mime": "image/jpeg",
+            "name": "small_epitalon-10.jpeg",
+            "path": null,
+            "size": 61.16,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 61156
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_epitalon_10_4eda33dbd4.jpeg",
+            "hash": "medium_epitalon_10_4eda33dbd4",
+            "mime": "image/jpeg",
+            "name": "medium_epitalon-10.jpeg",
+            "path": null,
+            "size": 115.22,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 115220
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_epitalon_10_4eda33dbd4.jpeg",
+            "hash": "thumbnail_epitalon_10_4eda33dbd4",
+            "mime": "image/jpeg",
+            "name": "thumbnail_epitalon-10.jpeg",
+            "path": null,
+            "size": 9.92,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9918
+          }
+        },
+        "hash": "epitalon_10_4eda33dbd4",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 229.34,
+        "url": "/uploads/epitalon_10_4eda33dbd4.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:03:03.332Z",
+        "updatedAt": "2026-11-18T13:03:03.332Z",
+        "publishedAt": "2026-11-18T13:03:03.333Z"
+      }
+    },
+    {
+      "id": 39,
+      "label": "50 ml",
+      "price": 44.99,
+      "image": {
+        "id": 135,
+        "documentId": "ur9mnbyp2z1c6637vs6313mj",
+        "name": "epitalon-50.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_epitalon_50_ceb5200507.jpeg",
+            "hash": "large_epitalon_50_ceb5200507",
+            "mime": "image/jpeg",
+            "name": "large_epitalon-50.jpeg",
+            "path": null,
+            "size": 171.06,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 171055
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_epitalon_50_ceb5200507.jpeg",
+            "hash": "small_epitalon_50_ceb5200507",
+            "mime": "image/jpeg",
+            "name": "small_epitalon-50.jpeg",
+            "path": null,
+            "size": 60.32,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 60319
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_epitalon_50_ceb5200507.jpeg",
+            "hash": "medium_epitalon_50_ceb5200507",
+            "mime": "image/jpeg",
+            "name": "medium_epitalon-50.jpeg",
+            "path": null,
+            "size": 112.03,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 112030
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_epitalon_50_ceb5200507.jpeg",
+            "hash": "thumbnail_epitalon_50_ceb5200507",
+            "mime": "image/jpeg",
+            "name": "thumbnail_epitalon-50.jpeg",
+            "path": null,
+            "size": 9.94,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9941
+          }
+        },
+        "hash": "epitalon_50_ceb5200507",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 221.44,
+        "url": "/uploads/epitalon_50_ceb5200507.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:03:13.482Z",
+        "updatedAt": "2026-11-18T13:03:13.482Z",
+        "publishedAt": "2026-11-18T13:03:13.482Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 17,
+    "cycleLabel": "2 sem. + 16 pause",
+    "cycleWeeks": 2,
+    "pauseWeeks": 16,
+    "timing": "Idéalement en soirée, 1 à 2h avant le coucher, pour s'aligner sur le pic physiologique de mélatonine ; injection quotidienne pendant toute la durée de la cure",
+    "halfLife": "Demi-vie plasmatique très courte (de l'ordre de quelques minutes) ; les effets rapportés se prolongent au-delà de la présence du peptide dans le sang, ce qui justifie les cures courtes répétées.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n3 mg\nUsage courant\nDosage le plus utilisé\n5–10 mg\nÉlevé\nUtilisateurs expérimentés\n10 mg\nCycle 2 sem. + 16 pause\nTiming Idéalement en soirée, 1 à 2h avant le coucher, pour s'aligner sur le pic physiologique de mélatonine ; injection quotidienne pendant toute la durée de la cure\nDemi-vie Demi-vie plasmatique très courte (de l'ordre de quelques minutes) ; les effets rapportés se prolongent au-delà de la présence du peptide dans le sang, ce qui justifie les cures courtes répétées.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/epitalon#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 49,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "3 mg",
+        "valueMin": 3,
+        "valueMax": 3,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 50,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "5–10 mg",
+        "valueMin": 5,
+        "valueMax": 10,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 51,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "10 mg",
+        "valueMin": 10,
+        "valueMax": 10,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 10,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=epitalon",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 29,
+        "title": "Dilution recommandée (fiole 10 mg, seringue U-100)",
+        "text": "- 2 ml de BAC → 5 mg/ml → 100 unités = 5 mg (protocole standard).\n- 1 ml de BAC → 10 mg/ml → volume d'injection réduit de moitié pour une même dose.\n- Pour une dose de 5 mg : environ 100 unités à 5 mg/ml, ou 50 unités à 10 mg/ml.\n- Conserver la solution reconstituée au réfrigérateur et l'utiliser dans les délais recommandés."
+      },
+      {
+        "id": 30,
+        "title": "Cures et rythme d'utilisation",
+        "text": "Contrairement à de nombreux peptides utilisés en continu, l'Épitalon est généralement administré lors de cures courtes et intensives.\n- Cure type : 10 à 20 jours consécutifs, en injection quotidienne.\n- 1 à 2 cures par an, espacées de plusieurs mois.\n- La régularité des injections pendant la cure prime sur des doses élevées."
+      }
+    ],
+    "extraStats": []
+  }
+}

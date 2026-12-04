@@ -1,0 +1,674 @@
+{
+  "id": 42,
+  "documentId": "gzhhfpisjr1as1631l7ammgu",
+  "slug": "cjc-1295-sans-dac",
+  "name": "CJC-1295 (sans DAC)",
+  "description": "Fragment court de GHRH, connu aussi sous le nom de Mod GRF (1-29), étudié pour la libération pulsatile de GH.",
+  "short": null,
+  "price": 55,
+  "featured": false,
+  "subtitle": "Analogue de la GHRH — Mod GRF (1-29)",
+  "status": null,
+  "intro": "Mod GRF (1-29), plus connu sous la dénomination CJC-1295 sans DAC, reprend les 29 premiers acides aminés de la GHRH avec quelques ajustements. Il agit au niveau de l'hypophyse et permet d'observer la sécrétion de l'hormone de croissance sous forme de pics successifs. Comme il disparaît rapidement de l'organisme, les chercheurs l'associent régulièrement à un GHRP tel que l'Ipamorelin, dont le mécanisme est différent. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "CJC-1295 without DAC, also known as Mod GRF (1-29), is a short analogue of GHRH (growth hormone-releasing hormone). It stimulates the pituitary gland to induce a natural pulse of GH secretion, followed by a rise in IGF-1, whilst maintaining physiological pulsatility. Its short half-life makes it particularly suitable for use in combination with a GHRP such as Ipamorelin, which has a complementary action.",
+      "dosage": {
+        "notes": [],
+        "timing": "On an empty stomach, usually before bed and/or around the time of your workout, 1 to 3 doses a day",
+        "halfLife": "Very short (~30 minutes) for maintenance without a DAC (Mod GRF 1-29) — hence daily doses and combination with a GHRP.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 1 ml BAC water = 10 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- 1 ml of BAC → 10 mg/ml → 100 mcg per unit.\n- 2 ml of BAC → 5 mg/ml → 50 mcg per unit.\n- 3 ml of BAC → 3.33 mg/ml → 33 mcg per unit.",
+            "title": "Recommended dilution (10 mg vial, U-100 syringe)"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: avoid."
+        },
+        {
+          "text": "Active cancer or a history of GH/IGF-1-sensitive tumours: contraindicated."
+        },
+        {
+          "text": "Diabetes or insulin resistance: exercise caution (GH may raise blood sugar levels)."
+        },
+        {
+          "text": "Known hypersensitivity to the product or to any of its excipients; not to be used in children (due to growth)."
+        },
+        {
+          "text": "Research peptide never approved: not authorised for human use."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "The Montreal-based company ConjuChem is developing CJC-1295 from a stabilised, tetra-substituted GHRH (1-29), coupled with its DAC technology for binding to albumin.",
+          "title": "Development at ConjuChem"
+        },
+        {
+          "text": "The DAC-containing version significantly prolongs the half-life, whilst the DAC-free form (Mod GRF 1-29) remains short-acting.",
+          "title": "Long-acting analogue"
+        },
+        {
+          "text": "Teichman and his colleagues report in the JCEM a prolonged increase in GH and IGF-1 in healthy adults following a single dose.",
+          "title": "Phase 1/2 clinical trial"
+        },
+        {
+          "text": "Clinical development was unsuccessful and CJC-1295 has not received any regulatory approval; it remains a research peptide.",
+          "title": "Never approved"
+        }
+      ],
+      "storage": [
+        {
+          "text": "in the fridge (2–8 °C), away from light; can be kept at room temperature for short periods during transport.",
+          "label": "Before reconstitution (freeze-dried powder)"
+        },
+        {
+          "text": "in the fridge (2–8 °C); should generally be used within ~2 to 4 weeks (GHRH peptide is more unstable in solution).",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution; do not shake vigorously; keep away from heat and direct light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Injecting on an empty stomach: a spike in insulin or carbohydrates attenuates the GH response."
+        },
+        {
+          "text": "Combine with a GHRP such as Ipamorelin to maximise the GH surge."
+        },
+        {
+          "text": "It is best to take it before bedtime to coincide with the night-time GH peak."
+        },
+        {
+          "text": "Wait 20–30 minutes before eating after the injection."
+        },
+        {
+          "text": "Start small, take it slowly, and maintain good sleep habits."
+        }
+      ],
+      "subtitle": "GHRH analogue — Mod GRF (1-29)",
+      "timeline": [
+        {
+          "text": "Sleep is often deeper, and you feel more refreshed after training.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Faster muscle recovery, more consistent energy levels, reduced muscle soreness.",
+          "period": "Weeks 3–6"
+        },
+        {
+          "text": "Gradual optimisation of body composition and tissue regeneration.",
+          "period": "Weeks 6–12"
+        },
+        {
+          "text": "Benefits focused on recovery and vitality, leading to more lasting results.",
+          "period": "12 weeks and over"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "YADAIFTQSYRKVLAQLSARKLLQDILSR (GRF Mod 1-29, without DAC; D-Ala2, C-terminal amide)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "3367.9 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Binds to GHRH receptors on the pituitary gland to trigger a surge in growth hormone secretion."
+        },
+        {
+          "text": "Leads to a secondary increase in IGF-1, which plays a role in regeneration and protein synthesis."
+        },
+        {
+          "text": "It acts via a pathway that is distinct from, yet complementary to, that of GHRP (the ghrelin receptor), resulting in strong synergy with Ipamorelin."
+        },
+        {
+          "text": "Its ‘DAC-free’ form (Mod GRF 1-29) has a short half-life, producing a brief peak similar to natural physiological release."
+        },
+        {
+          "text": "Maintaining pulsatility limits desensitisation and promotes a hormonal profile that is close to normal functioning."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Key association: GHRP amplifies the GH surge triggered by GHRH, producing a synergistic effect. View the factsheet & add →"
+        },
+        {
+          "text": "Another GHRP that may work synergistically to promote GH release (also stimulates the appetite)."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Promotes a pulsatile and physiological release of growth hormone from the pituitary gland.",
+          "title": "GH surge"
+        },
+        {
+          "text": "Combines naturally with a GHRP (e.g. Ipamorelin) to enhance the GH response.",
+          "title": "GHRP Synergy"
+        },
+        {
+          "text": "Supports tissue repair and recovery after exercise.",
+          "title": "Recovery"
+        },
+        {
+          "text": "May help promote deeper sleep, a key phase in GH secretion.",
+          "title": "Sleep"
+        },
+        {
+          "text": "Helps, by increasing IGF-1 levels, to preserve lean body mass and mobilise fat.",
+          "title": "Body composition"
+        },
+        {
+          "text": "Its short duration of action limits receptor saturation and preserves the natural rhythm of GH.",
+          "title": "Pulsatility maintained"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A GHRH analogue, also known as Mod GRF (1-29). It is described in the context of research into the pulsatile secretion of growth hormone.",
+      "sideEffects": [
+        {
+          "text": "Mild, temporary water retention may occur."
+        },
+        {
+          "text": "Drowsiness or tiredness, particularly after the evening injection."
+        },
+        {
+          "text": "Hot flushes and a temporary tingling sensation."
+        },
+        {
+          "text": "Redness or local discomfort at the injection site."
+        },
+        {
+          "text": "Known hypersensitivity to the product or to any of the excipients: avoid use."
+        },
+        {
+          "text": "Pregnancy, breastfeeding and a history of GH-sensitive tumours: exercise caution. Consult a healthcare professional if in doubt."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "- It is not a steroid.\n- It is not exogenous GH: it stimulates endogenous production.\n- It is not a direct fat burner.\n- It is not a miracle product: it is described as enhancing effort, not replacing it.",
+          "title": "What it is not"
+        },
+        {
+          "text": "- The ‘DAC-free’ version (Mod GRF 1-29) has a short half-life and produces a brief peak, similar to the natural rhythm.\n- The ‘with DAC’ version has a long half-life and maintains high GH levels over several days.\n- The DAC-free formulation is preferred to replicate physiological pulsatility and can be combined with a GHRP.",
+          "title": "Without a DAC vs with a DAC"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:21.091Z",
+  "updatedAt": "2026-11-24T19:52:54.237Z",
+  "publishedAt": "2026-11-24T19:52:53.859Z",
+  "image": {
+    "id": 85,
+    "documentId": "plrip4fkgjaj5tcn1f6u8svz",
+    "name": "A30D3955-B914-4A82-B136-7FE835D4C9E2.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f.png",
+        "hash": "large_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f",
+        "mime": "image/png",
+        "name": "large_A30D3955-B914-4A82-B136-7FE835D4C9E2.png",
+        "path": null,
+        "size": 1774.36,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1774360
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f.png",
+        "hash": "small_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f",
+        "mime": "image/png",
+        "name": "small_A30D3955-B914-4A82-B136-7FE835D4C9E2.png",
+        "path": null,
+        "size": 502.95,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 502948
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f.png",
+        "hash": "medium_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f",
+        "mime": "image/png",
+        "name": "medium_A30D3955-B914-4A82-B136-7FE835D4C9E2.png",
+        "path": null,
+        "size": 1057.18,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1057177
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f.png",
+        "hash": "thumbnail_A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f",
+        "mime": "image/png",
+        "name": "thumbnail_A30D3955-B914-4A82-B136-7FE835D4C9E2.png",
+        "path": null,
+        "size": 60.11,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60110
+      }
+    },
+    "hash": "A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 622.99,
+    "url": "/uploads/A30_D3955_B914_4_A82_B136_7_FE_835_D4_C9_E2_a8a857254f.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:16:05.392Z",
+    "updatedAt": "2026-11-16T22:16:05.392Z",
+    "publishedAt": "2026-11-16T22:16:05.395Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 44,
+      "label": "Séquence",
+      "value": "YADAIFTQSYRKVLAQLSARKLLQDILSR (Mod GRF 1-29, sans DAC ; D-Ala2, C-term amidé)"
+    },
+    {
+      "id": 45,
+      "label": "Formule moléculaire",
+      "value": "C152H252N44O42"
+    },
+    {
+      "id": 46,
+      "label": "Poids moléculaire",
+      "value": "3367.9 g/mol"
+    },
+    {
+      "id": 47,
+      "label": "N° CAS",
+      "value": "863288-34-0"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 96,
+      "title": "Pulse de GH",
+      "text": "Favorise une libération pulsatile et physiologique d'hormone de croissance par l'hypophyse."
+    },
+    {
+      "id": 97,
+      "title": "Synergie GHRP",
+      "text": "S'associe naturellement à un GHRP (ex. Ipamorelin) pour une réponse GH amplifiée."
+    },
+    {
+      "id": 98,
+      "title": "Récupération",
+      "text": "Soutient la réparation des tissus et la récupération après l'effort."
+    },
+    {
+      "id": 99,
+      "title": "Sommeil",
+      "text": "Peut contribuer à un sommeil plus profond, phase clé de la sécrétion de GH."
+    },
+    {
+      "id": 100,
+      "title": "Composition corporelle",
+      "text": "Aide, via la hausse d'IGF-1, à préserver la masse maigre et à mobiliser les graisses."
+    },
+    {
+      "id": 101,
+      "title": "Pulsatilité respectée",
+      "text": "Sa courte durée d'action limite la saturation des récepteurs et préserve le rythme naturel de GH."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 242,
+      "text": "Se lie aux récepteurs de la GHRH sur l'hypophyse pour déclencher un pulse de sécrétion d'hormone de croissance."
+    },
+    {
+      "id": 243,
+      "text": "Entraîne une élévation secondaire de l'IGF-1, médiateur de la régénération et de la synthèse protéique."
+    },
+    {
+      "id": 244,
+      "text": "Agit sur une voie distincte mais complémentaire de celle des GHRP (récepteur de la ghréline), d'où une forte synergie avec l'Ipamorelin."
+    },
+    {
+      "id": 245,
+      "text": "Sa forme « sans DAC » (Mod GRF 1-29) a une demi-vie courte, produisant un pic bref proche de la libération physiologique naturelle."
+    },
+    {
+      "id": 246,
+      "text": "Le respect de la pulsatilité limite la désensibilisation et favorise un profil hormonal proche du fonctionnement normal."
+    }
+  ],
+  "history": [
+    {
+      "id": 49,
+      "year": "Années 2000",
+      "title": "Développement chez ConjuChem",
+      "text": "La société montréalaise ConjuChem conçoit CJC-1295 à partir d'un GHRH (1-29) tétra-substitué stabilisé, couplé à sa technologie DAC de liaison à l'albumine."
+    },
+    {
+      "id": 50,
+      "year": "2005",
+      "title": "Analogue à action prolongée",
+      "text": "La version avec DAC prolonge fortement la demi-vie, tandis que la forme sans DAC (Mod GRF 1-29) reste de courte durée d'action."
+    },
+    {
+      "id": 51,
+      "year": "2006",
+      "title": "Essai clinique de phase 1/2",
+      "text": "Teichman et ses collègues rapportent dans le JCEM une élévation prolongée de la GH et de l'IGF-1 chez des adultes sains après dose unique."
+    },
+    {
+      "id": 52,
+      "year": "2026",
+      "title": "Jamais approuvé",
+      "text": "Le développement clinique n'a pas abouti et CJC-1295 n'a reçu aucune approbation réglementaire, restant un peptide de recherche."
+    }
+  ],
+  "handling": [
+    {
+      "id": 247,
+      "text": "Injecter à jeun : un pic d'insuline ou de glucides atténue la réponse en GH."
+    },
+    {
+      "id": 248,
+      "text": "Associer à un GHRP comme l'Ipamorelin pour maximiser le pulse de GH."
+    },
+    {
+      "id": 249,
+      "text": "Privilégier une prise avant le coucher pour s'aligner sur le pic de GH nocturne."
+    },
+    {
+      "id": 250,
+      "text": "Attendre 20-30 minutes avant de manger après l'injection."
+    },
+    {
+      "id": 251,
+      "text": "Commencer bas, aller lentement, et maintenir une bonne hygiène de sommeil."
+    }
+  ],
+  "storage": [
+    {
+      "id": 37,
+      "label": "Avant reconstitution (poudre lyophilisée)",
+      "text": "au réfrigérateur (2-8 °C), à l'abri de la lumière ; tolère de courtes périodes à température ambiante lors du transport."
+    },
+    {
+      "id": 38,
+      "label": "Après reconstitution",
+      "text": "au réfrigérateur (2-8 °C), à utiliser généralement dans les ~2 à 4 semaines (peptide GHRH plus fragile en solution)."
+    },
+    {
+      "id": 39,
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée, ne pas agiter vigoureusement, éviter chaleur et lumière directe."
+    }
+  ],
+  "safety": [
+    {
+      "id": 252,
+      "text": "Grossesse et allaitement : à éviter."
+    },
+    {
+      "id": 253,
+      "text": "Cancer actif ou antécédents de tumeurs sensibles à la GH/IGF-1 : contre-indication."
+    },
+    {
+      "id": 254,
+      "text": "Diabète ou insulinorésistance : prudence (la GH peut élever la glycémie)."
+    },
+    {
+      "id": 255,
+      "text": "Hypersensibilité connue au produit ou à un excipient ; ne pas utiliser chez le mineur (croissance)."
+    },
+    {
+      "id": 256,
+      "text": "Peptide de recherche jamais approuvé : usage humain non validé."
+    }
+  ],
+  "references": [
+    {
+      "id": 35,
+      "label": "CJC-1295 — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/CJC-1295"
+    },
+    {
+      "id": 36,
+      "label": "Recherche PubMed : CJC-1295 / GRF(1-29), GH IGF-1",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=CJC-1295+growth+hormone"
+    },
+    {
+      "id": 37,
+      "label": "Recherche PubMed : Teichman GHRH analog CJC-1295",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=CJC-1295+Teichman"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 38,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Sommeil souvent plus profond, sensation de meilleure récupération à l'entraînement."
+    },
+    {
+      "id": 39,
+      "number": "02",
+      "period": "Semaines 3-6",
+      "text": "Récupération musculaire accélérée, énergie plus stable, courbatures réduites."
+    },
+    {
+      "id": 40,
+      "number": "03",
+      "period": "Semaines 6-12",
+      "text": "Optimisation progressive de la composition corporelle et de la régénération des tissus."
+    },
+    {
+      "id": 41,
+      "number": "04",
+      "period": "12 semaines et +",
+      "text": "Bénéfices installés sur la récupération et la vitalité, résultats plus durables."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 102,
+      "title": "Ipamorelin",
+      "text": "Association de référence : le GHRP amplifie le pulse de GH déclenché par la GHRH, effet synergique. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 103,
+      "title": "GHRP-6",
+      "text": "Autre GHRP possible en synergie sur la libération de GH (stimule aussi l'appétit)."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 257,
+      "text": "Rétention d'eau légère et transitoire possible."
+    },
+    {
+      "id": 258,
+      "text": "Somnolence ou fatigue, surtout après l'injection du soir."
+    },
+    {
+      "id": 259,
+      "text": "Bouffées de chaleur / rougeurs (flush) et sensation de picotement passagère."
+    },
+    {
+      "id": 260,
+      "text": "Rougeur ou gêne locale au point d'injection."
+    },
+    {
+      "id": 261,
+      "text": "Hypersensibilité connue au produit ou à l'un des excipients : à éviter."
+    },
+    {
+      "id": 262,
+      "text": "Grossesse, allaitement et antécédents de tumeurs sensibles à la GH : prudence. Consulter un professionnel de santé en cas de doute."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 17,
+      "title": "Ce qu'il n'est pas",
+      "level": 2,
+      "position": 1,
+      "text": "- Ce n'est pas un stéroïde.\n- Ce n'est pas de la GH exogène : il stimule la production endogène.\n- Ce n'est pas un brûleur de graisse direct.\n- Ce n'est pas un produit miracle : il est décrit comme amplifiant les efforts, sans les remplacer."
+    },
+    {
+      "id": 18,
+      "title": "Sans DAC vs avec DAC",
+      "level": 2,
+      "position": 2,
+      "text": "- La version « sans DAC » (Mod GRF 1-29) a une demi-vie courte et génère un pic bref, proche du rythme naturel.\n- La version « avec DAC » a une demi-vie longue et maintient un taux de GH élevé sur plusieurs jours.\n- Le format sans DAC est privilégié pour respecter la pulsatilité physiologique et se combiner à un GHRP."
+    }
+  ],
+  "sourceInfo": {
+    "id": 12,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cjc-1295",
+    "sourceSlug": "cjc-1295",
+    "sourceSku": "CND10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Croissance & Performance",
+    "editorialCategory": "Récupération & Composition",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 12,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "À jeun, généralement avant le coucher et/ou autour de l'entraînement, 1 à 3 prises par jour",
+    "halfLife": "Très courte (~30 minutes) pour la forme sans DAC (Mod GRF 1-29) — d'où des prises quotidiennes et l'association à un GHRP.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n100 mcg\nUsage courant\nDosage le plus utilisé\n100–200 mcg\nÉlevé\nUtilisateurs expérimentés\n200 mcg\nCycle 12 sem. + 4 pause\nTiming À jeun, généralement avant le coucher et/ou autour de l'entraînement, 1 à 3 prises par jour\nDemi-vie Très courte (~30 minutes) pour la forme sans DAC (Mod GRF 1-29) — d'où des prises quotidiennes et l'association à un GHRP.\nReconstitution\n10 mg\nfiole\n+\n1 ml\neau BAC\n=\n10\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cjc-1295#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 34,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "100 mcg",
+        "valueMin": 100,
+        "valueMax": 100,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 35,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "100–200 mcg",
+        "valueMin": 100,
+        "valueMax": 200,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 36,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "200 mcg",
+        "valueMin": 200,
+        "valueMax": 200,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 6,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "1 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "10 mg/ml",
+      "resultValue": 10,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=cjc-1295",
+      "originalText": "10 mg fiole + 1 ml eau BAC = 10 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 25,
+        "title": "Dilution recommandée (fiole 10 mg, seringue U-100)",
+        "text": "- 1 ml de BAC → 10 mg/ml → 100 mcg par unité.\n- 2 ml de BAC → 5 mg/ml → 50 mcg par unité.\n- 3 ml de BAC → 3,33 mg/ml → 33 mcg par unité."
+      }
+    ],
+    "extraStats": []
+  }
+}

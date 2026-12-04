@@ -1,0 +1,193 @@
+{
+  "slug": "adamax",
+  "fr": {
+    "subtitle": "Analogue synthétique du Semax (composé de recherche)",
+    "short": "Peptide synthétique présenté comme une version modifiée du Semax. Sa structure n’est décrite que dans de rares sources et aucune étude publiée ne porte sur lui.",
+    "description": "Adamax est un composé de recherche vendu comme un dérivé modifié du Semax, lui-même analogue du fragment ACTH(4-10). Aucune donnée expérimentale, clinique ou toxicologique propre à Adamax n’a été publiée : il s’agit d’un produit exclusivement destiné à la recherche en laboratoire, non approuvé comme médicament.",
+    "intro": "Adamax est proposé sur le marché des peptides de recherche comme une variante modifiée du Semax. Le Semax est un heptapeptide synthétique (Met-Glu-His-Phe-Pro-Gly-Pro) dérivé du fragment ACTH(4-10) de l’hormone adrénocorticotrope, décrit dans la littérature scientifique depuis le début des années 1990 et étudié surtout en Russie. Pour Adamax, les sources disponibles se limitent à des fiches de référence et à des descriptions commerciales : une source encyclopédique le décrit comme Ac-MEHFPGPAG-NH₂, avec un motif de type adamantane, mais aucune caractérisation indépendante ni aucune étude pharmacologique n’a été publiée. Les résultats obtenus avec le Semax ne peuvent donc pas être transposés à Adamax. Réservé à la recherche en laboratoire.",
+    "purityNote": "Une pureté HPLC élevée indique que l’essentiel du signal mesuré correspond au composé visé, et non à des fragments ou à des impuretés. Elle ne confirme pas à elle seule l’identité du composé et ne donne pas la quantité de peptide contenue dans le flacon, car la poudre pèse aussi les contre-ions issus de la synthèse (acétate ou TFA) et un peu d’eau résiduelle. Pour un composé aussi peu documenté qu’Adamax, il est particulièrement utile de vérifier l’identité (spectrométrie de masse) et la teneur nette sur le certificat d’analyse du lot.",
+    "facts": [
+      { "label": "Nature", "value": "Peptide synthétique", "note": "Présenté comme analogue modifié du Semax" },
+      { "label": "Séquence décrite", "value": "Ac-MEHFPGPAG-NH₂", "note": "D’après une source encyclopédique, non confirmée de façon indépendante" },
+      { "label": "Études publiées", "value": "Aucune sur Adamax", "note": "Les données existantes concernent le Semax" },
+      { "label": "Données chez l’humain", "value": "Aucune", "note": "Ni efficacité ni sécurité documentées" }
+    ],
+    "chemistry": [
+      { "label": "Séquence décrite", "value": "Ac-MEHFPGPAG-NH₂" },
+      { "label": "Formule moléculaire décrite", "value": "C50H69N11O11S" },
+      { "label": "Masse molaire décrite", "value": "≈ 1032,2 g/mol" },
+      { "label": "Composé de référence", "value": "Semax (MEHFPGP, C37H51N9O10S, ≈ 813,9 g/mol)" }
+    ],
+ "highlights": [
+  {
+    "title": "Intérêt pour la recherche neurologique",
+    "text": "Adamax est commercialisé comme un analogue modifié du Semax et suscite un intérêt théorique pour la recherche neurologique. Ses effets spécifiques n’ont toutefois pas été établis."
+  },
+  {
+    "title": "Recherche sur les fonctions cognitives",
+    "text": "Le Semax a fait l’objet de recherches portant sur la mémoire et certaines fonctions cognitives, mais ces observations ne peuvent pas être directement attribuées à Adamax."
+  },
+  {
+    "title": "Pistes de recherche liées au BDNF",
+    "text": "Les études sur le Semax ont exploré son lien avec le facteur neurotrophique dérivé du cerveau (BDNF), impliqué dans la plasticité neuronale. Une activité similaire n’est pas démontrée pour Adamax."
+  },
+  {
+    "title": "Propriétés neurobiologiques à étudier",
+    "text": "La structure et les propriétés biologiques propres à Adamax nécessitent des recherches directes avant de pouvoir caractériser son activité potentielle."
+  },
+  {
+    "title": "Stabilité moléculaire non confirmée",
+    "text": "La modification chimique supposée d’Adamax pourrait influencer sa stabilité, mais aucune donnée publiée ne permet actuellement de confirmer cet effet."
+  },
+  {
+    "title": "Potentiel biologique non caractérisé",
+    "text": "Les mécanismes d’action, la pharmacocinétique et les éventuels effets biologiques d’Adamax restent à déterminer par des études expérimentales dédiées."
+  }
+],
+    "mechanism": [
+      { "text": "Aucun mécanisme d’action propre à Adamax n’a été établi expérimentalement." },
+      { "text": "Pour le Semax, des travaux chez l’animal décrivent une hausse de l’expression de neurotrophines (BDNF, TrkB) et une modulation de systèmes sérotoninergique et dopaminergique ; ces données ne peuvent pas être extrapolées directement à Adamax." },
+      { "text": "Les modifications chimiques décrites pour Adamax pourraient changer sa stabilité, sa distribution et son activité : leur effet n’a pas été étudié." },
+      { "text": "Les interactions avec les récepteurs et les voies de signalisation restent à étudier." }
+    ],
+    "history": [
+      { "year": "1991", "title": "Semax décrit dans la littérature", "text": "Le Semax, peptide synthétique dérivé du fragment ACTH(4-10), apparaît dans la littérature scientifique, principalement issue de travaux menés en Russie." },
+      { "year": "2011", "title": "Semax en Russie", "text": "Le Semax est inscrit sur la liste russe des médicaments vitaux et essentiels ; il n’est pas approuvé aux États-Unis ni dans la plupart des autres pays." },
+      { "year": "Années 2020", "title": "Apparition d’Adamax", "text": "Adamax apparaît dans l’offre de peptides de recherche comme analogue modifié du Semax, sans publication scientifique dédiée ni caractérisation indépendante." },
+      { "year": "2025", "title": "Signalements réglementaires", "text": "Selon une source encyclopédique, le composé a été identifié comme substance de synthèse lors de saisies aux frontières, et une proposition néo-zélandaise de juin 2025 suggère de le classer comme médicament sur ordonnance." }
+    ],
+    "handling": [
+      { "text": "Manipuler uniquement dans un environnement de laboratoire adapté, avec des gants et du matériel propre." },
+      { "text": "Porter des équipements de protection individuelle appropriés lors de toute manipulation." },
+      { "text": "Éviter l’inhalation de poudre, le contact avec la peau et les yeux, ainsi que toute contamination croisée." },
+      { "text": "Vérifier l’identité du composé, le numéro de lot et le certificat d’analyse avant toute utilisation en recherche." }
+    ],
+    "storage": [
+      { "label": "Température", "text": "Respecter les conditions indiquées par le fabricant. Aucune température de conservation propre à Adamax n’est suffisamment documentée." },
+      { "label": "Lumière", "text": "Conserver dans le conditionnement d’origine, à l’abri de la lumière directe." },
+      { "label": "Humidité", "text": "Protéger de l’humidité et garder le flacon hermétiquement fermé." },
+      { "label": "Stabilité", "text": "La stabilité à long terme et la durée de conservation d’Adamax ne sont pas établies par des données publiées." }
+    ],
+    "safety": [
+      { "text": "Aucune donnée toxicologique propre à Adamax n’a été publiée." },
+      { "text": "Son profil de tolérance et ses risques chez l’humain sont inconnus." },
+      { "text": "L’identité chimique et la pureté des produits vendus sous ce nom doivent être vérifiées par des analyses indépendantes." },
+      { "text": "Aucune donnée sur la grossesse, l’allaitement ou l’usage chez l’enfant." },
+      { "text": "Produit destiné à la recherche en laboratoire uniquement. Il n’est pas destiné à un usage humain ou vétérinaire et ne remplace ni traitement ni avis médical." }
+    ],
+    "references": [
+      { "label": "Adamax : fiche de référence (Wikipédia, en anglais)", "href": "https://en.wikipedia.org/wiki/Adamax" },
+      { "label": "Semax : fiche de référence (Wikipédia, en anglais)", "href": "https://en.wikipedia.org/wiki/Semax" },
+      { "label": "Analogue nootrope de l’ACTH 4-10, Semax : 15 ans de conception et d’étude (PubMed)", "href": "https://pubmed.ncbi.nlm.nih.gov/9173745/" },
+      { "label": "Expression des gènes de neurotrophines dans le cerveau du rat sous Semax (PubMed)", "href": "https://pubmed.ncbi.nlm.nih.gov/17353092/" }
+    ],
+    "timeline": [],
+    "synergies": [
+      { "title": "Semax", "text": "Relation structurelle revendiquée entre Adamax et Semax. Aucune étude comparative n’établit une synergie ou un bénéfice de l’association." },
+      { "title": "Peptides neuroactifs", "text": "Aucune association impliquant spécifiquement Adamax n’est documentée dans la littérature scientifique." }
+    ],
+    "stacks": [],
+    "sideEffects": [
+      { "text": "Les effets indésirables propres à Adamax ne sont pas établis." },
+      { "text": "Les risques neurologiques, cardiovasculaires et systémiques n’ont pas été évalués." },
+      { "text": "Les réactions allergiques ou d’hypersensibilité ne peuvent pas être exclues." },
+      { "text": "L’absence de données cliniques ne signifie pas que le composé est dépourvu d’effets indésirables." }
+    ],
+    "extraSections": []
+  },
+  "en": {
+    "subtitle": "Synthetic Semax analogue (research compound)",
+    "short": "A synthetic peptide presented as a modified version of Semax. Its structure is described in only a few sources and no published study covers it.",
+    "description": "Adamax is a research compound sold as a modified derivative of Semax, itself an analogue of the ACTH(4-10) fragment. No experimental, clinical or toxicological data specific to Adamax have been published: it is a product intended exclusively for laboratory research, not approved as a medicine.",
+    "intro": "Adamax is offered on the research-peptide market as a modified variant of Semax. Semax is a synthetic heptapeptide (Met-Glu-His-Phe-Pro-Gly-Pro) derived from the ACTH(4-10) fragment of adrenocorticotropic hormone, described in the scientific literature since the early 1990s and studied mainly in Russia. For Adamax, available sources are limited to reference entries and commercial descriptions: one encyclopaedic source describes it as Ac-MEHFPGPAG-NH₂, with an adamantane-type motif, but no independent characterisation or pharmacological study has been published. Results obtained with Semax therefore cannot be carried over to Adamax. For laboratory research use only.",
+    "purityNote": "A high HPLC purity means that most of the measured signal comes from the target compound rather than from fragments or impurities. On its own it does not confirm the identity of the compound and does not give the amount of peptide in the vial, because the powder also weighs the counter-ions left by synthesis (acetate or TFA) and some residual water. For a compound as poorly documented as Adamax, it is especially useful to check identity (mass spectrometry) and net peptide content on the lot’s certificate of analysis.",
+    "facts": [
+      { "label": "Nature", "value": "Synthetic peptide", "note": "Presented as a modified Semax analogue" },
+      { "label": "Described sequence", "value": "Ac-MEHFPGPAG-NH₂", "note": "From an encyclopaedic source, not independently confirmed" },
+      { "label": "Published studies", "value": "None on Adamax", "note": "Existing data concern Semax" },
+      { "label": "Human data", "value": "None", "note": "Neither efficacy nor safety documented" }
+    ],
+    "chemistry": [
+      { "label": "Described sequence", "value": "Ac-MEHFPGPAG-NH₂" },
+      { "label": "Described molecular formula", "value": "C50H69N11O11S" },
+      { "label": "Described molar mass", "value": "≈ 1032.2 g/mol" },
+      { "label": "Reference compound", "value": "Semax (MEHFPGP, C37H51N9O10S, ≈ 813.9 g/mol)" }
+    ],
+  "highlights": [
+  {
+    "title": "Interest in Neurological Research",
+    "text": "Adamax is marketed as a modified Semax analogue and has theoretical relevance to neurological research. However, its specific effects have not been established."
+  },
+  {
+    "title": "Cognitive Function Research",
+    "text": "Semax has been investigated for its potential effects on memory and certain cognitive functions, but these findings cannot be directly attributed to Adamax."
+  },
+  {
+    "title": "BDNF-Related Research",
+    "text": "Studies on Semax have explored its relationship with brain-derived neurotrophic factor (BDNF), which is involved in neuronal plasticity. Similar activity has not been demonstrated for Adamax."
+  },
+  {
+    "title": "Neurobiological Properties Yet to Be Studied",
+    "text": "Adamax's specific structure and biological properties require direct investigation before its potential activity can be characterized."
+  },
+  {
+    "title": "Unconfirmed Molecular Stability",
+    "text": "The proposed chemical modification of Adamax could influence its stability, but no published data currently confirm this effect."
+  },
+  {
+    "title": "Biological Potential Yet to Be Characterized",
+    "text": "Adamax's mechanisms of action, pharmacokinetics, and potential biological effects remain to be determined through dedicated experimental studies."
+  }
+],
+    "mechanism": [
+      { "text": "No mechanism of action specific to Adamax has been established experimentally." },
+      { "text": "For Semax, animal work describes increased expression of neurotrophins (BDNF, TrkB) and modulation of serotonergic and dopaminergic systems; these data cannot be extrapolated directly to Adamax." },
+      { "text": "The chemical modifications described for Adamax could change its stability, distribution and activity: their effect has not been studied." },
+      { "text": "Interactions with receptors and signalling pathways remain to be studied." }
+    ],
+    "history": [
+      { "title": "Semax described in the literature", "text": "Semax, a synthetic peptide derived from the ACTH(4-10) fragment, appears in the scientific literature, mostly from work carried out in Russia." },
+      { "title": "Semax in Russia", "text": "Semax is placed on the Russian list of vital and essential drugs; it is not approved in the United States or in most other countries." },
+      { "title": "Adamax appears", "text": "Adamax appears in the research-peptide offer as a modified Semax analogue, with no dedicated scientific publication or independent characterisation." },
+      { "title": "Regulatory reports", "text": "According to an encyclopaedic source, the compound was identified as a synthetic substance in border seizures, and a June 2025 New Zealand submission suggests classifying it as a prescription medicine." }
+    ],
+    "handling": [
+      { "text": "Handle only in a suitable laboratory environment, with gloves and clean equipment." },
+      { "text": "Wear appropriate personal protective equipment for any handling." },
+      { "text": "Avoid inhaling the powder, contact with skin and eyes, and any cross-contamination." },
+      { "text": "Check the identity of the compound, the lot number and the certificate of analysis before any research use." }
+    ],
+    "storage": [
+      { "label": "Temperature", "text": "Follow the manufacturer’s stated conditions. No storage temperature specific to Adamax is sufficiently documented." },
+      { "label": "Light", "text": "Keep in the original packaging, away from direct light." },
+      { "label": "Moisture", "text": "Protect from moisture and keep the vial tightly closed." },
+      { "label": "Stability", "text": "Long-term stability and shelf life of Adamax are not established by published data." }
+    ],
+    "safety": [
+      { "text": "No toxicological data specific to Adamax have been published." },
+      { "text": "Its tolerance profile and risks in humans are unknown." },
+      { "text": "The chemical identity and purity of products sold under this name should be verified by independent analysis." },
+      { "text": "No data on pregnancy, breastfeeding or use in children." },
+      { "text": "For laboratory research use only. Not intended for human or veterinary use and not a substitute for treatment or medical advice." }
+    ],
+    "references": [
+      { "label": "Adamax: reference entry (Wikipedia)" },
+      { "label": "Semax: reference entry (Wikipedia)" },
+      { "label": "A nootropic ACTH 4-10 analogue, Semax: 15 years of design and study (PubMed)" },
+      { "label": "Neurotrophin gene expression in rat brain under Semax (PubMed)" }
+    ],
+    "timeline": [],
+    "synergies": [
+      { "title": "Semax", "text": "Claimed structural relationship between Adamax and Semax. No comparative study establishes a synergy or a benefit of the combination." },
+      { "title": "Neuroactive peptides", "text": "No combination specifically involving Adamax is documented in the scientific literature." }
+    ],
+    "stacks": [],
+    "sideEffects": [
+      { "text": "Adverse effects specific to Adamax are not established." },
+      { "text": "Neurological, cardiovascular and systemic risks have not been assessed." },
+      { "text": "Allergic or hypersensitivity reactions cannot be ruled out." },
+      { "text": "The absence of clinical data does not mean the compound is free of adverse effects." }
+    ],
+    "extraSections": []
+  }
+}

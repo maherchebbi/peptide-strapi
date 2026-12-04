@@ -1,0 +1,662 @@
+{
+  "id": 43,
+  "documentId": "eri89sz0ek6i4kue2t8k0s7d",
+  "slug": "cjc-1295-ipamorelin-blend",
+  "name": "CJC-1295 / Ipamorelin Blend",
+  "description": "Mélange 1:1 de CJC-1295 sans DAC (Mod GRF 1-29, analogue de la GHRH) et d’ipamorelin (mimétique de la ghréline). Les deux composés sont étudiés séparément ; leur association n’est documentée par aucun essai clinique à notre connaissance. Composés de recherche, non approuvés comme médicaments.",
+  "short": "Flacon associant à parts égales le CJC-1295 sans DAC et l’ipamorelin, deux peptides qui ciblent des récepteurs différents de l’hypophyse et sont étudiés pour la sécrétion de GH.",
+  "price": 65,
+  "featured": false,
+  "subtitle": "Mélange analogue de la GHRH et mimétique de la ghréline (CJC-1295 sans DAC + ipamorelin)",
+  "status": null,
+  "intro": "Ce mélange regroupe deux molécules aux mécanismes distincts. Le CJC-1295 sans DAC, aussi appelé Mod GRF (1-29), est un analogue de 29 acides aminés de la GHRH, l’hormone qui commande la libération d’hormone de croissance (GH) par l’hypophyse. L’ipamorelin est un pentapeptide qui agit sur le récepteur de la ghréline, décrit dès 1998 comme un sécrétagogue de GH sélectif dans des modèles animaux. Comme ils se fixent sur des récepteurs différents, les chercheurs les associent pour observer l’effet combiné de ces deux voies. Les données chez l’humain restent limitées : la version à action prolongée du CJC-1295 (avec DAC) a vu son développement interrompu après une phase II, et l’ipamorelin n’a pas montré de bénéfice significatif sur le critère principal d’un essai de phase 2 dans l’iléus postopératoire. Chaque flacon de 20 mg contient les deux peptides au ratio 1:1, soit environ 10 mg de chacun. Réservé à la recherche en laboratoire.",
+  "purityNote": "Une pureté HPLC élevée indique que l’essentiel du signal mesuré correspond aux peptides visés, et non à des fragments ou à des impuretés. Ce n’est pas la quantité de peptide contenue dans le flacon : la poudre pèse aussi les contre-ions issus de la synthèse (acétate ou TFA) et un peu d’eau résiduelle, si bien que les « 10 mg de chaque » sont une valeur nominale. Pour un mélange, la pureté et la teneur nette doivent être précisées pour chaque composant sur le certificat d’analyse du lot.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Composition",
+          "value": "CJC-1295 without DAC + ipamorelin (1:1)",
+          "note": "About 10 mg of each in a 20 mg vial"
+        },
+        {
+          "label": "CJC-1295 without DAC",
+          "value": "29 amino acids",
+          "note": "Amidated GHRH(1-29) analogue, also called Mod GRF (1-29)"
+        },
+        {
+          "label": "Ipamorelin",
+          "value": "Pentapeptide",
+          "note": "Ghrelin receptor agonist"
+        },
+        {
+          "label": "Human data",
+          "value": "Limited",
+          "note": "No trial on the combination; isolated studies on each compound"
+        }
+      ],
+      "intro": "This blend brings together two molecules with distinct mechanisms. CJC-1295 without DAC, also called Mod GRF (1-29), is a 29-amino-acid analogue of GHRH, the hormone that commands the release of growth hormone (GH) by the pituitary gland. Ipamorelin is a pentapeptide acting on the ghrelin receptor, described as early as 1998 as a selective GH secretagogue in animal models. Because they bind to different receptors, researchers combine them to observe the joint effect of the two pathways. Human data remain limited: the long-acting version of CJC-1295 (with DAC) had its development stopped after phase II, and ipamorelin showed no significant benefit on the primary endpoint of a phase 2 trial in postoperative ileus. Each 20 mg vial contains the two peptides at a 1:1 ratio, i.e. about 10 mg of each. For laboratory research use only.",
+      "dosage": {
+        "notes": [],
+        "timing": "On an empty stomach, before bed (and/or around the time of your workout), 1 to 2 times a day",
+        "halfLife": "This varies depending on the components: CJC-1295 without DAC (Mod GRF 1-29) has a short half-life (~30 mins), whilst Ipamorelin has a half-life of approximately 2 hours; together, they produce a brief GH peak that mirrors the physiological pulsatile pattern.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "20 mg vial + 3 ml water BAC = 6.67 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- 2 ml of BAC → 10 mg/ml of blend (i.e. 5 mg/ml of each peptide) → 50 mcg of each per unit.\n- 3 ml of BAC → 6.67 mg/ml of blend (i.e. ~3.33 mg/ml of each peptide) → ~33 mcg of each per unit, larger injection volume.\n- Example: 200 mcg of each peptide = 4 units at 2 ml of BAC, or 6 units at 3 ml.\n- Inject on an empty stomach, preferably before bedtime, to maximise the nocturnal GH peak.",
+            "title": "Recommended dilution (20 mg vial, 1:1, U-100 syringe)"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "No clinical safety data have been published for the combination; results obtained on each compound do not automatically carry over to the blend."
+        },
+        {
+          "text": "Theoretical caution linked to the GH / IGF-1 axis: its effect has not been assessed in the presence of a tumour or a history of cancer sensitive to these hormones."
+        },
+        {
+          "text": "Theoretical caution on blood glucose in diabetes or insulin resistance, since GH can influence glucose metabolism."
+        },
+        {
+          "text": "No data on pregnancy, breastfeeding or use in children."
+        },
+        {
+          "text": "Substances on the WADA S2 list: prohibited at all times for athletes subject to anti-doping rules."
+        },
+        {
+          "text": "For laboratory research use only. Not intended for human or veterinary use and not a substitute for treatment or medical advice."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "title": "Ipamorelin described as selective",
+          "text": "A publication in the European Journal of Endocrinology presents ipamorelin as the first selective GH secretagogue, in animal models."
+        },
+        {
+          "title": "CJC-1295 with DAC in healthy adults",
+          "text": "A phase 1/2 trial of the DAC version reports a prolonged rise in GH and IGF-1 in healthy adults after a single dose."
+        },
+        {
+          "title": "Phase 2 trial of ipamorelin",
+          "text": "In postoperative ileus after bowel resection, ipamorelin shows no statistically significant benefit on the primary endpoint (time to first tolerated meal)."
+        },
+        {
+          "title": "FDA Category 2",
+          "text": "According to published regulatory trackers, CJC-1295 and ipamorelin are placed in Category 2 of bulk substances (section 503A) and are not authorised for compounding in the United States."
+        },
+        {
+          "title": "Outside the April removal",
+          "text": "These two substances were not among the twelve peptides removed from Category 2 in April 2026. None is approved as a medicine."
+        }
+      ],
+      "storage": [
+        {
+          "label": "Freeze-dried powder",
+          "text": "Keep closed, away from light and moisture: in the freezer (−20 °C) for the long term, in the fridge (2–8 °C) for short periods."
+        },
+        {
+          "label": "After reconstitution",
+          "text": "Keep in the fridge (2–8 °C), away from light, and use within a few weeks at most; GHRH-type peptides are more fragile in solution."
+        },
+        {
+          "label": "Avoid",
+          "text": "Repeated freezing and thawing of the solution, heat, vigorous shaking, direct light."
+        }
+      ],
+      "handling": [
+        {
+          "text": "Handle the freeze-dried powder in a clean environment, with gloves and sterile equipment."
+        },
+        {
+          "text": "Reconstitute with the solvent specified by the laboratory protocol, gently swirling the vial without shaking it."
+        },
+        {
+          "text": "Divide the solution into aliquots to avoid repeated withdrawals from the same vial."
+        },
+        {
+          "text": "Label each preparation: date, concentration, lot number."
+        },
+        {
+          "text": "Discard any solution that is cloudy, coloured or contains particles."
+        },
+        {
+          "text": "Check the lot’s certificate of analysis and follow standard laboratory safety rules."
+        }
+      ],
+      "subtitle": "GHRH analogue + ghrelin mimetic blend (CJC-1295 without DAC + ipamorelin)",
+      "timeline": [],
+      "chemistry": [
+        {
+          "label": "CJC-1295 without DAC: sequence",
+          "value": "YADAIFTQSYRKVLAQLSARKLLQDILSR-NH₂ (D-Ala at position 2)"
+        },
+        {
+          "label": "CJC-1295 without DAC: formula",
+          "value": "C152H252N44O42"
+        },
+        {
+          "label": "CJC-1295 without DAC: mass",
+          "value": "≈ 3367.9 g/mol"
+        },
+        {
+          "label": "Ipamorelin: sequence",
+          "value": "Aib-His-D-2-Nal-D-Phe-Lys-NH₂"
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "CJC-1295 without DAC: binds the GHRH receptor on the pituitary gland and stimulates the release of growth hormone."
+        },
+        {
+          "text": "Ipamorelin: acts on the growth hormone secretagogue receptor (the ghrelin receptor), a pathway distinct from that of GHRH."
+        },
+        {
+          "text": "Combination: in general, the literature describes that stimulating both pathways together produces a greater GH response than either pathway alone; this is not demonstrated for this exact pair in our sources."
+        },
+        {
+          "text": "IGF-1: a secondary rise in IGF-1 is reported with the DAC version of CJC-1295; it is not documented in the same way for the DAC-free form."
+        },
+        {
+          "text": "These mechanisms come from preclinical studies and older trials; they are not confirmed for the blend."
+        }
+      ],
+      "synergies": [
+        {
+          "title": "BPC-157",
+          "text": "A peptide studied for tissue repair in animals. No clinical data establish a benefit of combining it with this blend. View product details & add to basket →"
+        },
+        {
+          "title": "TB-500",
+          "text": "A thymosin beta-4 fragment linked to cell migration. No controlled study of its combination with this blend is known to our sources. View the details & add →"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Growth Hormone Secretion Stimulation",
+          "text": "CJC-1295 and ipamorelin act through distinct pathways involved in regulating growth hormone secretion."
+        },
+        {
+          "title": "Activity Through Two Hormonal Pathways",
+          "text": "CJC-1295 targets GHRH receptors, while ipamorelin acts on ghrelin-related receptors, with both systems contributing to growth hormone release."
+        },
+        {
+          "title": "Research on the GH-IGF-1 Axis",
+          "text": "The DAC-modified form of CJC-1295 increased circulating GH and IGF-1 levels in human studies."
+        },
+        {
+          "title": "Ipamorelin and GH Release Research",
+          "text": "Human pharmacological research has observed growth hormone release following ipamorelin administration, without establishing lasting physical benefits."
+        },
+        {
+          "title": "Interest in Endocrine Research",
+          "text": "The combination of two hormonal stimulation mechanisms is of interest for studying the regulation of the growth hormone axis."
+        },
+        {
+          "title": "Combination Effects Not Established",
+          "text": "Available data mainly concern each peptide separately. Benefits of their combination for muscle mass, body composition, or recovery have not been confirmed in clinical trials."
+        }
+      ],
+      "description": "A 1:1 blend of CJC-1295 without DAC (Mod GRF 1-29, a GHRH analogue) and ipamorelin (a ghrelin mimetic). Both compounds are studied separately; to our knowledge no clinical trial documents their combination. Research compounds, not approved as medicines.",
+      "sideEffects": [
+        {
+          "text": "No clinical safety data in humans for the combination: tolerance, long-term effects and interactions remain unknown."
+        },
+        {
+          "text": "Effects mentioned outside scientific settings (water retention, drowsiness, hot flushes, tingling, local discomfort) come from anecdotal reports, not controlled trials."
+        },
+        {
+          "text": "Development of the DAC version of CJC-1295 was stopped after the death of a trial participant, judged unrelated by the physician; no safety conclusion follows in either direction."
+        }
+      ],
+      "extraSections": [
+        {
+          "title": "Why combine a GHRH analogue and a ghrelin mimetic?",
+          "text": "The two peptides stimulate GH release through two different pathways. Studying them together rests on mechanistic reasoning.\n- CJC-1295 without DAC: acts via the GHRH receptor.\n- Ipamorelin: acts via the ghrelin receptor.\n- Framework: no clinical trial validates the combination; the data concern each compound separately."
+        },
+        {
+          "title": "What is known, and what is not",
+          "text": "- Known: the sequence and mass of CJC-1295 without DAC; the target of each peptide.\n- Known: development of the DAC version of CJC-1295 was stopped after a phase II; ipamorelin did not reach its primary endpoint in a phase 2 trial.\n- Unknown: efficacy in humans, clinical safety, long-term effects, interactions.\n- Unknown: the real value of the combination compared with each peptide alone.\n- Worth remembering: none of these substances is approved as a medicine."
+        }
+      ],
+      "short": "A vial combining CJC-1295 without DAC and ipamorelin in equal parts, two peptides that target different pituitary receptors and are studied for GH secretion.",
+      "purityNote": "A high HPLC purity means that most of the measured signal comes from the target peptides rather than from fragments or impurities. It is not the amount of peptide in the vial: the powder also weighs the counter-ions left by synthesis (acetate or TFA) and some residual water, so “10 mg of each” is a nominal value. For a blend, purity and net content should be stated for each component on the lot’s certificate of analysis.",
+      "references": [
+        {
+          "label": "CJC-1295: reference entry (Wikipedia)"
+        },
+        {
+          "label": "CJC-1295 without DAC: research product sheet (Cayman Chemical)"
+        },
+        {
+          "label": "Ipamorelin, the first selective growth hormone secretagogue (Eur J Endocrinol, 1998)"
+        },
+        {
+          "label": "Phase 2 trial of ipamorelin in postoperative ileus (Int J Colorectal Dis, 2014)"
+        },
+        {
+          "label": "FDA — 503A bulk substances"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:21.306Z",
+  "updatedAt": "2026-11-24T20:07:57.163Z",
+  "publishedAt": "2026-11-24T20:07:56.788Z",
+  "image": {
+    "id": 87,
+    "documentId": "dh4b76u5gbr054bgrch3hz2x",
+    "name": "852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "large_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "large_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 1763.02,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1763024
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "small_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "small_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 503.16,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 503163
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "medium_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "medium_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 1054.5,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1054501
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+        "hash": "thumbnail_852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+        "mime": "image/png",
+        "name": "thumbnail_852A90B1-99FD-4228-942A-A112B7FB26F7.png",
+        "path": null,
+        "size": 60.38,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60376
+      }
+    },
+    "hash": "852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 619.27,
+    "url": "/uploads/852_A90_B1_99_FD_4228_942_A_A112_B7_FB_26_F7_29b8fe1d9f.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:24:04.464Z",
+    "updatedAt": "2026-11-16T22:24:04.464Z",
+    "publishedAt": "2026-11-16T22:24:04.465Z"
+  },
+  "variants": [],
+  "facts": [
+    {
+      "label": "Composition",
+      "value": "CJC-1295 sans DAC + ipamorelin (1:1)",
+      "note": "Environ 10 mg de chacun dans un flacon de 20 mg"
+    },
+    {
+      "label": "CJC-1295 sans DAC",
+      "value": "29 acides aminés",
+      "note": "Analogue amidé de la GHRH(1-29), aussi appelé Mod GRF (1-29)"
+    },
+    {
+      "label": "Ipamorelin",
+      "value": "Pentapeptide",
+      "note": "Agoniste du récepteur de la ghréline"
+    },
+    {
+      "label": "Données chez l’humain",
+      "value": "Limitées",
+      "note": "Aucun essai sur l’association ; études isolées sur chaque composé"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "CJC-1295 sans DAC : séquence",
+      "value": "YADAIFTQSYRKVLAQLSARKLLQDILSR-NH₂ (D-Ala en position 2)"
+    },
+    {
+      "label": "CJC-1295 sans DAC : formule",
+      "value": "C152H252N44O42"
+    },
+    {
+      "label": "CJC-1295 sans DAC : masse",
+      "value": "≈ 3367,9 g/mol"
+    },
+    {
+      "label": "Ipamorelin : séquence",
+      "value": "Aib-His-D-2-Nal-D-Phe-Lys-NH₂"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Stimulation de la sécrétion de GH",
+      "text": "Le CJC-1295 et l’ipamoréline agissent sur des voies distinctes impliquées dans la régulation de la sécrétion de l’hormone de croissance."
+    },
+    {
+      "title": "Action sur deux voies hormonales",
+      "text": "Le CJC-1295 cible les récepteurs de la GHRH, tandis que l’ipamoréline agit sur les récepteurs associés à la ghréline, deux systèmes participant à la libération de GH."
+    },
+    {
+      "title": "Recherche sur l’axe GH-IGF-1",
+      "text": "La forme du CJC-1295 étudiée avec DAC a entraîné une augmentation des concentrations circulantes de GH et d’IGF-1 dans des études humaines."
+    },
+    {
+      "title": "Libération de GH étudiée avec l’ipamoréline",
+      "text": "Des travaux pharmacologiques chez l’humain ont observé une libération de l’hormone de croissance après administration d’ipamoréline, sans démontrer pour autant des bénéfices physiques durables."
+    },
+    {
+      "title": "Intérêt pour la recherche endocrinienne",
+      "text": "L’association de deux mécanismes de stimulation hormonale constitue un sujet d’intérêt pour l’étude de la régulation de l’axe de l’hormone de croissance."
+    },
+    {
+      "title": "Effets de la combinaison non établis",
+      "text": "Les données disponibles concernent principalement chaque peptide séparément. Les bénéfices de leur association sur la masse musculaire, la composition corporelle ou la récupération ne sont pas confirmés par des essais cliniques."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "CJC-1295 sans DAC : se lie au récepteur de la GHRH sur l’hypophyse et stimule la libération d’hormone de croissance."
+    },
+    {
+      "text": "Ipamorelin : agit sur le récepteur sécrétagogue de la GH (récepteur de la ghréline), une voie distincte de celle de la GHRH."
+    },
+    {
+      "text": "Association : de façon générale, la littérature décrit qu’une stimulation conjointe des deux voies produit une réponse de GH supérieure à celle de chaque voie isolée ; ce n’est pas démontré pour cette paire précise dans nos sources."
+    },
+    {
+      "text": "IGF-1 : une hausse secondaire de l’IGF-1 est rapportée avec la version avec DAC du CJC-1295 ; elle n’est pas documentée de la même façon pour la forme sans DAC."
+    },
+    {
+      "text": "Ces mécanismes proviennent d’études précliniques et d’essais anciens ; ils ne sont pas confirmés pour le mélange."
+    }
+  ],
+  "history": [
+    {
+      "year": "1998",
+      "title": "Ipamorelin décrit comme sélectif",
+      "text": "Une publication de l’European Journal of Endocrinology présente l’ipamorelin comme le premier sécrétagogue de GH sélectif, dans des modèles animaux."
+    },
+    {
+      "year": "2006",
+      "title": "CJC-1295 avec DAC chez l’adulte sain",
+      "text": "Un essai de phase 1/2 sur la version avec DAC rapporte une hausse prolongée de la GH et de l’IGF-1 chez des adultes sains après dose unique."
+    },
+    {
+      "year": "2014",
+      "title": "Essai de phase 2 de l’ipamorelin",
+      "text": "Dans l’iléus postopératoire après résection intestinale, l’ipamorelin ne montre pas de bénéfice statistiquement significatif sur le critère principal (délai avant le premier repas toléré)."
+    },
+    {
+      "year": "2023",
+      "title": "Catégorie 2 de la FDA",
+      "text": "Selon des suivis réglementaires publiés, le CJC-1295 et l’ipamorelin sont classés en catégorie 2 des substances en vrac (section 503A) et ne sont pas autorisés pour la préparation magistrale aux États-Unis."
+    },
+    {
+      "year": "2026",
+      "title": "Hors du retrait d’avril",
+      "text": "Ces deux substances n’ont pas fait partie des douze peptides retirés de la catégorie 2 en avril 2026. Aucune n’est approuvée comme médicament."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Manipuler la poudre lyophilisée dans un environnement propre, avec des gants et du matériel stérile."
+    },
+    {
+      "text": "Reconstituer avec le solvant prévu par le protocole du laboratoire, en faisant tourner doucement le flacon sans le secouer."
+    },
+    {
+      "text": "Répartir la solution en aliquotes afin d’éviter les prélèvements répétés dans un même flacon."
+    },
+    {
+      "text": "Étiqueter chaque préparation : date, concentration, numéro de lot."
+    },
+    {
+      "text": "Écarter toute solution trouble, colorée ou contenant des particules."
+    },
+    {
+      "text": "Consulter le certificat d’analyse du lot et appliquer les règles de sécurité habituelles du laboratoire."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Poudre lyophilisée",
+      "text": "Conserver fermée, à l’abri de la lumière et de l’humidité : au congélateur (−20 °C) pour le long terme, au réfrigérateur (2–8 °C) pour de courtes périodes."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "Garder au réfrigérateur (2–8 °C), à l’abri de la lumière, et utiliser sous quelques semaines au maximum ; les peptides de type GHRH sont plus fragiles en solution."
+    },
+    {
+      "label": "À éviter",
+      "text": "Congélations et décongélations répétées de la solution, chaleur, agitation vigoureuse, lumière directe."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Aucune donnée de sécurité clinique n’a été publiée pour l’association ; les résultats obtenus sur chaque composé ne se transposent pas automatiquement au mélange."
+    },
+    {
+      "text": "Prudence théorique liée à l’axe GH / IGF-1 : son effet n’a pas été évalué en présence d’une tumeur ou d’un antécédent de cancer sensible à ces hormones."
+    },
+    {
+      "text": "Prudence théorique sur la glycémie en cas de diabète ou d’insulinorésistance, la GH pouvant influencer le métabolisme du glucose."
+    },
+    {
+      "text": "Aucune donnée sur la grossesse, l’allaitement ou l’usage chez l’enfant."
+    },
+    {
+      "text": "Substances inscrites à la liste S2 de l’AMA : interdites à tout moment aux sportifs soumis aux règles antidopage."
+    },
+    {
+      "text": "Produit destiné à la recherche en laboratoire uniquement. Il n’est pas destiné à un usage humain ou vétérinaire et ne remplace ni traitement ni avis médical."
+    }
+  ],
+  "references": [
+    {
+      "label": "CJC-1295 : fiche de référence (Wikipédia, en anglais)",
+      "href": "https://en.wikipedia.org/wiki/CJC-1295"
+    },
+    {
+      "label": "CJC-1295 sans DAC : fiche produit de recherche (Cayman Chemical)",
+      "href": "https://www.caymanchem.com/product/32704"
+    },
+    {
+      "label": "Ipamorelin, le premier sécrétagogue de GH sélectif (Eur J Endocrinol, 1998)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/9849822/"
+    },
+    {
+      "label": "Essai de phase 2 de l’ipamorelin dans l’iléus postopératoire (Int J Colorectal Dis, 2014)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/25331030/"
+    },
+    {
+      "label": "FDA — substances en vrac 503A",
+      "href": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act"
+    }
+  ],
+  "timeline": [],
+  "synergies": [
+    {
+      "title": "BPC-157",
+      "text": "Peptide étudié pour la réparation des tissus, chez l’animal. Aucune donnée clinique n’établit un bénéfice de son association avec ce mélange. Voir la fiche & ajouter →"
+    },
+    {
+      "title": "TB-500",
+      "text": "Fragment de thymosine bêta-4 associé à la migration cellulaire. Aucune étude contrôlée de son association avec ce mélange n’est connue de nos sources. Voir la fiche & ajouter →"
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "text": "Aucune donnée clinique de sécurité chez l’humain pour l’association : tolérance, effets à long terme et interactions restent inconnus."
+    },
+    {
+      "text": "Les effets mentionnés hors cadre scientifique (rétention d’eau, somnolence, bouffées de chaleur, picotements, gêne locale) proviennent de témoignages, pas d’essais contrôlés."
+    },
+    {
+      "text": "Le développement de la version avec DAC du CJC-1295 a été interrompu après le décès d’un participant à un essai, jugé sans lien par le médecin ; aucune conclusion de sécurité n’en découle dans un sens ni dans l’autre."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Pourquoi associer un analogue de la GHRH et un mimétique de la ghréline ?",
+      "level": 2,
+      "position": 1,
+      "text": "Les deux peptides stimulent la libération de GH par deux voies différentes. Les étudier ensemble repose sur un raisonnement mécanistique.\n- CJC-1295 sans DAC : agit via le récepteur de la GHRH.\n- Ipamorelin : agit via le récepteur de la ghréline.\n- Cadre : aucun essai clinique ne valide l’association ; les données portent sur chaque composé séparément."
+    },
+    {
+      "title": "Ce que l’on sait, et ce que l’on ignore",
+      "level": 2,
+      "position": 2,
+      "text": "- Connu : la séquence et la masse du CJC-1295 sans DAC ; la cible de chaque peptide.\n- Connu : le développement de la version avec DAC du CJC-1295 a été interrompu après une phase II ; l’ipamorelin n’a pas atteint son critère principal dans un essai de phase 2.\n- Inconnu : l’efficacité chez l’humain, la sécurité clinique, les effets à long terme, les interactions.\n- Inconnu : l’intérêt réel de l’association par rapport à chaque peptide seul.\n- À retenir : aucune de ces substances n’est approuvée comme médicament."
+    }
+  ],
+  "sourceInfo": {
+    "id": 13,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cjc1295-ipamorelin",
+    "sourceSlug": "cjc1295-ipamorelin",
+    "sourceSku": "CP20",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Croissance & Performance",
+    "editorialCategory": "Récupération & Composition",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 13,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "À jeun, avant le coucher (et/ou autour de l'entraînement), 1 à 2 fois par jour",
+    "halfLife": "Variable selon les composants : le CJC-1295 sans DAC (Mod GRF 1-29) a une demi-vie courte (~30 min), l'Ipamorelin d'environ 2 h ; l'ensemble produit un pic de GH bref respectant la pulsatilité physiologique.",
+    "applicationText": null,
+    "sourceContent": "4\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n200 mcg\nUsage courant\nDosage le plus utilisé\n200–400 mcg\nÉlevé\nUtilisateurs expérimentés\n600 mcg\nCycle 12 sem. + 4 pause\nTiming À jeun, avant le coucher (et/ou autour de l'entraînement), 1 à 2 fois par jour\nDemi-vie Variable selon les composants : le CJC-1295 sans DAC (Mod GRF 1-29) a une demi-vie courte (~30 min), l'Ipamorelin d'environ 2 h ; l'ensemble produit un pic de GH bref respectant la pulsatilité physiologique.\nReconstitution\n20 mg\nfiole\n+\n3 ml\neau BAC\n=\n6.67\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/cjc1295-ipamorelin#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 37,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "200 mcg",
+        "valueMin": 200,
+        "valueMax": 200,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 38,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "200–400 mcg",
+        "valueMin": 200,
+        "valueMax": 400,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 39,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "600 mcg",
+        "valueMin": 600,
+        "valueMax": 600,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 7,
+      "vialAmountText": "20 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "3 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "6.67 mg/ml",
+      "resultValue": 6.67,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=cjc1295-ipamorelin",
+      "originalText": "20 mg fiole + 3 ml eau BAC = 6.67 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 26,
+        "title": "Dilution recommandée (fiole 20 mg 1:1, seringue U-100)",
+        "text": "- 2 ml de BAC → 10 mg/ml de blend (soit 5 mg/ml de chaque peptide) → 50 mcg de chaque par unité.\n- 3 ml de BAC → 6,67 mg/ml de blend (soit ~3,33 mg/ml de chaque peptide) → ~33 mcg de chaque par unité, volume d'injection plus grand.\n- Exemple : 200 mcg de chaque peptide = 4 unités à 2 ml de BAC, ou 6 unités à 3 ml.\n- Injecter à jeun, de préférence avant le coucher, pour maximiser le pic de GH nocturne."
+      }
+    ],
+    "extraStats": []
+  }
+}

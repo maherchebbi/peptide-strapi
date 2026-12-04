@@ -1,0 +1,539 @@
+{
+  "id": 79,
+  "documentId": "smvlhnqfb42q3x3qqk75rfft",
+  "slug": "ahk-cu",
+  "name": "AHK-Cu",
+  "description": "L’AHK-Cu associe le tripeptide Ala-His-Lys à un ion cuivre. Il est surtout cité dans des travaux in vitro et ex vivo sur le follicule pileux humain ; les données chez l’humain sont quasi inexistantes. Composé de recherche, non approuvé comme médicament.",
+  "short": "Complexe d’un tripeptide (alanine, histidine, lysine) et d’un ion cuivre, étudié en laboratoire sur les cellules de la papille dermique et les follicules pileux.",
+  "price": 54.99,
+  "featured": false,
+  "subtitle": "Complexe tripeptide-cuivre Ala-His-Lys (AHK-Cu)",
+  "status": null,
+  "intro": "L’AHK-Cu réunit un tripeptide (alanine, histidine, lysine) et un ion cuivre au sein d’un même complexe. Il est apparenté au GHK-Cu, plus ancien et plus étudié, dont le tripeptide ne diffère que par un acide aminé (glycine à la place de l’alanine). Le travail le plus cité est une étude de 2007 publiée dans Archives of Pharmacal Research : sur des follicules pileux humains maintenus ex vivo et sur des cellules de papille dermique en culture, l’AHK-Cu a allongé les follicules et augmenté la prolifération cellulaire. Ces résultats viennent de modèles de laboratoire ; l’efficacité et la sécurité chez l’humain ne sont pas établies. Réservé à la recherche en laboratoire.",
+  "purityNote": "Une pureté HPLC élevée indique que l’essentiel du signal mesuré correspond au composé visé, et non à des fragments ou à des impuretés. Ce n’est pas la quantité de composé contenue dans le flacon : la poudre pèse aussi les contre-ions issus de la synthèse (acétate ou TFA), un peu d’eau résiduelle et, pour un complexe, la part de cuivre. Pour calculer une concentration réelle après reconstitution, il faut donc se référer à la teneur nette indiquée sur le certificat d’analyse du lot.",
+  "translations": {
+    "en": {
+      "subtitle": "Ala-His-Lys copper tripeptide complex (AHK-Cu)",
+      "short": "A complex of a tripeptide (alanine, histidine, lysine) and a copper ion, studied in the laboratory on dermal papilla cells and hair follicles.",
+      "description": "AHK-Cu combines the Ala-His-Lys tripeptide with a copper ion. It is mostly cited in in vitro and ex vivo work on the human hair follicle; human data are almost non-existent. A research compound, not approved as a medicine.",
+      "intro": "AHK-Cu brings together a tripeptide (alanine, histidine, lysine) and a copper ion in a single complex. It is related to GHK-Cu, which is older and better studied, whose tripeptide differs by only one amino acid (glycine instead of alanine). The most cited work is a 2007 study published in Archives of Pharmacal Research: on human hair follicles kept ex vivo and on cultured dermal papilla cells, AHK-Cu lengthened the follicles and increased cell proliferation. These results come from laboratory models; efficacy and safety in humans are not established. For laboratory research use only.",
+      "purityNote": "A high HPLC purity means that most of the measured signal comes from the target compound rather than from fragments or impurities. It is not the amount of compound in the vial: the powder also weighs the counter-ions left by synthesis (acetate or TFA), some residual water and, for a complex, the copper share. To work out a real concentration after reconstitution, use the net content stated on the lot’s certificate of analysis.",
+      "facts": [
+        {
+          "label": "Nature",
+          "value": "Peptide-copper complex",
+          "note": "Ala-His-Lys tripeptide and a copper ion"
+        },
+        {
+          "label": "Models studied",
+          "value": "Cells and follicles ex vivo",
+          "note": "2007 study on human hair follicles"
+        },
+        {
+          "label": "Range tested",
+          "value": "10⁻¹² to 10⁻⁹ M",
+          "note": "Concentrations in the 2007 study"
+        },
+        {
+          "label": "Human data",
+          "value": "Almost non-existent",
+          "note": "No clinical study identified in our sources"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Tripeptide",
+          "value": "Ala-His-Lys (AHK)"
+        },
+        {
+          "label": "Composition",
+          "value": "Tripeptide + copper ion (peptide-copper complex)"
+        },
+        {
+          "label": "Related compound",
+          "value": "GHK-Cu (Gly-His-Lys + copper)"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Hair Follicle Elongation",
+          "text": "An experimental study observed increased elongation of human hair follicles exposed to AHK-Cu in an ex vivo culture model."
+        },
+        {
+          "title": "Hair Follicle Cell Activity",
+          "text": "AHK-Cu promoted the proliferation of dermal papilla cells, which contribute to the regulation of hair follicle development."
+        },
+        {
+          "title": "Research on Cell Survival",
+          "text": "Changes in markers associated with follicular cell survival were observed, providing a research direction for investigating apoptosis-related mechanisms."
+        },
+        {
+          "title": "Interest in Hair Biology",
+          "text": "Laboratory findings make AHK-Cu a molecule of interest for studying hair follicle growth and biological activity."
+        },
+        {
+          "title": "Activity on Dermal Cells",
+          "text": "Research on tripeptide-copper complexes explores their influence on fibroblast activity and certain factors involved in cellular processes."
+        },
+        {
+          "title": "Hair-Related Potential Yet to Be Confirmed",
+          "text": "Despite encouraging experimental findings, the effectiveness of AHK-Cu on human hair density, growth, or quality remains to be demonstrated."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Proliferation: in the reference study, AHK-Cu increases the proliferation of cultured human dermal papilla cells between 10⁻¹² and 10⁻⁹ M."
+        },
+        {
+          "text": "Cell survival: at 10⁻⁹ M, a higher Bcl-2/Bax ratio and lower cleaved caspase-3 and PARP are described, markers linked to apoptosis; the reduction in the number of apoptotic cells itself is not statistically significant."
+        },
+        {
+          "text": "Copper: a trace element involved in several enzymes; the exact share it takes in the activity of this complex is not established."
+        },
+        {
+          "text": "These mechanisms come from ex vivo and cell models; they are not confirmed in humans."
+        }
+      ],
+      "history": [
+        {
+          "title": "The related GHK tripeptide",
+          "text": "The GHK tripeptide, a neighbour of AHK, is described in human plasma by Loren Pickart’s team; it is the starting point of research on tripeptide-copper complexes."
+        },
+        {
+          "title": "Study on the human hair follicle",
+          "text": "Pyo and colleagues publish in Archives of Pharmacal Research a study on human follicles ex vivo and dermal papilla cells: follicle lengthening and increased cell proliferation."
+        },
+        {
+          "title": "Research compound",
+          "text": "AHK-Cu remains poorly documented and is not approved as a medicine; it is offered only for laboratory research."
+        }
+      ],
+      "handling": [
+        {
+          "text": "Handle the powder in a clean environment, with gloves and sterile equipment."
+        },
+        {
+          "text": "Let the vial return to room temperature before opening to limit condensation."
+        },
+        {
+          "text": "Divide the reconstituted solution into aliquots to avoid repeated withdrawals from the same vial."
+        },
+        {
+          "text": "Label each preparation: date, concentration, lot number."
+        },
+        {
+          "text": "A copper complex can colour the solution; refer to the lot’s certificate of analysis and discard any solution that is cloudy or contains particles."
+        }
+      ],
+      "storage": [
+        {
+          "label": "Freeze-dried powder",
+          "text": "Keep closed, away from light and moisture, as indicated by the manufacturer (cool; freezer for the long term)."
+        },
+        {
+          "label": "After reconstitution",
+          "text": "Keep in the fridge (2–8 °C), away from light, and use quickly; no storage time specific to AHK-Cu is documented."
+        },
+        {
+          "label": "Avoid",
+          "text": "Repeated freezing and thawing, heat, prolonged exposure to air and light."
+        }
+      ],
+      "safety": [
+        {
+          "text": "No clinical safety data have been published to our knowledge; laboratory results do not automatically carry over to humans."
+        },
+        {
+          "text": "The tolerance profile of a copper-containing complex (irritation, sensitisation) has not been specifically assessed."
+        },
+        {
+          "text": "No data on pregnancy, breastfeeding or use in children."
+        },
+        {
+          "text": "For laboratory research use only. Not intended for human or veterinary use and not a substitute for treatment or medical advice."
+        }
+      ],
+      "references": [
+        {
+          "label": "The effect of tripeptide-copper complex on human hair growth in vitro (Archives of Pharmacal Research, 2007)"
+        }
+      ],
+      "timeline": [],
+      "synergies": [
+        {
+          "title": "GHK-Cu",
+          "text": "A related peptide-copper complex, studied for skin and collagen biology. No comparative or combined study with AHK-Cu is known to our sources."
+        }
+      ],
+      "stacks": [],
+      "sideEffects": [
+        {
+          "text": "No adverse effect is documented, for lack of clinical studies: the absence of data does not mean the absence of effects."
+        },
+        {
+          "text": "The effects of skin contact or repeated exposure have not been assessed."
+        }
+      ],
+      "extraSections": [
+        {
+          "title": "Identity card",
+          "text": "AHK-Cu is a complex formed of a tripeptide and a copper ion.\n- Name: AHK-Cu (alanine-histidine-lysine-copper)\n- Tripeptide: Ala-His-Lys\n- Related compound: GHK-Cu\n- Form: freeze-dried powder\n- Use: laboratory research only"
+        },
+        {
+          "title": "What is known, and what is not",
+          "text": "- Known: a 2007 study describes lengthening of human hair follicles ex vivo and increased proliferation of dermal papilla cells.\n- Known: the effect on cell apoptosis seen in that study is not statistically significant.\n- Unknown: efficacy in humans, clinical safety, long-term effects, interactions.\n- Unknown: the specific contribution of copper to the complex’s activity.\n- Worth remembering: the data rest on very few publications, all from the laboratory."
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:26.769Z",
+  "updatedAt": "2026-11-24T19:46:49.710Z",
+  "publishedAt": "2026-11-24T19:46:49.515Z",
+  "image": {
+    "id": 97,
+    "documentId": "ypsj6f4jxjcsslfypj7de7w1",
+    "name": "152154C1-DD88-412F-92FB-63173B872FBF.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91.png",
+        "hash": "large_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91",
+        "mime": "image/png",
+        "name": "large_152154C1-DD88-412F-92FB-63173B872FBF.png",
+        "path": null,
+        "size": 1757.86,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1757855
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91.png",
+        "hash": "small_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91",
+        "mime": "image/png",
+        "name": "small_152154C1-DD88-412F-92FB-63173B872FBF.png",
+        "path": null,
+        "size": 499.52,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 499522
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91.png",
+        "hash": "medium_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91",
+        "mime": "image/png",
+        "name": "medium_152154C1-DD88-412F-92FB-63173B872FBF.png",
+        "path": null,
+        "size": 1048.19,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1048193
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91.png",
+        "hash": "thumbnail_152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91",
+        "mime": "image/png",
+        "name": "thumbnail_152154C1-DD88-412F-92FB-63173B872FBF.png",
+        "path": null,
+        "size": 60.31,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60309
+      }
+    },
+    "hash": "152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 642.53,
+    "url": "/uploads/152154_C1_DD_88_412_F_92_FB_63173_B872_FBF_5057339b91.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:48:06.920Z",
+    "updatedAt": "2026-11-16T22:48:06.920Z",
+    "publishedAt": "2026-11-16T22:48:06.920Z"
+  },
+  "facts": [
+    {
+      "label": "Nature",
+      "value": "Complexe peptide-cuivre",
+      "note": "Tripeptide Ala-His-Lys et ion cuivre"
+    },
+    {
+      "label": "Modèles étudiés",
+      "value": "Cellules et follicules ex vivo",
+      "note": "Étude de 2007 sur follicules pileux humains"
+    },
+    {
+      "label": "Gamme testée",
+      "value": "10⁻¹² à 10⁻⁹ M",
+      "note": "Concentrations de l’étude de 2007"
+    },
+    {
+      "label": "Données chez l’humain",
+      "value": "Quasi inexistantes",
+      "note": "Aucune étude clinique identifiée dans nos sources"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "Tripeptide",
+      "value": "Ala-His-Lys (AHK)"
+    },
+    {
+      "label": "Composition",
+      "value": "Tripeptide + ion cuivre (complexe peptide-cuivre)"
+    },
+    {
+      "label": "Composé apparenté",
+      "value": "GHK-Cu (Gly-His-Lys + cuivre)"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Allongement des follicules pileux",
+      "text": "Une étude expérimentale a observé une augmentation de l’allongement de follicules pileux humains exposés à l’AHK-Cu dans un modèle de culture ex vivo."
+    },
+    {
+      "title": "Activité des cellules folliculaires",
+      "text": "L’AHK-Cu a favorisé la prolifération des cellules de la papille dermique, qui participent à la régulation du développement du follicule pileux."
+    },
+    {
+      "title": "Recherche sur la survie cellulaire",
+      "text": "Des variations de marqueurs associés à la survie des cellules folliculaires ont été observées, ouvrant une piste de recherche sur les mécanismes de l’apoptose."
+    },
+    {
+      "title": "Intérêt pour la biologie capillaire",
+      "text": "Les résultats obtenus en laboratoire font de l’AHK-Cu une molécule d’intérêt pour l’étude de la croissance et du fonctionnement des follicules pileux."
+    },
+    {
+      "title": "Activité sur les cellules dermiques",
+      "text": "Les recherches sur les complexes tripeptide-cuivre explorent leur influence sur l’activité des fibroblastes et certains facteurs impliqués dans les processus cellulaires."
+    },
+    {
+      "title": "Potentiel capillaire à confirmer",
+      "text": "Malgré des résultats expérimentaux encourageants, l’efficacité de l’AHK-Cu sur la densité, la croissance ou la qualité des cheveux chez l’humain reste à démontrer."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "Prolifération : dans l’étude de référence, l’AHK-Cu augmente la prolifération de cellules de papille dermique humaines en culture, entre 10⁻¹² et 10⁻⁹ M."
+    },
+    {
+      "text": "Survie cellulaire : à 10⁻⁹ M, une hausse du rapport Bcl-2/Bax et une baisse de la caspase-3 clivée et de PARP sont décrites, des marqueurs liés à l’apoptose ; la diminution du nombre de cellules apoptotiques elle-même n’est pas statistiquement significative."
+    },
+    {
+      "text": "Cuivre : oligo-élément impliqué dans plusieurs enzymes ; la part exacte qu’il prend dans l’activité de ce complexe n’est pas établie."
+    },
+    {
+      "text": "Ces mécanismes proviennent de modèles ex vivo et cellulaires ; ils ne sont pas confirmés chez l’humain."
+    }
+  ],
+  "history": [
+    {
+      "year": "1973",
+      "title": "Le tripeptide apparenté GHK",
+      "text": "Le tripeptide GHK, voisin de l’AHK, est décrit dans le plasma humain par l’équipe de Loren Pickart ; il est à l’origine de la recherche sur les complexes tripeptide-cuivre."
+    },
+    {
+      "year": "2007",
+      "title": "Étude sur le follicule pileux humain",
+      "text": "Pyo et collègues publient dans Archives of Pharmacal Research un travail sur des follicules humains ex vivo et des cellules de papille dermique : allongement des follicules et hausse de la prolifération cellulaire."
+    },
+    {
+      "year": "Aujourd’hui",
+      "title": "Composé de recherche",
+      "text": "L’AHK-Cu reste peu documenté et n’est pas approuvé comme médicament ; il est proposé uniquement pour la recherche en laboratoire."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Manipuler la poudre dans un environnement propre, avec des gants et du matériel stérile."
+    },
+    {
+      "text": "Laisser le flacon revenir à température ambiante avant de l’ouvrir, pour limiter la condensation."
+    },
+    {
+      "text": "Répartir la solution reconstituée en aliquotes afin d’éviter les prélèvements répétés dans un même flacon."
+    },
+    {
+      "text": "Étiqueter chaque préparation : date, concentration, numéro de lot."
+    },
+    {
+      "text": "Un complexe de cuivre peut colorer la solution ; se référer au certificat d’analyse du lot et écarter toute solution trouble ou contenant des particules."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Poudre lyophilisée",
+      "text": "Conserver fermée, à l’abri de la lumière et de l’humidité, selon les indications du fabricant (au frais, congélateur pour le long terme)."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "Garder au réfrigérateur (2–8 °C), à l’abri de la lumière, et utiliser rapidement ; aucune durée de conservation propre à l’AHK-Cu n’est documentée."
+    },
+    {
+      "label": "À éviter",
+      "text": "Congélations et décongélations répétées, chaleur, exposition prolongée à l’air et à la lumière."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Aucune donnée de sécurité clinique n’a été publiée à notre connaissance ; les résultats de laboratoire ne se transposent pas automatiquement à l’humain."
+    },
+    {
+      "text": "Le profil de tolérance d’un complexe contenant du cuivre (irritation, sensibilisation) n’a pas été évalué spécifiquement."
+    },
+    {
+      "text": "Aucune donnée sur la grossesse, l’allaitement ou l’usage chez l’enfant."
+    },
+    {
+      "text": "Produit destiné à la recherche en laboratoire uniquement. Il n’est pas destiné à un usage humain ou vétérinaire et ne remplace ni traitement ni avis médical."
+    }
+  ],
+  "references": [
+    {
+      "label": "Effet d’un complexe tripeptide-cuivre sur la croissance du cheveu humain in vitro (Archives of Pharmacal Research, 2007)",
+      "href": "https://agris.fao.org/search/en/records/65de423b63b8185d9ca7d5b9"
+    }
+  ],
+  "timeline": [],
+  "synergies": [
+    {
+      "title": "GHK-Cu",
+      "text": "Complexe peptide-cuivre apparenté, étudié pour la biologie de la peau et du collagène. Aucune étude comparative ou combinée avec l’AHK-Cu n’est connue de nos sources."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "text": "Aucun effet indésirable n’est documenté, faute d’études cliniques : l’absence de données ne signifie pas l’absence d’effets."
+    },
+    {
+      "text": "Les effets d’un contact cutané ou d’une exposition répétée n’ont pas été évalués."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Fiche d’identité",
+      "level": 2,
+      "position": 1,
+      "text": "L’AHK-Cu est un complexe formé d’un tripeptide et d’un ion cuivre.\n- Nom : AHK-Cu (alanine-histidine-lysine-cuivre)\n- Tripeptide : Ala-His-Lys\n- Composé apparenté : GHK-Cu\n- Présentation : poudre lyophilisée\n- Usage : recherche en laboratoire uniquement"
+    },
+    {
+      "title": "Ce que l’on sait, et ce que l’on ignore",
+      "level": 2,
+      "position": 2,
+      "text": "- Connu : une étude de 2007 décrit un allongement de follicules pileux humains ex vivo et une prolifération accrue de cellules de papille dermique.\n- Connu : l’effet sur l’apoptose cellulaire observé dans cette étude n’est pas statistiquement significatif.\n- Inconnu : l’efficacité chez l’humain, la sécurité clinique, les effets à long terme, les interactions.\n- Inconnu : la contribution propre du cuivre à l’activité du complexe.\n- À retenir : les données reposent sur très peu de publications, toutes de laboratoire."
+    }
+  ],
+  "sourceInfo": null,
+  "dosage": null,
+  "category": {
+    "id": 21,
+    "documentId": "asgzd6969lbo18a00egodk6t",
+    "slug": "stylos-esthetique-cosmetique",
+    "label": "Esthétique et cosmétique",
+    "icon": "flask",
+    "translations": null,
+    "createdAt": "2026-11-16T17:36:16.895Z",
+    "updatedAt": "2026-11-16T17:36:17.059Z",
+    "publishedAt": "2026-11-16T17:36:17.045Z",
+    "parent": {
+      "id": 19,
+      "documentId": "p4pbvq7f5xbsg48gzfwavn17",
+      "slug": "stylos",
+      "label": "Stylos",
+      "icon": "flask",
+      "translations": null,
+      "createdAt": "2026-11-16T17:36:16.871Z",
+      "updatedAt": "2026-11-16T17:36:16.871Z",
+      "publishedAt": "2026-11-16T17:36:16.868Z"
+    }
+  },
+  "variants": [
+    {
+      "id": 57,
+      "label": "100 mg",
+      "price": 54.99,
+      "image": {
+        "id": 129,
+        "documentId": "c601vfj58zx72u17gs1d4kzi",
+        "name": "ahkcu-100.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_ahkcu_100_0da4a28309.jpeg",
+            "hash": "large_ahkcu_100_0da4a28309",
+            "mime": "image/jpeg",
+            "name": "large_ahkcu-100.jpeg",
+            "path": null,
+            "size": 164.78,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 164776
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_ahkcu_100_0da4a28309.jpeg",
+            "hash": "small_ahkcu_100_0da4a28309",
+            "mime": "image/jpeg",
+            "name": "small_ahkcu-100.jpeg",
+            "path": null,
+            "size": 56.43,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 56429
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_ahkcu_100_0da4a28309.jpeg",
+            "hash": "medium_ahkcu_100_0da4a28309",
+            "mime": "image/jpeg",
+            "name": "medium_ahkcu-100.jpeg",
+            "path": null,
+            "size": 106.65,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 106650
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_ahkcu_100_0da4a28309.jpeg",
+            "hash": "thumbnail_ahkcu_100_0da4a28309",
+            "mime": "image/jpeg",
+            "name": "thumbnail_ahkcu-100.jpeg",
+            "path": null,
+            "size": 9.29,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9291
+          }
+        },
+        "hash": "ahkcu_100_0da4a28309",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 216.08,
+        "url": "/uploads/ahkcu_100_0da4a28309.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:57:59.659Z",
+        "updatedAt": "2026-11-18T12:57:59.659Z",
+        "publishedAt": "2026-11-18T12:57:59.659Z"
+      }
+    }
+  ]
+}

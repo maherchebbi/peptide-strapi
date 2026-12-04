@@ -1,0 +1,812 @@
+{
+  "id": 38,
+  "documentId": "d3dnrm5fd8k54emk17j2d3bq",
+  "slug": "tesamoreline",
+  "name": "Tésamoréline",
+  "description": "Analogue de la GHRH étudié pour la libération d'hormone de croissance, la graisse viscérale et la composition corporelle.",
+  "short": null,
+  "price": 49.99,
+  "featured": false,
+  "subtitle": "Tesamorelin (analogue synthétique de la GHRH)",
+  "status": null,
+  "intro": "La tésamoréline est une version synthétique de la GHRH, l'hormone hypothalamique qui commande la libération de GH par l'hypophyse. Les travaux portent sur cette sécrétion d'hormone de croissance et sur ses liens avec la graisse viscérale et la composition corporelle. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Tesamorelin is a synthetic analogue of GHRH (Growth Hormone-Releasing Hormone) which naturally stimulates the secretion of growth hormone (GH) by the pituitary gland, promoting targeted reduction of visceral fat and an overall improvement in body composition.",
+      "dosage": {
+        "notes": [],
+        "timing": "In the evening, 30 to 60 minutes before going to bed (on an empty stomach or after a light meal)",
+        "halfLife": "Very short plasma half-life (in the range of 8 to 38 minutes); the resulting increase in GH and IGF-1 lasts much longer, hence the need for daily administration.",
+        "cycleLabel": "12 weeks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "Concentrations obtained based on the volume of bacteriostatic solution added (U-100 syringe).\n- 1 ml of BAC → 10 mg/ml → 100 mcg per unit.\n- 2 ml of BAC → 5 mg/ml → 50 mcg per unit.\n- 3 ml of BAC → 3.33 mg/ml → 33 mcg per unit.",
+            "title": "Recommended dilution (10 mg vial)"
+          },
+          {
+            "text": "- Vial of lyophilised tesamorelin (10 mg) and bacteriostatic water (BAC).\n- Sterile syringes (1 ml / 0.5 ml) and injection needles (29G–31G).\n- Alcohol swabs and a sharps container.\n- Inject at a 90° angle (or 45° if the patient is very thin), slowly and without rubbing, then dispose of the needles immediately in a suitable sharps container.\n- Never leave at room temperature and keep out of the reach of children.",
+            "title": "Equipment required & best practice"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy: contraindicated (teratogenicity observed in animals, including hydrocephalus). Breast-feeding: to be avoided."
+        },
+        {
+          "text": "Active malignancy (active cancer): contraindicated; any pre-existing tumour must be inactive and treated prior to use."
+        },
+        {
+          "text": "Disruption of the hypothalamic-pituitary axis (hypophysectomy, hypopituitarism, pituitary surgery/radiation therapy/trauma): contraindicated."
+        },
+        {
+          "text": "Active proliferative diabetic retinopathy; diabetes: monitor blood glucose levels (class effect of GH)."
+        },
+        {
+          "text": "Known hypersensitivity to tesamorelin or mannitol; not recommended for use in children."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "GHRH + GHRP combination: Tesamorelin (a GHRH analogue) and Ipamorelin (a selective GHRP) stimulate the natural release of GH in a synergistic and pulsatile manner.\nTesamorelin (GHRH analogue) — amplitude of the GH peak; Ipamorelin (selective GHRP) — triggers its own peak (low levels of ghrelin/cortisol)\nWhy it works: A GHRH (Tesamorelin) and a GHRP (Ipamorelin) act on two different receptors: when combined, they produce a greater release of GH than the sum of their individual effects, whilst maintaining the physiological pulsatile pattern.\nInject in the evening on an empty stomach to coincide with the nocturnal GH peak.\nMonitor for water retention and insulin sensitivity.",
+          "title": "GH axis & body composition"
+        }
+      ],
+      "history": [
+        {
+          "text": "Theratechnologies is developing tesamorelin, a GH-releasing factor (44 amino acids) modified with a hexenoyl group to prolong its stability.",
+          "title": "GHRH analogue TH9507"
+        },
+        {
+          "text": "Falutz and his colleagues have published a study in the NEJM reporting a marked reduction in visceral fat in HIV patients on antiretroviral therapy.",
+          "title": "Phase 3 results"
+        },
+        {
+          "text": "On 10 November 2010, the FDA approved EGRIFTA, the first treatment for HIV-associated lipodystrophy characterised by excess abdominal fat.",
+          "title": "FDA approval (EGRIFTA)"
+        },
+        {
+          "text": "In March 2025, the FDA approved the F8 formulation (EGRIFTA WR), which is more concentrated and easier to reconstitute.",
+          "title": "New EGRIFTA WR formulation"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8 °C), away from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C) and use within the recommended time frame (preparation with bacteriostatic water may be kept refrigerated for up to ~28 days).",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution; protect it from light.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Start low, take it slowly and build up gradually."
+        },
+        {
+          "text": "Assess the individual’s response and adjust accordingly, based on the results and objectives."
+        },
+        {
+          "text": "Store the reconstituted solution in the fridge (2–8°C) and use it within 20 to 30 days."
+        },
+        {
+          "text": "Always use aseptic technique and clean, disinfected equipment."
+        },
+        {
+          "text": "Do not inject twice at the same site on the same day; alternate between the abdomen, thighs, buttocks or upper arms."
+        },
+        {
+          "text": "Combined with a suitable diet and a consistent training regime, consistency and discipline are the keys to success."
+        }
+      ],
+      "subtitle": "Tesamorelin (a synthetic analogue of GHRH)",
+      "timeline": [
+        {
+          "text": "Gradual improvement in energy levels, recovery and sleep quality.",
+          "period": "The first few weeks"
+        },
+        {
+          "text": "Improved insulin sensitivity, increased fat oxidation and blood glucose control.",
+          "period": "Short term"
+        },
+        {
+          "text": "A visible reduction in visceral fat, a slimmer waistline and better muscle definition.",
+          "period": "Medium term"
+        },
+        {
+          "text": "Sustainable body composition changes, preservation of lean body mass and improvement in overall metabolic health.",
+          "period": "Long term"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "YADAIFTNSYRKVLGQLSARKLLQDIMSRQQGESNQERGARARL (GHRH 1-44 analogue, C-terminal amide)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "5135.76 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Hypothalamic stimulation: Tesamorelin mimics GHRH and stimulates the hypothalamus."
+        },
+        {
+          "text": "Pituitary stimulation: increases the pulsatile secretion of GH by the pituitary gland."
+        },
+        {
+          "text": "GH release: GH is released into the blood in a physiological, pulsatile manner."
+        },
+        {
+          "text": "Peripheral action: GH acts on the metabolism, promoting lipolysis and the preservation of lean body mass."
+        },
+        {
+          "text": "IGF-1 production: the liver produces IGF-1 in response to GH, amplifying its anabolic and metabolic effects."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "May enhance the effects on GH secretion. View the factsheet & add →"
+        },
+        {
+          "text": "Potential synergy in the release of growth hormone."
+        },
+        {
+          "text": "Synergy to maximise body composition and metabolic health."
+        }
+      ],
+      "highlights": [
+        {
+          "id": 60,
+          "title": "Reduction in visceral fat",
+          "text": "In HIV-associated lipodystrophy, tesamorelin has been shown to reduce abdominal visceral adipose tissue."
+        },
+        {
+          "id": 61,
+          "title": "Reduced waist circumference",
+          "text": "A decrease in visceral fat volume may be accompanied by a reduction in waist circumference."
+        },
+        {
+          "id": 62,
+          "title": "Improved body composition",
+          "text": "Reducing deep abdominal fat can contribute to a more favorable distribution of body tissues."
+        },
+        {
+          "id": 63,
+          "title": "Stimulation of the GH/IGF-1 axis",
+          "text": "By mimicking GHRH, tesamorelin stimulates pituitary growth hormone secretion and increases IGF-1 levels."
+        },
+        {
+          "id": 64,
+          "title": "Improvement in certain lipid markers",
+          "text": "Clinical studies have reported lower triglyceride levels in some patients treated with tesamorelin."
+        },
+        {
+          "id": 65,
+          "title": "Reduction in liver fat under study",
+          "text": "Clinical research has also reported a reduction in liver fat in specific patient populations."
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A synthetic analogue of GHRH, claimed to stimulate the secretion of growth hormone. It is linked to research into visceral fat and body composition.",
+      "sideEffects": [
+        {
+          "text": "Research into GHRH analogues has reported arthralgia (joint pain) and peripheral oedema."
+        },
+        {
+          "text": "The following may be observed: paraesthesia (tingling, numbness in the extremities)."
+        },
+        {
+          "text": "Redness, itching or discomfort at the injection site."
+        },
+        {
+          "text": "Headaches described in class."
+        },
+        {
+          "text": "Possible impact on insulin sensitivity and blood glucose levels: to be monitored."
+        },
+        {
+          "text": "Known hypersensitivity to tesamorelin or any of the excipients: avoid use. Consult a healthcare professional if in doubt."
+        },
+        {
+          "text": "Pregnancy, breastfeeding and a history of GH-sensitive tumours: exercise caution; consult a healthcare professional if in doubt."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "Tesamorelin promotes a clean, physiological and sustained stimulation, with a specific impact on visceral fat and metabolic health.\n- Stimulates the release of GH in a physiological manner, without increasing appetite.\n- Increases GH and IGF-1 with a cleaner action and fewer side effects.\n- Ideal for reducing visceral fat and promoting metabolic health.\n- GHRP strongly stimulates GH (via ghrelin) but may increase appetite and is less targeted at visceral fat.",
+          "title": "Tesamorelin vs GHRP"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:19.918Z",
+  "updatedAt": "2026-11-24T20:04:20.963Z",
+  "publishedAt": "2026-11-24T20:04:20.493Z",
+  "image": {
+    "id": 71,
+    "documentId": "xgrnzb1roi3dse3d14i62g4y",
+    "name": "600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629.jpeg",
+        "hash": "large_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629",
+        "mime": "image/jpeg",
+        "name": "large_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+        "path": null,
+        "size": 171.75,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 171749
+      },
+      "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629.jpeg",
+        "hash": "small_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629",
+        "mime": "image/jpeg",
+        "name": "small_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+        "path": null,
+        "size": 59.75,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 59747
+      },
+      "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629.jpeg",
+        "hash": "medium_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629",
+        "mime": "image/jpeg",
+        "name": "medium_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+        "path": null,
+        "size": 110.9,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 110900
+      },
+      "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629.jpeg",
+        "hash": "thumbnail_600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629",
+        "mime": "image/jpeg",
+        "name": "thumbnail_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+        "path": null,
+        "size": 9.88,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 9884
+      }
+    },
+    "hash": "600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629",
+    "ext": ".jpeg",
+    "mime": "image/jpeg",
+    "size": 223.42,
+    "url": "/uploads/600e79ca_f41b_404d_89b9_582a1fe7830a_746611a629.jpeg",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:19:57.597Z",
+    "updatedAt": "2026-11-16T21:19:57.597Z",
+    "publishedAt": "2026-11-16T21:19:57.597Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "YADAIFTNSYRKVLGQLSARKLLQDIMSRQQGESNQERGARARL (analogue GHRH 1-44, C-term amidé)"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C221H366N72O67S"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "5135.76 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "218949-48-5"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Réduction de la graisse viscérale",
+      "text": "Dans la lipodystrophie associée au VIH, la tésamoréline a démontré une diminution du tissu adipeux viscéral abdominal."
+    },
+    {
+      "title": "Diminution du tour de taille",
+      "text": "La réduction du volume de graisse viscérale peut s’accompagner d’une baisse du tour de taille."
+    },
+    {
+      "title": "Amélioration de la composition corporelle",
+      "text": "La diminution de la graisse abdominale profonde contribue à une évolution favorable de la répartition des tissus corporels."
+    },
+    {
+      "title": "Stimulation de l’axe GH/IGF-1",
+      "text": "En reproduisant l’action de la GHRH, la tésamoréline stimule la sécrétion hypophysaire d’hormone de croissance et l’élévation de l’IGF-1."
+    },
+    {
+      "title": "Amélioration de certains paramètres lipidiques",
+      "text": "Des études cliniques ont rapporté une diminution des triglycérides chez certains patients traités par tésamoréline."
+    },
+    {
+      "title": "Diminution de la graisse hépatique étudiée",
+      "text": "Des travaux cliniques ont également mis en évidence une réduction de la graisse accumulée dans le foie dans des contextes spécifiques."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "Stimulation hypothalamique : le Tésamoréline mime la GHRH et stimule l'hypothalamus."
+    },
+    {
+      "text": "Stimulation hypophysaire : augmente la sécrétion pulsatile de GH par l'hypophyse."
+    },
+    {
+      "text": "Libération de GH : la GH est libérée dans le sang de manière physiologique et pulsatile."
+    },
+    {
+      "text": "Action périphérique : la GH agit sur le métabolisme, favorisant la lipolyse et la préservation de la masse maigre."
+    },
+    {
+      "text": "Production d'IGF-1 : le foie produit de l'IGF-1 en réponse à la GH, amplifiant ses effets anaboliques et métaboliques."
+    }
+  ],
+  "history": [
+    {
+      "year": "Années 2000",
+      "title": "Analogue GHRH TH9507",
+      "text": "Theratechnologies développe la tésamoréline, un facteur de libération de la GH (44 acides aminés) modifié par un groupe hexénoyl pour prolonger sa stabilité."
+    },
+    {
+      "year": "2007",
+      "title": "Résultats de phase 3",
+      "text": "Falutz et ses collègues publient dans le NEJM une réduction marquée de la graisse viscérale chez des patients VIH sous antirétroviraux."
+    },
+    {
+      "year": "2010",
+      "title": "Approbation FDA (EGRIFTA)",
+      "text": "Le 10 novembre 2010, la FDA approuve EGRIFTA, premier traitement de la lipodystrophie liée au VIH avec excès de graisse abdominale."
+    },
+    {
+      "year": "2025",
+      "title": "Nouvelle formulation EGRIFTA WR",
+      "text": "La FDA approuve en mars 2025 la formulation F8 (EGRIFTA WR), plus concentrée et à reconstitution simplifiée."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Commencer bas, aller lentement et augmenter progressivement."
+    },
+    {
+      "text": "Évaluer la réponse individuelle et ajuster selon les résultats et objectifs."
+    },
+    {
+      "text": "Conserver la solution reconstituée au réfrigérateur (2-8°C) et l'utiliser dans les 20 à 30 jours."
+    },
+    {
+      "text": "Utiliser toujours une technique stérile et du matériel propre et désinfecté."
+    },
+    {
+      "text": "Ne pas injecter deux fois au même site dans la même journée ; alterner abdomen, cuisses, fessiers ou haut des bras."
+    },
+    {
+      "text": "Associer à une alimentation adaptée et un entraînement cohérent ; la constance et la discipline sont la clé du succès."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Avant reconstitution",
+      "text": "conserver la poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C) et utiliser dans le délai recommandé (préparation avec eau bactériostatique conservée au froid jusqu'à ~28 jours)."
+    },
+    {
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée ; la protéger de la lumière."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Grossesse : contre-indiquée (tératogénicité observée chez l'animal, dont hydrocéphalie). Allaitement : à éviter."
+    },
+    {
+      "text": "Malignité active (cancer en cours) : contre-indiquée ; toute tumeur préexistante doit être inactive et traitée avant usage."
+    },
+    {
+      "text": "Perturbation de l'axe hypothalamo-hypophysaire (hypophysectomie, hypopituitarisme, chirurgie/irradiation/traumatisme hypophysaire) : contre-indiquée."
+    },
+    {
+      "text": "Rétinopathie diabétique proliférative active ; diabète : surveiller la glycémie (effet de classe de la GH)."
+    },
+    {
+      "text": "Hypersensibilité connue à la tésamoréline ou au mannitol ; usage déconseillé chez l'enfant."
+    }
+  ],
+  "references": [
+    {
+      "label": "EGRIFTA SV (tésamoréline) — DailyMed",
+      "href": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224"
+    },
+    {
+      "label": "Recherche PubMed : tesamorelin visceral adipose",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=tesamorelin+visceral+adipose"
+    },
+    {
+      "label": "Tesamorelin — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Tesamorelin"
+    }
+  ],
+  "timeline": [
+    {
+      "number": "01",
+      "period": "Premières semaines",
+      "text": "Amélioration progressive de l'énergie, de la récupération et de la qualité du sommeil."
+    },
+    {
+      "number": "02",
+      "period": "Court terme",
+      "text": "Meilleure sensibilité à l'insuline, oxydation accrue des graisses et gestion de la glycémie."
+    },
+    {
+      "number": "03",
+      "period": "Moyen terme",
+      "text": "Diminution visible de la graisse viscérale, réduction du tour de taille et meilleure définition musculaire."
+    },
+    {
+      "number": "04",
+      "period": "Long terme",
+      "text": "Recomposition corporelle durable, préservation de la masse maigre et amélioration de la santé métabolique globale."
+    }
+  ],
+  "synergies": [
+    {
+      "title": "CJC-1295",
+      "text": "Peut potentialiser les effets sur la sécrétion de GH. Voir la fiche & ajouter →"
+    },
+    {
+      "title": "GHRP-6",
+      "text": "Synergie possible sur la libération de l'hormone de croissance."
+    },
+    {
+      "title": "Alimentation contrôlée & entraînement régulier",
+      "text": "Synergie pour maximiser la recomposition corporelle et la santé métabolique."
+    }
+  ],
+  "stacks": [
+    {
+      "title": "Axe GH & composition corporelle",
+      "text": "Association GHRH + GHRP : la Tésamoréline (analogue de GHRH) et l'Ipamorelin (GHRP sélectif) stimulent la libération naturelle de GH de façon synergique et pulsée.\nTésamoréline Analogue de GHRH — amplitude du pic de GH Ipamorelin GHRP sélectif — déclenche un pic propre (peu de ghréline/cortisol)\nPourquoi ça marche Un GHRH (Tésamoréline) et un GHRP (Ipamorelin) agissent sur deux récepteurs différents : combinés, ils produisent une libération de GH supérieure à la somme de chacun, tout en respectant la pulsatilité physiologique.\nInjection le soir à jeun pour respecter le pic nocturne de GH.\nSurveiller rétention d'eau et sensibilité à l'insuline."
+    }
+  ],
+  "sideEffects": [
+    {
+      "text": "Les travaux sur les analogues de la GHRH rapportent des arthralgies (douleurs articulaires) et un œdème périphérique."
+    },
+    {
+      "text": "Peuvent être observés : paresthésies (picotements, engourdissements des extrémités)."
+    },
+    {
+      "text": "Rougeur, prurit ou gêne au site d'injection."
+    },
+    {
+      "text": "Céphalées décrites au sein de la classe."
+    },
+    {
+      "text": "Impact possible sur la sensibilité à l'insuline et la glycémie : à surveiller."
+    },
+    {
+      "text": "Hypersensibilité connue au Tésamoréline ou à l'un des excipients : à éviter. Consulter un professionnel de santé en cas de doute."
+    },
+    {
+      "text": "Grossesse, allaitement et antécédents de tumeurs sensibles à la GH : prudence ; consulter un professionnel de santé en cas de doute."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Tesamorelin vs GHRP",
+      "level": 2,
+      "position": 1,
+      "text": "Le Tésamoréline privilégie une stimulation propre, physiologique et durable, avec un impact spécifique sur la graisse viscérale et la santé métabolique.\n- Stimule la libération de GH de façon physiologique, sans augmenter l'appétit.\n- Augmente la GH et l'IGF-1 avec une action plus propre et moins d'effets secondaires.\n- Idéal pour la réduction de la graisse viscérale et la santé métabolique.\n- Le GHRP stimule fortement la GH (via la ghréline) mais peut augmenter l'appétit et cibler moins la graisse viscérale."
+    }
+  ],
+  "sourceInfo": {
+    "id": 8,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tesamorelin",
+    "sourceSlug": "tesamorelin",
+    "sourceSku": "TSM10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Croissance & Performance",
+    "editorialCategory": "Métabolisme & Composition corporelle",
+    "sourceBadge": null,
+    "sourceStage": "FDA",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 10,
+    "documentId": "arigpb9ytitsc8zk3dhmpt8h",
+    "slug": "metabolisme-composition-corporelle",
+    "label": "Métabolisme & composition corporelle",
+    "icon": "scale",
+    "translations": {
+      "en": {
+        "label": "Metabolism & body composition"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.724Z",
+    "updatedAt": "2026-11-16T17:36:16.724Z",
+    "publishedAt": "2026-11-16T17:36:16.705Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 27,
+      "label": "10 mg",
+      "price": 49.99,
+      "image": {
+        "id": 123,
+        "documentId": "suexkaz5t3lkr0qddb9b01on",
+        "name": "600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da.jpeg",
+            "hash": "large_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da",
+            "mime": "image/jpeg",
+            "name": "large_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+            "path": null,
+            "size": 171.75,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 171749
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da.jpeg",
+            "hash": "small_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da",
+            "mime": "image/jpeg",
+            "name": "small_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+            "path": null,
+            "size": 59.75,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 59747
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da.jpeg",
+            "hash": "medium_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da",
+            "mime": "image/jpeg",
+            "name": "medium_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+            "path": null,
+            "size": 110.9,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 110900
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da.jpeg",
+            "hash": "thumbnail_600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da",
+            "mime": "image/jpeg",
+            "name": "thumbnail_600e79ca-f41b-404d-89b9-582a1fe7830a.jpeg",
+            "path": null,
+            "size": 9.88,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9884
+          }
+        },
+        "hash": "600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 223.42,
+        "url": "/uploads/600e79ca_f41b_404d_89b9_582a1fe7830a_a58d5ca5da.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T19:10:51.920Z",
+        "updatedAt": "2026-11-17T19:10:51.920Z",
+        "publishedAt": "2026-11-17T19:10:51.920Z"
+      }
+    },
+    {
+      "id": 28,
+      "label": "20 mg",
+      "price": 89.99,
+      "image": {
+        "id": 124,
+        "documentId": "ebw09egds1qjvdk8hbphflyo",
+        "name": "01EF424F-9203-43EA-B551-2E6240721353.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011.png",
+            "hash": "large_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011",
+            "mime": "image/png",
+            "name": "large_01EF424F-9203-43EA-B551-2E6240721353.png",
+            "path": null,
+            "size": 1825.48,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1825483
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011.png",
+            "hash": "small_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011",
+            "mime": "image/png",
+            "name": "small_01EF424F-9203-43EA-B551-2E6240721353.png",
+            "path": null,
+            "size": 512.84,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 512843
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011.png",
+            "hash": "medium_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011",
+            "mime": "image/png",
+            "name": "medium_01EF424F-9203-43EA-B551-2E6240721353.png",
+            "path": null,
+            "size": 1083.84,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1083839
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011.png",
+            "hash": "thumbnail_01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011",
+            "mime": "image/png",
+            "name": "thumbnail_01EF424F-9203-43EA-B551-2E6240721353.png",
+            "path": null,
+            "size": 60.7,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60699
+          }
+        },
+        "hash": "01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 639.1,
+        "url": "/uploads/01_EF_424_F_9203_43_EA_B551_2_E6240721353_b098364011.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T19:16:43.964Z",
+        "updatedAt": "2026-11-17T19:16:43.964Z",
+        "publishedAt": "2026-11-17T19:16:43.964Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 8,
+    "cycleLabel": "12 sem.",
+    "cycleWeeks": 12,
+    "pauseWeeks": null,
+    "timing": "Le soir, 30 à 60 minutes avant le coucher (à jeun ou après un repas léger)",
+    "halfLife": "Demi-vie plasmatique très courte (de l'ordre de 8 à 38 minutes) ; l'élévation de la GH et de l'IGF-1 qu'elle induit dure bien plus longtemps, d'où une administration quotidienne.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n1 mg\nUsage courant\nDosage le plus utilisé\n1–2 mg\nÉlevé\nUtilisateurs expérimentés\n2 mg\nCycle 12 sem.\nTiming Le soir, 30 à 60 minutes avant le coucher (à jeun ou après un repas léger)\nDemi-vie Demi-vie plasmatique très courte (de l'ordre de 8 à 38 minutes) ; l'élévation de la GH et de l'IGF-1 qu'elle induit dure bien plus longtemps, d'où une administration quotidienne.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tesamorelin#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 22,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "1 mg",
+        "valueMin": 1,
+        "valueMax": 1,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 23,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "1–2 mg",
+        "valueMin": 1,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 24,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "2 mg",
+        "valueMin": 2,
+        "valueMax": 2,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 3,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=tesamorelin",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 17,
+        "title": "Dilution recommandée (fiole 10 mg)",
+        "text": "Concentrations obtenues selon le volume d'eau bactériostatique ajouté (seringue U-100).\n- 1 ml de BAC → 10 mg/ml → 100 mcg par unité.\n- 2 ml de BAC → 5 mg/ml → 50 mcg par unité.\n- 3 ml de BAC → 3,33 mg/ml → 33 mcg par unité."
+      },
+      {
+        "id": 18,
+        "title": "Matériel nécessaire & bonnes pratiques",
+        "text": "- Flacon de Tésamoréline lyophilisé (10 mg) et eau bactériostatique (BAC).\n- Seringues stériles (1 ml / 0,5 ml) et aiguilles d'injection (29G-31G).\n- Tampons alcoolisés et contenant pour objets tranchants.\n- Injecter à 90° (ou 45° si très mince), lentement et sans frotter, puis jeter immédiatement les aiguilles dans un collecteur adapté.\n- Ne jamais laisser à température ambiante et tenir hors de portée des enfants."
+      }
+    ],
+    "extraStats": []
+  }
+}

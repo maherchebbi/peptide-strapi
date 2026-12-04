@@ -1,0 +1,932 @@
+{
+  "id": 34,
+  "documentId": "s18ikv4vd30nb42fpi5ajtni",
+  "slug": "mots-c",
+  "name": "MOTS-C",
+  "description": "Peptide d’origine mitochondriale étudié comme signal métabolique, notamment pour ses liens avec l’AMPK et l’équilibre énergétique cellulaire.",
+  "short": null,
+  "price": 70,
+  "featured": true,
+  "subtitle": "Mitochondrial Open Reading Frame of the 12S rRNA type-c",
+  "status": null,
+  "intro": "MOTS-c se distingue par son origine : il est codé par une séquence de l’ADN mitochondrial. Les recherches le décrivent comme un signal impliqué dans l’adaptation métabolique, avec un intérêt particulier pour la voie AMPK, l’utilisation des substrats énergétiques et la fonction mitochondriale. Produit réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Structure",
+          "value": "Mitochondria-derived peptide composed of 16 amino acids"
+        },
+        {
+          "label": "Sequence",
+          "value": "MRWQEMGYIFYPRKLR"
+        },
+        {
+          "label": "Research areas",
+          "value": "AMPK signalling, energy metabolism, mitochondrial function and exercise adaptation"
+        },
+        {
+          "label": "Evidence level",
+          "value": "Evidence is mainly preclinical; direct human data are limited"
+        }
+      ],
+      "intro": "MOTS-c is distinct because of its origin: it is encoded by a sequence within mitochondrial DNA. Research describes it as a signal involved in metabolic adaptation, with particular interest in the AMPK pathway, energy-substrate use and mitochondrial function. For laboratory research only.",
+      "dosage": {
+        "notes": [],
+        "timing": "In the morning, often on an empty stomach; can be incorporated alongside physical activity, depending on your goals. Consistency is more important than a high dose.",
+        "halfLife": "Short plasma half-life (estimated at 30–60 minutes in animals); the metabolic signal (AMPK pathway) persists well beyond the presence of the peptide in the blood.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- Start with a low dose (2.5 mg) to assess the individual’s response before increasing the dose.\n- Common dosage: 5 mg; advanced users up to 10 mg (spread over 2 injections).\n- Recommended frequency: 2 to 3 injections per week rather than high daily doses.\n- Common cycles last 4 to 12 weeks, followed by breaks of 2 to 4 weeks.\n- In the morning on an empty stomach or before training: these are the recommended times; consistency is more important than the exact timing.",
+            "title": "The rationale behind research protocols"
+          },
+          {
+            "text": "- More stable energy levels on a day-to-day basis.\n- Improved stamina and performance.\n- Faster recovery after exercise.\n- Greater tolerance to physical exertion.\n- A greater sense of vitality and well-being.",
+            "title": "Signs of effective use"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Human safety data remain limited."
+        },
+        {
+          "text": "Because of the metabolic pathways under investigation, findings related to blood glucose should be interpreted cautiously."
+        },
+        {
+          "text": "Available evidence does not establish safety during pregnancy or breastfeeding."
+        },
+        {
+          "text": "Avoid exposure in the event of known hypersensitivity to the peptide."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Changhan Lee and Pinchas Cohen’s team at USC described this 16-amino-acid peptide encoded by a region of mitochondrial 12S rRNA, in connection with AMPK and insulin sensitivity.",
+          "title": "Identification of MOTS-c"
+        },
+        {
+          "text": "Research has examined the movement of MOTS-c into the nucleus and its possible involvement in regulating genes associated with metabolic stress.",
+          "title": "Nuclear signalling"
+        },
+        {
+          "text": "CohBar developed CB4211, a MOTS-c analogue evaluated in Phase 1a/1b clinical trials for NASH and obesity.",
+          "title": "CB4211 development"
+        },
+        {
+          "text": "Work by Reynolds and colleagues investigated exercise-induced MOTS-c and its associations with physical performance in aged mice.",
+          "title": "Exercise response"
+        },
+        {
+          "text": "CohBar reported Phase 1 findings that included tolerability, liver markers ALT/AST and liver fat.",
+          "title": "Phase 1 findings"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the lyophilised powder according to documented conditions; protect it from light and use refrigeration at 2–8 °C for extended storage.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Keep refrigerated at 2–8 °C and protected from light; follow the stated storage period.",
+          "label": "After reconstitution"
+        },
+        {
+          "text": "Avoid freeze–thaw cycles and use equipment suitable for laboratory handling.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Follow laboratory procedures and the manufacturer’s instructions when handling the peptide."
+        },
+        {
+          "text": "Study conditions should be established according to the selected experimental protocol."
+        },
+        {
+          "text": "Keep records of samples and handling conditions for traceability."
+        },
+        {
+          "text": "Use suitable equipment to minimise contamination risks."
+        },
+        {
+          "text": "Metabolic observations should be interpreted in the context of the experimental model used."
+        },
+        {
+          "text": "Study durations do not constitute recommendations for human use."
+        },
+        {
+          "text": "The duration of the cycles is adjusted according to individual tolerance and objectives."
+        }
+      ],
+      "subtitle": "Mitochondrial open reading frame of the 12S rRNA type C",
+      "timeline": [
+        {
+          "text": "Research investigates the role of MOTS-c in energy signalling and metabolic homeostasis.",
+          "period": "In everyday life"
+        },
+        {
+          "text": "Exercise models examine changes in the peptide and possible links with exercise tolerance.",
+          "period": "During exercise"
+        },
+        {
+          "text": "Studies explore metabolic and mitochondrial responses following physical activity.",
+          "period": "After the effort"
+        },
+        {
+          "text": "Effects on body composition, glucose control and cellular ageing remain areas of investigation rather than established clinical outcomes.",
+          "period": "In the long term"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "2174.6 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "MOTS-c is encoded by mitochondrial DNA and is being studied for its potential role as a metabolic signal involved in cellular energy regulation."
+        },
+        {
+          "text": "Research has examined its interaction with AMPK (AMP-activated protein kinase), a major regulator of energy metabolism."
+        },
+        {
+          "text": "Studies investigate possible links with mitochondrial function, biogenesis and ATP production."
+        },
+        {
+          "text": "Its association with the use of fatty acids as energy substrates is being explored in experimental models."
+        },
+        {
+          "text": "Research also examines interactions with insulin sensitivity and glucose regulation."
+        },
+        {
+          "text": "Effects have been investigated across several tissues, including muscle, liver, adipose tissue, pancreas and the nervous system."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Energy support. View details & add →"
+        },
+        {
+          "text": "Cellular energy production."
+        },
+        {
+          "text": "Metabolic and anti-inflammatory support."
+        },
+        {
+          "text": "Muscle function and recovery."
+        },
+        {
+          "text": "Stimulates mitochondrial adaptation."
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Energy metabolism",
+          "text": "May be involved in signalling mechanisms that help cells adapt how they use energy."
+        },
+        {
+          "title": "AMPK pathway",
+          "text": "Its interaction with AMPK is studied because of this pathway’s central role in cellular energy balance."
+        },
+        {
+          "title": "Glucose utilisation",
+          "text": "Experimental models explore possible links with insulin sensitivity and glucose regulation."
+        },
+        {
+          "title": "Lipid metabolism",
+          "text": "Research examines its potential association with the use of fatty acids as energy substrates."
+        },
+        {
+          "title": "Mitochondrial function",
+          "text": "Its possible role in mitochondrial activity and biogenesis is an area of ongoing research."
+        },
+        {
+          "title": "Exercise adaptation",
+          "text": "Preclinical studies assess changes in MOTS-c in response to exercise and metabolic stress."
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A mitochondria-derived peptide investigated as a metabolic signal, particularly in relation to AMPK and cellular energy balance.",
+      "sideEffects": [
+        {
+          "text": "Available tolerability information is limited and does not fully characterise the safety profile."
+        },
+        {
+          "text": "Transient sensations of warmth or flushing have been reported in some studies."
+        },
+        {
+          "text": "Temporary fatigue or mild digestive discomfort may be mentioned in the available observations."
+        },
+        {
+          "text": "Local reactions at the administration site may occur in experimental settings."
+        },
+        {
+          "text": "Possible interactions with glucose regulation warrant cautious interpretation of metabolic findings."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "MOTS-c (Mitochondrial Open Reading Frame of the 12S rRNA type-c) is a mitochondrial peptide naturally present in the body, playing a key role in the regulation of energy metabolism, metabolic homeostasis and body composition.\n- An endogenous mitochondrial peptide encoded in mitochondrial DNA.\n- Acts as a systemic metabolic signal between the mitochondria and the cell nucleus.\n- Regulates energy metabolism and promotes fat utilisation.\n- Improves insulin sensitivity.\n- Supports overall metabolic health.",
+          "title": "What is MOTS-c?"
+        },
+        {
+          "text": "- Activates AMPK, a key regulator of cellular energy and longevity.\n- Has a systemic effect on several key tissues: muscle, liver, adipose tissue, pancreas and the nervous system.\n- Promotes the oxidation of fats as the primary source of energy.\n- Improves insulin sensitivity and glycaemic control.\n- Increases mitochondrial biogenesis and efficiency (ATP production).\n- A well-tolerated endogenous peptide with no androgenic or stimulant effects.",
+          "title": "Targets and metabolic effects"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:18.627Z",
+  "updatedAt": "2026-11-24T19:59:18.588Z",
+  "publishedAt": "2026-11-24T19:59:18.165Z",
+  "image": {
+    "id": 82,
+    "documentId": "x789k1n5iijzevq3zy80u0w7",
+    "name": "7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699.png",
+        "hash": "large_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699",
+        "mime": "image/png",
+        "name": "large_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+        "path": null,
+        "size": 1779.03,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1779030
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699.png",
+        "hash": "small_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699",
+        "mime": "image/png",
+        "name": "small_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+        "path": null,
+        "size": 503.32,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 503324
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699.png",
+        "hash": "medium_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699",
+        "mime": "image/png",
+        "name": "medium_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+        "path": null,
+        "size": 1058.2,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1058196
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699.png",
+        "hash": "thumbnail_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699",
+        "mime": "image/png",
+        "name": "thumbnail_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+        "path": null,
+        "size": 60.22,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60220
+      }
+    },
+    "hash": "7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 621.04,
+    "url": "/uploads/7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_49ee43e699.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:03:30.714Z",
+    "updatedAt": "2026-11-16T22:03:30.714Z",
+    "publishedAt": "2026-11-16T22:03:30.714Z"
+  },
+  "facts": [
+    {
+      "label": "Structure",
+      "value": "Peptide mitochondrial de 16 acides aminés"
+    },
+    {
+      "label": "Séquence",
+      "value": "MRWQEMGYIFYPRKLR"
+    },
+    {
+      "label": "Domaines étudiés",
+      "value": "Signalisation AMPK, métabolisme énergétique, fonction mitochondriale et adaptation à l’exercice"
+    },
+    {
+      "label": "Niveau de preuve",
+      "value": "Données surtout précliniques ; données humaines directes limitées"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "MRWQEMGYIFYPRKLR"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C101H152N28O22S2"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "2174.6 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "1627580-64-6"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Métabolisme énergétique",
+      "text": "Pourrait participer aux mécanismes de signalisation qui aident les cellules à adapter leur utilisation de l’énergie."
+    },
+    {
+      "title": "Voie AMPK",
+      "text": "Son interaction avec l’AMPK est étudiée en raison du rôle central de cette voie dans l’équilibre énergétique cellulaire."
+    },
+    {
+      "title": "Utilisation du glucose",
+      "text": "Des modèles expérimentaux explorent ses liens possibles avec la sensibilité à l’insuline et la régulation du glucose."
+    },
+    {
+      "title": "Métabolisme lipidique",
+      "text": "Les recherches examinent son association potentielle avec l’utilisation des acides gras comme substrats énergétiques."
+    },
+    {
+      "title": "Fonction mitochondriale",
+      "text": "Son rôle possible dans l’activité et la biogenèse mitochondriales fait partie des axes de recherche."
+    },
+    {
+      "title": "Adaptation à l’effort",
+      "text": "Des études précliniques évaluent les variations de MOTS-c en réponse à l’exercice et au stress métabolique."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "MOTS-c est un peptide codé par l’ADN mitochondrial et étudié pour son rôle potentiel de signal métabolique dans la régulation énergétique cellulaire."
+    },
+    {
+      "text": "Des travaux portent sur son interaction avec l’AMPK (protéine kinase activée par l’AMP), un régulateur majeur du métabolisme énergétique."
+    },
+    {
+      "text": "Les recherches examinent ses liens possibles avec la fonction mitochondriale, la biogenèse et la production d’ATP."
+    },
+    {
+      "text": "Son association avec l’utilisation des acides gras comme substrats énergétiques est étudiée dans des modèles expérimentaux."
+    },
+    {
+      "text": "Des études explorent également ses interactions avec la sensibilité à l’insuline et la régulation du glucose."
+    },
+    {
+      "text": "Des effets ont été examinés dans différents tissus, notamment les muscles, le foie, le tissu adipeux, le pancréas et le système nerveux."
+    }
+  ],
+  "history": [
+    {
+      "year": "2015",
+      "title": "Identification de MOTS-c",
+      "text": "Changhan Lee et l’équipe de Pinchas Cohen à l’USC ont décrit ce peptide de 16 acides aminés codé par une région de l’ARNr mitochondrial 12S, en lien avec l’AMPK et la sensibilité à l’insuline."
+    },
+    {
+      "year": "2018",
+      "title": "Signalisation nucléaire",
+      "text": "Des recherches ont étudié le déplacement de MOTS-c vers le noyau et son implication possible dans la régulation de gènes associés au stress métabolique."
+    },
+    {
+      "year": "2019-2021",
+      "title": "Développement de CB4211",
+      "text": "CohBar a développé CB4211, un analogue de MOTS-c évalué dans des essais cliniques de phase 1a/1b pour la NASH et l’obésité."
+    },
+    {
+      "year": "2021",
+      "title": "Réponse à l’exercice",
+      "text": "Des travaux de Reynolds et collaborateurs ont examiné l’induction de MOTS-c par l’exercice et ses associations avec la performance physique chez des souris âgées."
+    },
+    {
+      "year": "2021",
+      "title": "Données de phase 1",
+      "text": "CohBar a communiqué des résultats de phase 1 portant notamment sur la tolérance, les marqueurs hépatiques ALT/AST et la graisse hépatique."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Respecter les procédures de laboratoire et les instructions du fabricant pour la manipulation du peptide."
+    },
+    {
+      "text": "Les conditions d’étude doivent être définies selon le protocole expérimental retenu."
+    },
+    {
+      "text": "Conserver une traçabilité des échantillons et des conditions de manipulation."
+    },
+    {
+      "text": "Utiliser un matériel adapté afin de limiter les risques de contamination."
+    },
+    {
+      "text": "Les observations métaboliques doivent être interprétées en tenant compte du modèle expérimental utilisé."
+    },
+    {
+      "text": "Les durées d’étude ne constituent pas des recommandations d’utilisation chez l’être humain."
+    },
+    {
+      "text": "La durée des cycles est ajustée selon la tolérance et les objectifs individuels."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Avant reconstitution",
+      "text": "Conserver la poudre lyophilisée dans les conditions documentées ; la protéger de la lumière et privilégier le réfrigérateur entre 2 et 8 °C pour une conservation prolongée."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "Maintenir au réfrigérateur, entre 2 et 8 °C, à l’abri de la lumière ; respecter la durée de conservation indiquée."
+    },
+    {
+      "label": "Note",
+      "text": "Éviter les cycles de congélation et de décongélation et utiliser du matériel adapté aux manipulations de laboratoire."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Les données de sécurité chez l’être humain restent limitées."
+    },
+    {
+      "text": "En raison des interactions étudiées avec le métabolisme du glucose, les résultats concernant la glycémie doivent être interprétés avec prudence."
+    },
+    {
+      "text": "Les données disponibles ne permettent pas d’établir la sécurité pendant la grossesse ou l’allaitement."
+    },
+    {
+      "text": "Éviter toute exposition en cas d’hypersensibilité connue au peptide."
+    }
+  ],
+  "references": [
+    {
+      "label": "MOTS-c — mitochondrial-derived peptide (PMC)",
+      "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9905433/"
+    },
+    {
+      "label": "Recherche PubMed : MOTS-c exercise metabolism",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=MOTS-c+exercise+metabolic"
+    },
+    {
+      "label": "CB4211 (analogue MOTS-c) — ClinicalTrials.gov",
+      "href": "https://clinicaltrials.gov/search?term=CB4211"
+    }
+  ],
+  "timeline": [
+    {
+      "number": "01",
+      "period": "Au quotidien",
+      "text": "Les recherches portent sur le rôle de MOTS-c dans la signalisation énergétique et l’homéostasie métabolique."
+    },
+    {
+      "number": "02",
+      "period": "À l'effort",
+      "text": "Des modèles d’exercice étudient les variations du peptide et leurs liens avec la tolérance à l’effort."
+    },
+    {
+      "number": "03",
+      "period": "Après l'effort",
+      "text": "Les travaux explorent les réponses métaboliques et mitochondriales après l’activité physique."
+    },
+    {
+      "number": "04",
+      "period": "Sur la durée",
+      "text": "Les effets sur la composition corporelle, le contrôle glycémique et le vieillissement cellulaire restent des sujets d’étude et ne sont pas des résultats cliniques établis."
+    }
+  ],
+  "synergies": [
+    {
+      "title": "NAD+",
+      "text": "Soutien énergétique. Voir la fiche & ajouter →"
+    },
+    {
+      "title": "CoQ10",
+      "text": "Production d'énergie cellulaire."
+    },
+    {
+      "title": "Oméga-3",
+      "text": "Soutien métabolique et anti-inflammatoire."
+    },
+    {
+      "title": "Magnésium",
+      "text": "Fonction musculaire et récupération."
+    },
+    {
+      "title": "Activité physique",
+      "text": "Stimule l'adaptation mitochondriale."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "text": "Les informations relatives à la tolérance proviennent de données limitées et ne permettent pas de caractériser complètement le profil de sécurité."
+    },
+    {
+      "text": "Des sensations transitoires de chaleur ou de rougeur ont été rapportées dans certains travaux."
+    },
+    {
+      "text": "Une fatigue passagère ou un inconfort digestif léger peuvent être mentionnés dans les observations disponibles."
+    },
+    {
+      "text": "Des réactions locales au point d’administration peuvent survenir dans les contextes expérimentaux."
+    },
+    {
+      "text": "Les interactions possibles avec la régulation du glucose justifient une interprétation prudente des données métaboliques."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Qu'est-ce que MOTS-c ?",
+      "level": 2,
+      "position": 1,
+      "text": "MOTS-c (Mitochondrial Open Reading Frame of the 12S rRNA type-c) est un peptide mitochondrial naturellement présent dans l'organisme, jouant un rôle clé dans la régulation du métabolisme énergétique, de l'homéostasie métabolique et de la composition corporelle.\n- Peptide mitochondrial endogène codé dans l'ADN mitochondrial.\n- Agit comme un signal métabolique systémique entre les mitochondries et le noyau cellulaire.\n- Régule le métabolisme énergétique et favorise l'utilisation des graisses.\n- Améliore la sensibilité à l'insuline.\n- Soutient la santé métabolique globale."
+    },
+    {
+      "title": "Cibles et effets métaboliques",
+      "level": 2,
+      "position": 2,
+      "text": "- Active l'AMPK, régulateur majeur de l'énergie cellulaire et de la longévité.\n- Action systémique sur plusieurs tissus clés : muscle, foie, tissu adipeux, pancréas et système nerveux.\n- Favorise l'oxydation des graisses comme source d'énergie principale.\n- Améliore la sensibilité à l'insuline et le contrôle glycémique.\n- Augmente la biogenèse et l'efficacité des mitochondries (production d'ATP).\n- Peptide endogène bien toléré, sans effet androgénique ni stimulant."
+    }
+  ],
+  "sourceInfo": {
+    "id": 4,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/mots-c",
+    "sourceSlug": "mots-c",
+    "sourceSku": "MS",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Métabolisme cellulaire & Énergie",
+    "editorialCategory": "Métabolisme & Composition corporelle",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 10,
+    "documentId": "arigpb9ytitsc8zk3dhmpt8h",
+    "slug": "metabolisme-composition-corporelle",
+    "label": "Métabolisme & composition corporelle",
+    "icon": "scale",
+    "translations": {
+      "en": {
+        "label": "Metabolism & body composition"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.724Z",
+    "updatedAt": "2026-11-16T17:36:16.724Z",
+    "publishedAt": "2026-11-16T17:36:16.705Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 17,
+      "label": "10 mg",
+      "price": 34.99,
+      "image": {
+        "id": 120,
+        "documentId": "yvrm7s739cjhfeccj7h2w9uo",
+        "name": "7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6.png",
+            "hash": "large_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6",
+            "mime": "image/png",
+            "name": "large_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+            "path": null,
+            "size": 1779.03,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1779030
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6.png",
+            "hash": "small_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6",
+            "mime": "image/png",
+            "name": "small_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+            "path": null,
+            "size": 503.32,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 503324
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6.png",
+            "hash": "medium_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6",
+            "mime": "image/png",
+            "name": "medium_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+            "path": null,
+            "size": 1058.2,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1058196
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6.png",
+            "hash": "thumbnail_7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6",
+            "mime": "image/png",
+            "name": "thumbnail_7D89CA93-C1B9-4356-B006-3204C1D2DE46.png",
+            "path": null,
+            "size": 60.22,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60220
+          }
+        },
+        "hash": "7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 621.04,
+        "url": "/uploads/7_D89_CA_93_C1_B9_4356_B006_3204_C1_D2_DE_46_bbb79bfee6.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T19:00:43.302Z",
+        "updatedAt": "2026-11-17T19:00:43.302Z",
+        "publishedAt": "2026-11-17T19:00:43.303Z"
+      }
+    },
+    {
+      "id": 18,
+      "label": "20 mg",
+      "price": 49.99,
+      "image": {
+        "id": 121,
+        "documentId": "eevs7lcd8eb17pxzp3zfgb74",
+        "name": "EDE53D4F-3531-4A05-BD23-30EF25E43250.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7.png",
+            "hash": "large_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7",
+            "mime": "image/png",
+            "name": "large_EDE53D4F-3531-4A05-BD23-30EF25E43250.png",
+            "path": null,
+            "size": 1740.76,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1740762
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7.png",
+            "hash": "small_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7",
+            "mime": "image/png",
+            "name": "small_EDE53D4F-3531-4A05-BD23-30EF25E43250.png",
+            "path": null,
+            "size": 497.71,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 497706
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7.png",
+            "hash": "medium_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7",
+            "mime": "image/png",
+            "name": "medium_EDE53D4F-3531-4A05-BD23-30EF25E43250.png",
+            "path": null,
+            "size": 1039.85,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1039854
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7.png",
+            "hash": "thumbnail_EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7",
+            "mime": "image/png",
+            "name": "thumbnail_EDE53D4F-3531-4A05-BD23-30EF25E43250.png",
+            "path": null,
+            "size": 60.21,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60206
+          }
+        },
+        "hash": "EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 620.7,
+        "url": "/uploads/EDE_53_D4_F_3531_4_A05_BD_23_30_EF_25_E43250_e616d485f7.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T19:02:40.539Z",
+        "updatedAt": "2026-11-17T19:02:40.539Z",
+        "publishedAt": "2026-11-17T19:02:40.540Z"
+      }
+    },
+    {
+      "id": 19,
+      "label": "40 mg",
+      "price": 89.99,
+      "image": {
+        "id": 122,
+        "documentId": "w39j0tojnailbu0br0mukzr9",
+        "name": "A2B7722C-6E71-4113-BF5E-BB989FE05EEA.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780.png",
+            "hash": "large_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780",
+            "mime": "image/png",
+            "name": "large_A2B7722C-6E71-4113-BF5E-BB989FE05EEA.png",
+            "path": null,
+            "size": 1720.74,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1720742
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780.png",
+            "hash": "small_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780",
+            "mime": "image/png",
+            "name": "small_A2B7722C-6E71-4113-BF5E-BB989FE05EEA.png",
+            "path": null,
+            "size": 491.49,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 491485
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780.png",
+            "hash": "medium_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780",
+            "mime": "image/png",
+            "name": "medium_A2B7722C-6E71-4113-BF5E-BB989FE05EEA.png",
+            "path": null,
+            "size": 1028.92,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1028916
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780.png",
+            "hash": "thumbnail_A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780",
+            "mime": "image/png",
+            "name": "thumbnail_A2B7722C-6E71-4113-BF5E-BB989FE05EEA.png",
+            "path": null,
+            "size": 59.82,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 59822
+          }
+        },
+        "hash": "A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 600.2,
+        "url": "/uploads/A2_B7722_C_6_E71_4113_BF_5_E_BB_989_FE_05_EEA_8813f0b780.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-17T19:04:45.580Z",
+        "updatedAt": "2026-11-17T19:04:45.580Z",
+        "publishedAt": "2026-11-17T19:04:45.580Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 4,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "Le matin, souvent à jeun ; peut être intégré autour d'une activité physique selon les objectifs. La régularité est plus importante que le dosage élevé.",
+    "halfLife": "Demi-vie plasmatique courte (estimée à 30-60 min chez l'animal) ; le signal métabolique (voie AMPK) se prolonge bien au-delà de la présence du peptide dans le sang.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n2.5 mg\nUsage courant\nDosage le plus utilisé\n5 mg\nÉlevé\nUtilisateurs expérimentés\n10 mg\nCycle 12 sem. + 4 pause\nTiming Le matin, souvent à jeun ; peut être intégré autour d'une activité physique selon les objectifs. La régularité est plus importante que le dosage élevé.\nDemi-vie Demi-vie plasmatique courte (estimée à 30-60 min chez l'animal) ; le signal métabolique (voie AMPK) se prolonge bien au-delà de la présence du peptide dans le sang.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/mots-c#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 10,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 11,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "5 mg",
+        "valueMin": 5,
+        "valueMax": 5,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 12,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "10 mg",
+        "valueMin": 10,
+        "valueMax": 10,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 1,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=mots-c",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 5,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Commencer bas (2,5 mg) pour évaluer la réponse individuelle avant toute augmentation.\n- Usage courant 5 mg ; utilisateurs avancés jusqu'à 10 mg (répartis sur 2 injections).\n- Fréquence décrite : 2 à 3 injections par semaine plutôt que des doses quotidiennes élevées.\n- Cycles courants de 4 à 12 semaines, suivis de pauses de 2 à 4 semaines.\n- Matin à jeun ou avant l'entraînement : fenêtres décrites ; la régularité prime sur le timing."
+      },
+      {
+        "id": 6,
+        "title": "Signes d'une utilisation efficace",
+        "text": "- Énergie plus stable au quotidien.\n- Amélioration de l'endurance et de la performance.\n- Récupération facilitée après l'effort.\n- Meilleure tolérance à l'effort.\n- Sensation de vitalité et de bien-être accrues."
+      }
+    ],
+    "extraStats": []
+  }
+}

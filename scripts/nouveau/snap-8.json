@@ -1,0 +1,664 @@
+{
+  "id": 55,
+  "documentId": "j2tmncp52cqjvm1dugddk1so",
+  "slug": "snap-8",
+  "name": "SNAP-8",
+  "description": "Peptide cosmétique de huit acides aminés, l’acétyl octapeptide-3 est étudié comme actif topique susceptible d’influencer les mécanismes moléculaires associés aux micro-contractions du visage.",
+  "short": null,
+  "price": 35,
+  "featured": false,
+  "subtitle": "Acétyl Octapeptide-3 (Acetyl Glutamyl Octapeptide)",
+  "status": null,
+  "intro": "Le SNAP-8, également appelé acétyl octapeptide-3, est un peptide cosmétique apparenté à l’Argireline et composé de huit acides aminés. Il est étudié pour son interaction potentielle avec le complexe SNARE, impliqué dans la libération des neurotransmetteurs. Son intérêt en cosmétique porte sur la modulation théorique des contractions répétées associées aux rides d’expression. Les données disponibles ne permettent pas de le considérer comme un traitement médical ni de garantir un effet visible. Produit destiné exclusivement à la recherche.",
+  "purityNote": "La pureté mesurée par HPLC correspond à la proportion du peptide cible détectée dans l’échantillon, et non à la quantité nette de peptide contenue dans le flacon. La masse totale peut aussi comprendre des sels ou des contre-ions, notamment l’acétate ou le TFA. Cette différence doit être prise en compte lors de l’interprétation des données analytiques et des informations de concentration après préparation.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "SNAP-8, also known as acetyl octapeptide-3, is an eight-amino-acid cosmetic peptide related to Argireline. It has been investigated for a possible interaction with the SNARE complex, which participates in neurotransmitter release. Its cosmetic research interest concerns the theoretical modulation of repeated contractions associated with expression lines. Current information does not establish it as a medical treatment or guarantee a visible outcome. Intended for research purposes only.",
+      "dosage": {
+        "notes": [],
+        "timing": "Apply daily, morning and evening, to clean, dry skin",
+        "halfLife": "Not applicable for topical use: a cosmetic peptide that acts locally on the skin, with no significant systemic exposure; the concept of plasma half-life does not apply.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "applicationText": "Product for topical application — no reconstitution or injection required. Follow the supplier’s instructions for use to prepare the serum or cream formulation.",
+        "relatedSections": [
+          {
+            "text": "SNAP-8 is supplied as a freeze-dried powder for topical use only: it must never be injected.\n- The freeze-dried powder (10 mg) is dissolved in an aqueous base or a neutral serum to produce a concentrated stock solution.\n- This stock solution is then incorporated at a concentration of 3 to 10 per cent into a final cream or serum, depending on the desired concentration.\n- Never inject: SNAP-8 is formulated exclusively for external cutaneous application.\n- Gently swirl the vial during reconstitution, without shaking the solution vigorously.\n- Store the reconstituted preparation in the fridge and use it within a limited timeframe to preserve the stability of the peptide.",
+            "title": "Preparation and application of the serum"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Avoid experimental application to damaged, irritated, eczematous skin or skin affected by an active condition."
+        },
+        {
+          "text": "Do not use where there is a known allergy or previous reaction to this ingredient or any component of the formulation."
+        },
+        {
+          "text": "Avoid contact with the eyes, mucous membranes and the areas immediately surrounding them."
+        },
+        {
+          "text": "During pregnancy or breastfeeding, insufficient data are available to establish safety; seek professional advice."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "title": "Early cosmetic peptides targeting SNARE",
+          "text": "Lipotec, a Barcelona-based company, developed Argireline, a cosmetic hexapeptide associated with research on the SNARE complex and a reference compound in this peptide family."
+        },
+        {
+          "title": "Development of the octapeptide",
+          "text": "SNAP-8 was introduced as a longer analogue made up of eight amino acids and designed from a region of the SNAP-25 protein."
+        },
+        {
+          "title": "Proposed molecular rationale",
+          "text": "Its research rationale centres on a hypothesised interaction with the SNARE complex, a mechanism explored in the context of repeated facial contractions."
+        },
+        {
+          "title": "Company transition",
+          "text": "Lipotec later became part of Lubrizol Life Science, which continued the ingredient’s presence in the cosmetic-formulation sector."
+        },
+        {
+          "title": "Use in cosmetic skincare",
+          "text": "SNAP-8 is marketed as a topical cosmetic ingredient. Cosmetic-ingredient status is not therapeutic authorisation or confirmation of clinical benefits."
+        }
+      ],
+      "storage": [
+        {
+          "label": "Lyophilised powder",
+          "text": "Follow the manufacturer’s storage specifications and protect the powder from moisture, heat and light."
+        },
+        {
+          "label": "Formulation after incorporation",
+          "text": "Serum or cream stability depends on the finished formula and its preservation system; use validated stability data."
+        },
+        {
+          "label": "Appearance checks",
+          "text": "Do not use a preparation with an unusual change in colour, odour or appearance; shelf life must be established for each formulation."
+        }
+      ],
+      "handling": [
+        {
+          "text": "Review the supplier’s specifications and confirm that the ingredient is compatible with the intended formulation before handling."
+        },
+        {
+          "text": "For experimental cosmetic formulation work, avoid contact with the eyes and mucous membranes and follow precautions applicable to raw materials."
+        },
+        {
+          "text": "Concentrations quoted in commercial material should not be treated as usage recommendations; they require assessment within the formulation and its regulatory context."
+        },
+        {
+          "text": "Record the complete composition of the finished product, including other active ingredients that may affect skin tolerance."
+        },
+        {
+          "text": "Keep the raw material under the storage conditions specified by the supplier and minimise exposure to light and moisture."
+        }
+      ],
+      "subtitle": "Acetyl Octapeptide-3 (Acetyl Glutamyl Octapeptide)",
+      "timeline": [
+        {
+          "period": "Initial phase",
+          "text": "This period may be used to document formulation stability and tolerance within an appropriate evaluation setting; no skin effect is guaranteed."
+        },
+        {
+          "period": "Intermediate follow-up",
+          "text": "Any observations should be recorded against predefined criteria, without automatically attributing visible changes to SNAP-8 alone."
+        },
+        {
+          "period": "Extended assessment",
+          "text": "Duration, concentration and skin type may influence observations; available information does not support prediction of a uniform outcome."
+        },
+        {
+          "period": "Interpreting findings",
+          "text": "Conclusions require controlled and reproducible data. An indicative timeline is not evidence of efficacy or a treatment protocol."
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH₂ (Acetyl Octapeptide-3)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "1073.2 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "SNAP-8 has a sequence related to the N-terminal region of SNAP-25, a protein involved in the organisation of the SNARE complex."
+        },
+        {
+          "text": "Under the proposed model, this sequence similarity may allow competitive interaction with components involved in complex assembly."
+        },
+        {
+          "text": "The SNARE complex participates in synaptic-vesicle fusion and the release of neurotransmitters, including acetylcholine."
+        },
+        {
+          "text": "Modulation of these steps is being explored to understand a possible relationship with the intensity of repeated muscle contractions."
+        },
+        {
+          "text": "This proposed mechanism should not be equated with that of botulinum toxin; neither the extent nor the clinical relevance of a skin effect in humans is established by the molecular hypothesis alone."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "A peptide from the same family, investigated in a related molecular context; the value of combining them needs to be assessed in the specific formulation."
+        },
+        {
+          "text": "A humectant commonly used to support formula hydration; its presence does not demonstrate enhanced SNAP-8 activity."
+        },
+        {
+          "text": "A peptide studied in several skin-related research contexts. Combining it in a cosmetic formula requires compatibility and stability assessment."
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Research interest in expression lines",
+          "text": "Its potential interaction with SNARE-complex proteins has attracted interest in the study of micro-contractions associated with facial lines."
+        },
+        {
+          "title": "Investigated as a topical approach",
+          "text": "It is examined as an externally applied cosmetic ingredient and should not be equated with an injectable procedure or medical intervention."
+        },
+        {
+          "title": "A defined molecular target",
+          "text": "The peptide shares sequence features with a region of SNAP-25, a protein involved in the function of the SNARE complex."
+        },
+        {
+          "title": "Use in cosmetic formulations",
+          "text": "Its peptide structure allows it to be investigated in topical vehicles such as serums and creams."
+        },
+        {
+          "title": "Potential formulation combinations",
+          "text": "It may be formulated alongside moisturising or antioxidant ingredients, although the superiority of such combinations has not been established."
+        },
+        {
+          "title": "Tolerance depends on the formula",
+          "text": "Skin response may vary with concentration, vehicle and other ingredients; general tolerability should not be assumed."
+        }
+      ],
+      "purityNote": "HPLC purity describes the proportion of the target peptide detected in a sample; it is not the same as the net amount of peptide in the vial. Total mass may also include salts or counter-ions, such as acetate or TFA. This distinction matters when interpreting analytical data and concentration information after preparation.",
+      "description": "An eight-amino-acid cosmetic peptide, acetyl octapeptide-3 is investigated as a topical ingredient that may influence molecular pathways associated with facial micro-contractions.",
+      "sideEffects": [
+        {
+          "text": "Redness, irritation or discomfort may occur depending on the concentration and the other components of the formulation."
+        },
+        {
+          "text": "Sensitive, compromised or dermatologically affected skin may be more reactive to cosmetic ingredients."
+        },
+        {
+          "text": "Sensitisation remains possible, even in the absence of a previous reaction."
+        },
+        {
+          "text": "Accidental contact with the eyes or mucous membranes may cause local irritation."
+        },
+        {
+          "text": "Combining the ingredient with exfoliating or otherwise irritating actives may affect overall tolerance; interactions need to be assessed for each formula."
+        },
+        {
+          "text": "No specific cosmetic outcome can be guaranteed, and this ingredient is not a substitute for medical care."
+        }
+      ],
+      "extraSections": [
+        {
+          "title": "What SNAP-8 is not",
+          "text": "- It is neither a medicine nor an injectable product.\n- It is not equivalent to botulinum toxin or a medical-aesthetic procedure.\n- A proposed molecular mechanism alone does not demonstrate a visible effect or clinical efficacy.\n- The information provided is descriptive and does not replace regulatory, toxicological or dermatological assessment."
+        },
+        {
+          "title": "Research context",
+          "text": "SNAP-8 is mainly described as a peptide ingredient for cosmetic formulations and for investigating mechanisms associated with expression lines.\n- It is of interest in research on topical peptides and the SNARE complex.\n- Any potential incorporation depends on compatibility with the cosmetic base and supplier data.\n- Tolerance and stability need to be assessed for each formulation.\n- This content is provided for informational and research purposes only."
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:24.672Z",
+  "updatedAt": "2026-11-24T20:03:17.477Z",
+  "publishedAt": "2026-11-24T20:03:17.051Z",
+  "image": {
+    "id": 96,
+    "documentId": "a4zjeq2llicmo1jslyk45e8v",
+    "name": "36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "large_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "large_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 1834.58,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1834576
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "small_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "small_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 518.48,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 518475
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "medium_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "medium_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 1090.84,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1090839
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+        "hash": "thumbnail_36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+        "mime": "image/png",
+        "name": "thumbnail_36520F07-CF99-41C0-AD6E-80664F3CB87A.png",
+        "path": null,
+        "size": 61.39,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 61387
+      }
+    },
+    "hash": "36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 640.98,
+    "url": "/uploads/36520_F07_CF_99_41_C0_AD_6_E_80664_F3_CB_87_A_4115fefe5b.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:42:25.808Z",
+    "updatedAt": "2026-11-16T22:42:25.808Z",
+    "publishedAt": "2026-11-16T22:42:25.808Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 83,
+      "label": "Séquence",
+      "value": "Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH2 (Acétyl Octapeptide-3)"
+    },
+    {
+      "id": 84,
+      "label": "Formule moléculaire",
+      "value": "C42H72N16O15S"
+    },
+    {
+      "id": 85,
+      "label": "Poids moléculaire",
+      "value": "1073.2 g/mol"
+    },
+    {
+      "id": 86,
+      "label": "N° CAS",
+      "value": "868844-74-0"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 229,
+      "title": "Piste de recherche sur les rides d’expression",
+      "text": "Son interaction potentielle avec des protéines du complexe SNARE suscite un intérêt pour l’étude des micro-contractions associées aux lignes du visage."
+    },
+    {
+      "id": 230,
+      "title": "Approche topique étudiée",
+      "text": "Il est examiné comme ingrédient cosmétique à application externe, sans être assimilé à une procédure injectable ou à un acte médical."
+    },
+    {
+      "id": 231,
+      "title": "Cible moléculaire documentée",
+      "text": "Le peptide présente une similarité de séquence avec une région de SNAP-25, protéine participant au fonctionnement du complexe SNARE."
+    },
+    {
+      "id": 232,
+      "title": "Intégration dans des formulations cosmétiques",
+      "text": "Sa forme peptidique permet son étude dans des matrices topiques telles que les sérums et les crèmes."
+    },
+    {
+      "id": 233,
+      "title": "Association avec d’autres actifs",
+      "text": "Des formulations peuvent l’associer à des ingrédients hydratants ou antioxydants, sans que la supériorité de ces combinaisons soit établie."
+    },
+    {
+      "id": 234,
+      "title": "Tolérance à évaluer selon la formule",
+      "text": "Le profil cutané dépend notamment de la concentration, du véhicule et des autres composants ; une tolérance générale ne peut être présumée."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 526,
+      "text": "Le SNAP-8 possède une séquence apparentée à l’extrémité N-terminale de SNAP-25, une protéine participant à l’organisation du complexe SNARE."
+    },
+    {
+      "id": 527,
+      "text": "Dans le modèle proposé, cette analogie de séquence pourrait permettre une interaction compétitive avec certains éléments impliqués dans l’assemblage du complexe."
+    },
+    {
+      "id": 528,
+      "text": "Le complexe SNARE intervient dans la fusion des vésicules synaptiques et la libération de neurotransmetteurs, dont l’acétylcholine."
+    },
+    {
+      "id": 529,
+      "text": "Une modulation de ces étapes est étudiée pour comprendre un éventuel lien avec l’intensité des contractions musculaires répétées."
+    },
+    {
+      "id": 530,
+      "text": "Ce mécanisme proposé ne doit pas être assimilé à celui de la toxine botulique ; l’efficacité et l’ampleur d’un effet cutané chez l’humain ne sont pas établies par cette seule hypothèse moléculaire."
+    }
+  ],
+  "history": [
+    {
+      "id": 95,
+      "year": "2002",
+      "title": "Premiers peptides cosmétiques ciblant SNARE",
+      "text": "Lipotec, entreprise basée à Barcelone, développe l’Argireline, un hexapeptide cosmétique associé aux recherches sur le complexe SNARE et qui constitue un composé de référence dans cette famille."
+    },
+    {
+      "id": 96,
+      "year": "2006",
+      "title": "Conception de l’octapeptide",
+      "text": "Le SNAP-8 est présenté comme un analogue plus long, constitué de huit acides aminés et conçu à partir d’une région de la protéine SNAP-25."
+    },
+    {
+      "id": 97,
+      "year": "2006",
+      "title": "Hypothèse d’action moléculaire",
+      "text": "Son intérêt repose sur l’hypothèse d’une interaction avec le complexe SNARE, mécanisme exploré dans le contexte des contractions faciales répétées."
+    },
+    {
+      "id": 98,
+      "year": "Années 2010",
+      "title": "Évolution de l’entreprise",
+      "text": "Lipotec rejoint ensuite Lubrizol Life Science, qui poursuit la présence de cet actif dans le secteur des ingrédients destinés aux formulations cosmétiques."
+    },
+    {
+      "id": 99,
+      "year": "Années 2020",
+      "title": "Utilisation dans les soins cosmétiques",
+      "text": "Le SNAP-8 est commercialisé comme ingrédient cosmétique topique. Son statut d’ingrédient ne constitue ni une autorisation thérapeutique ni une validation de bénéfices cliniques."
+    }
+  ],
+  "handling": [
+    {
+      "id": 531,
+      "text": "Consulter les spécifications du fournisseur et vérifier la compatibilité de l’ingrédient avec la formulation envisagée avant toute manipulation."
+    },
+    {
+      "id": 532,
+      "text": "Dans le cadre d’une formulation cosmétique expérimentale, éviter tout contact avec les yeux et les muqueuses et respecter les précautions propres aux matières premières."
+    },
+    {
+      "id": 533,
+      "text": "Ne pas extrapoler les concentrations mentionnées dans des documents commerciaux à une recommandation d’emploi ; elles doivent être évaluées dans le cadre de la formulation et de sa conformité."
+    },
+    {
+      "id": 534,
+      "text": "Documenter la composition complète du produit fini, notamment les autres actifs susceptibles d’influencer la tolérance cutanée."
+    },
+    {
+      "id": 535,
+      "text": "Maintenir la matière première dans les conditions de conservation indiquées par le fournisseur et limiter son exposition à la lumière et à l’humidité."
+    }
+  ],
+  "storage": [
+    {
+      "id": 77,
+      "label": "Poudre lyophilisée",
+      "text": "Respecter les conditions indiquées par le fabricant ; protéger la poudre de l’humidité, de la chaleur et de la lumière."
+    },
+    {
+      "id": 78,
+      "label": "Formulation après incorporation",
+      "text": "La stabilité du sérum ou de la crème dépend de la formule finale et de son système de conservation ; suivre les données de stabilité validées."
+    },
+    {
+      "id": 79,
+      "label": "Contrôle de l’aspect",
+      "text": "Ne pas utiliser une préparation présentant un changement inhabituel de couleur, d’odeur ou d’aspect ; la durée de conservation doit être établie pour chaque formulation."
+    }
+  ],
+  "safety": [
+    {
+      "id": 536,
+      "text": "Éviter toute application expérimentale sur une peau lésée, irritée, eczémateuse ou présentant une affection cutanée active."
+    },
+    {
+      "id": 537,
+      "text": "Ne pas utiliser en cas d’allergie connue ou de réaction antérieure à cet ingrédient ou à l’un des composants de la formulation."
+    },
+    {
+      "id": 538,
+      "text": "Éviter le contact avec les yeux, les muqueuses et les zones qui les entourent."
+    },
+    {
+      "id": 539,
+      "text": "En cas de grossesse ou d’allaitement, l’absence de données suffisantes ne permet pas de conclure à la sécurité d’utilisation ; demander un avis professionnel."
+    }
+  ],
+  "references": [
+    {
+      "id": 73,
+      "label": "Recherche PubMed : acetyl octapeptide-3",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=acetyl+octapeptide-3"
+    },
+    {
+      "id": 74,
+      "label": "Recherche PubMed : argireline wrinkle peptide",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=argireline+wrinkle+peptide"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 94,
+      "number": "01",
+      "period": "Phase initiale",
+      "text": "Cette période peut servir à documenter la stabilité de la formulation et sa tolérance dans un cadre d’évaluation approprié ; aucun effet cutané n’est garanti."
+    },
+    {
+      "id": 95,
+      "number": "02",
+      "period": "Suivi intermédiaire",
+      "text": "Les observations éventuelles doivent être consignées selon des critères définis, sans attribuer automatiquement les changements visibles au seul SNAP-8."
+    },
+    {
+      "id": 96,
+      "number": "03",
+      "period": "Évaluation prolongée",
+      "text": "La durée, la concentration et le type de peau peuvent influencer les observations ; les données disponibles ne permettent pas de prédire un résultat uniforme."
+    },
+    {
+      "id": 97,
+      "number": "04",
+      "period": "Interprétation des résultats",
+      "text": "Toute conclusion nécessite des données contrôlées et reproductibles. Une chronologie indicative ne constitue pas une preuve d’efficacité ni un protocole de traitement."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 235,
+      "title": "Argireline (Acétyl Hexapeptide-8)",
+      "text": "Peptide de la même famille étudié dans un contexte moléculaire voisin ; l’intérêt d’une association doit être évalué dans la formulation concernée."
+    },
+    {
+      "id": 236,
+      "title": "Acide hyaluronique",
+      "text": "Ingrédient humectant utilisé pour contribuer à l’hydratation de la formule ; sa présence ne démontre pas une potentialisation de l’activité du SNAP-8."
+    },
+    {
+      "id": 237,
+      "title": "GHK-Cu",
+      "text": "Peptide étudié dans différents contextes liés à la peau. Une association dans une formule cosmétique nécessite une vérification de compatibilité et de stabilité."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 540,
+      "text": "Une rougeur, une irritation ou une sensation d’inconfort peut survenir selon la concentration et les composants de la formulation."
+    },
+    {
+      "id": 541,
+      "text": "Les peaux sensibles, fragilisées ou présentant une dermatose peuvent réagir plus facilement aux ingrédients cosmétiques."
+    },
+    {
+      "id": 542,
+      "text": "Une réaction de sensibilisation reste possible, même si elle n’a pas été observée auparavant."
+    },
+    {
+      "id": 543,
+      "text": "Un contact accidentel avec les yeux ou les muqueuses peut provoquer une irritation locale."
+    },
+    {
+      "id": 544,
+      "text": "L’association avec des exfoliants ou d’autres actifs irritants peut modifier la tolérance globale ; les interactions doivent être évaluées pour chaque formule."
+    },
+    {
+      "id": 545,
+      "text": "Aucun résultat esthétique précis ne peut être garanti et l’ingrédient ne remplace pas une prise en charge médicale."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 47,
+      "title": "Ce que le SNAP-8 n’est pas",
+      "level": 2,
+      "position": 1,
+      "text": "- Il ne s’agit ni d’un médicament ni d’un produit injectable.\n- Il ne constitue pas un équivalent de la toxine botulique ou d’un acte de médecine esthétique.\n- Un mécanisme moléculaire proposé ne suffit pas à démontrer un effet visible ou une efficacité clinique.\n- Les informations présentées sont documentaires et ne remplacent pas une évaluation réglementaire, toxicologique ou dermatologique."
+    },
+    {
+      "id": 48,
+      "title": "Contexte d’étude",
+      "level": 2,
+      "position": 2,
+      "text": "Le SNAP-8 est principalement décrit comme un ingrédient peptidique destiné aux formulations cosmétiques et à l’étude de mécanismes associés aux rides d’expression.\n- Il intéresse les travaux portant sur les peptides topiques et le complexe SNARE.\n- Son incorporation éventuelle dépend de la compatibilité avec la base cosmétique et des données du fournisseur.\n- La tolérance et la stabilité doivent être évaluées pour chaque formulation.\n- Ce contenu est fourni à des fins documentaires et de recherche uniquement."
+    }
+  ],
+  "sourceInfo": {
+    "id": 25,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/snap-8",
+    "sourceSlug": "snap-8",
+    "sourceSku": "NP810",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Esthétique & Cosmétique",
+    "editorialCategory": "Peau & Esthétique",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 14,
+    "documentId": "p1b3fef8xe4fbi5slwec9hgv",
+    "slug": "peau-esthetique",
+    "label": "Peau & esthétique",
+    "icon": "droplet",
+    "translations": {
+      "en": {
+        "label": "Skin & Beauty"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.801Z",
+    "updatedAt": "2026-11-16T17:36:16.801Z",
+    "publishedAt": "2026-11-16T17:36:16.798Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 25,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "Application quotidienne, matin et soir, sur peau propre et sèche",
+    "halfLife": "Sans objet en usage topique : peptide cosmétique à action locale sur la peau, sans exposition systémique significative ; la notion de demi-vie plasmatique ne s'applique pas.",
+    "applicationText": "Produit à application cutanée — aucune reconstitution ni injection requise. Suivez le mode d'emploi du fournisseur pour la formulation en sérum ou en crème.",
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n3 %\nUsage courant\nDosage le plus utilisé\n3–5 %\nÉlevé\nUtilisateurs expérimentés\n10 %\nCycle 12 sem. + 4 pause\nTiming Application quotidienne, matin et soir, sur peau propre et sèche\nDemi-vie Sans objet en usage topique : peptide cosmétique à action locale sur la peau, sans exposition systémique significative ; la notion de demi-vie plasmatique ne s'applique pas.\nApplication\nProduit à application cutanée — aucune reconstitution ni injection requise. Suivez le mode d'emploi du fournisseur pour la formulation en sérum ou en crème.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/snap-8#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 73,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "3 %",
+        "valueMin": 3,
+        "valueMax": 3,
+        "unit": "%",
+        "position": 1
+      },
+      {
+        "id": 74,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "3–5 %",
+        "valueMin": 3,
+        "valueMax": 5,
+        "unit": "%",
+        "position": 2
+      },
+      {
+        "id": 75,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "10 %",
+        "valueMin": 10,
+        "valueMax": 10,
+        "unit": "%",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": null,
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 41,
+        "title": "Préparation et application du sérum",
+        "text": "Le SNAP-8 est fourni sous forme de poudre lyophilisée à visée topique uniquement : il n'est jamais injecté.\n- La poudre lyophilisée (10 mg) se dissout dans une base aqueuse ou un sérum neutre pour obtenir une solution mère concentrée.\n- Cette solution mère est ensuite incorporée à hauteur de 3 à 10% dans une crème ou un sérum final, selon la concentration recherchée.\n- Ne jamais injecter : le SNAP-8 est formulé exclusivement pour une application cutanée externe.\n- Faire tourner délicatement le flacon lors de la reconstitution, sans agiter fortement la solution.\n- Conserver la préparation reconstituée au réfrigérateur et l'utiliser dans un délai limité pour préserver la stabilité du peptide."
+      }
+    ],
+    "extraStats": []
+  }
+}

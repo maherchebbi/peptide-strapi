@@ -1,0 +1,1210 @@
+{
+  "id": 39,
+  "documentId": "x2y15lkabgbkmpw5qvy0tzel",
+  "slug": "tirzepatide",
+  "name": "Tirzépatide",
+  "description": "Molécule qui stimule à la fois les récepteurs GIP et GLP-1. Elle est étudiée pour son action sur la satiété, sur la sécrétion d’insuline dépendante du glucose et sur le métabolisme énergétique.",
+  "short": "Peptide qui active en même temps les récepteurs GIP et GLP-1, deux incrétines impliquées dans la régulation de la glycémie et de l’appétit.",
+  "price": null,
+  "featured": false,
+  "subtitle": "Agoniste double des récepteurs d’incrétines GIP / GLP-1",
+  "status": null,
+  "intro": "Le tirzépatide stimule deux récepteurs d’incrétines, GIP et GLP-1, qui participent à la régulation de la glycémie et de l’appétit. Les travaux le décrivent comme agissant sur la satiété, sur la libération d’insuline en fonction du taux de glucose et sur le métabolisme de l’énergie. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté HPLC indique la part de peptide visé par rapport aux impuretés détectées dans l’échantillon. Elle ne correspond pas à la teneur réelle en peptide : la masse du flacon comprend aussi des sels et des contre-ions (acétate, TFA). Il faut en tenir compte pour lire correctement le dosage affiché et pour calculer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Length",
+          "value": "39 amino acids",
+          "note": "Modified peptide (2× Aib, Lys20 acylated with a C20 diacid)"
+        },
+        {
+          "label": "Targets",
+          "value": "GIP and GLP-1 receptors",
+          "note": "Dual incretin agonist"
+        },
+        {
+          "label": "Half-life",
+          "value": "~5 days",
+          "note": "Compatible with once-weekly administration"
+        },
+        {
+          "label": "Status",
+          "value": "FDA-approved",
+          "note": "Mounjaro (2022) and Zepbound (2023); offered here as a research compound"
+        }
+      ],
+      "intro": "Tirzepatide stimulates two incretin receptors, GIP and GLP-1, which take part in regulating blood glucose and appetite. Research describes it as acting on satiety, on insulin release according to glucose level and on energy metabolism. For laboratory research use only.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "We stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "A fixed day each week (in the evening for tolerance)",
+        "halfLife": "~5 days (~120 hours) — suitable for a single weekly injection",
+        "cycleLabel": "12 weeks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "Tirzepatide has a long half-life (~5 days). The overall effect develops gradually over several weeks at a constant dose. It is essential to increase the dose in stages, to allow the body to adapt, and to avoid rapid increases, which exacerbate gastrointestinal side effects.",
+            "title": "Accumulation logic"
+          },
+          {
+            "text": "- Positive effects: natural feeling of fullness, steady energy levels, healthy digestion, gradual weight loss.\n- Areas for adjustment: severe tiredness, dizziness/headaches, muscle cramps, persistent nausea, complete loss of appetite.",
+            "title": "Signs to look out for"
+          },
+          {
+            "text": "Consistency in daily life takes precedence over occasional bursts of intensity. We make adjustments based on data (weight, waist circumference, hunger, energy levels) rather than emotions.",
+            "title": "Golden Rule"
+          },
+          {
+            "text": "- Insufficient weight loss / plateau → increase to the next dose level (usually +2.5 mg) after ~4 weeks of tolerance.\n- Weight loss too rapid (> 1 per cent per week) → maintain the current dose or increase calorie intake.\n- Troublesome side effects → remain at the current level for longer, or even go back one level.",
+            "title": "Suggested adjustment scale (for guidance only)"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Weeks 1–4",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 5–8",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 9–12",
+            "durationLabel": "4 weeks"
+          },
+          {
+            "periodLabel": "Weeks 13–16",
+            "durationLabel": "4 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: avoid."
+        },
+        {
+          "text": "Personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN 2): contraindicated."
+        },
+        {
+          "text": "History of pancreatitis, gallbladder disease, gastroparesis or a severe digestive disorder: use with caution."
+        },
+        {
+          "text": "Interactions: risk of hypoglycaemia with insulin or sulphonylureas; slowed gastric emptying may lower the effectiveness of oral contraceptives and change the absorption of other medicines."
+        },
+        {
+          "text": "Known hypersensitivity to tirzepatide or any of its excipients."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "title": "Phase 3 trials begin",
+          "text": "The SURPASS (diabetes) and SURMOUNT (obesity) programmes start; the SURMOUNT-1 trial assesses tirzepatide over 72 weeks."
+        },
+        {
+          "title": "FDA clearance in diabetes",
+          "text": "On 13 May 2022 the FDA approves tirzepatide, sold as Mounjaro, in type 2 diabetes."
+        },
+        {
+          "title": "SURMOUNT-1 results",
+          "text": "The SURMOUNT-1 trial, run in obesity, reports weight loss of about 21% at the 15 mg dose after 72 weeks."
+        },
+        {
+          "title": "FDA clearance in obesity",
+          "text": "On 8 November 2023 the FDA approves the same molecule as Zepbound for weight management."
+        },
+        {
+          "title": "Wider indications",
+          "text": "Further indications are approved, notably obstructive sleep apnoea associated with obesity."
+        }
+      ],
+      "storage": [
+        {
+          "label": "Before reconstitution (freeze-dried powder)",
+          "text": "In the fridge (2–8 °C), away from light; short spells at room temperature during transport are tolerated."
+        },
+        {
+          "label": "After reconstitution",
+          "text": "In the fridge (2–8 °C); generally to be used within about 4 weeks (28 days)."
+        },
+        {
+          "label": "Note",
+          "text": "Do not freeze or shake hard, and keep away from heat and direct light."
+        }
+      ],
+      "handling": [
+        {
+          "text": "Build exposure gradually: wait about 4 weeks at each step before increasing it."
+        },
+        {
+          "text": "Give the injection on the same day each week to keep levels steady."
+        },
+        {
+          "text": "Keep well hydrated and take enough electrolytes (sodium, potassium, magnesium)."
+        },
+        {
+          "text": "Split food into 4 to 6 small meals to ease nausea."
+        },
+        {
+          "text": "Put protein first (1.6 to 2.2 g/kg) to protect lean mass."
+        },
+        {
+          "text": "Record symptoms, meals, fluid intake, weight and sleep in a diary."
+        }
+      ],
+      "subtitle": "Dual agonist of the GIP and GLP-1 incretin receptors",
+      "timeline": [
+        {
+          "period": "Weeks 1–4",
+          "text": "Starting dose (2.5 mg): appetite falls; some digestive upset at the outset is possible."
+        },
+        {
+          "period": "Weeks 5–8",
+          "text": "Higher dose: a clearer feeling of fullness, steadier energy and the first loss of fat mass."
+        },
+        {
+          "period": "Weeks 9+",
+          "text": "Ongoing progress: more regular weight loss and better control of portions and cravings."
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Modified 39-mer (2× Aib, acylated Lys20 C20 diacid; C-terminal amide)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "4813.53 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "GLP-1: activates POMC/CART neurons (satiety), dampens NPY/AgRP neurons (hunger) and slows gastric emptying."
+        },
+        {
+          "text": "GIP: amplifies the glucose-dependent insulin response and modulates lipid metabolism."
+        },
+        {
+          "text": "Activating GIP and GLP-1 at once produces a synergistic effect on blood glucose and appetite, greater than with a GLP-1 agonist on its own."
+        },
+        {
+          "text": "Its long half-life (~5 days) causes gradual build-up: steady state is reached after roughly 4 weeks at a stable dose."
+        },
+        {
+          "text": "Insulin secretion depends on glucose: the effect adjusts to blood sugar, which limits the risk of hypoglycaemia when used alone."
+        }
+      ],
+      "synergies": [
+        {
+          "title": "Electrolytes",
+          "text": "Sodium, potassium and magnesium help prevent tiredness, cramps and headaches."
+        },
+        {
+          "title": "Protein",
+          "text": "It helps keep lean mass during a calorie deficit."
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Reduced appetite",
+          "text": "Acts on the central satiety signals to ease the feeling of hunger."
+        },
+        {
+          "title": "Steadier blood glucose",
+          "text": "Promotes insulin secretion according to glucose level and improves insulin sensitivity."
+        },
+        {
+          "title": "Longer-lasting fullness",
+          "text": "Slows the emptying of the stomach, which prolongs the feeling of being full."
+        },
+        {
+          "title": "Body composition",
+          "text": "Helps reduce fat mass when combined with a calorie deficit."
+        },
+        {
+          "title": "Weight loss",
+          "text": "In the SURMOUNT-1 trial, weight loss reaches about 21% at the 15 mg dose over 72 weeks."
+        },
+        {
+          "title": "Dual action on incretins",
+          "text": "Activating GIP and GLP-1 together gives an effect on blood glucose and appetite described as stronger than that of a GLP-1 agonist alone."
+        }
+      ],
+      "purityNote": "HPLC purity gives the share of the target peptide relative to the impurities detected in the sample. It does not equal the real peptide content: the vial’s mass also includes salts and counter-ions (acetate, TFA). This has to be taken into account to read the stated dose correctly and to work out the actual concentration after reconstitution.",
+      "description": "A molecule that stimulates both the GIP and GLP-1 receptors. It is studied for its action on satiety, on glucose-dependent insulin secretion and on energy metabolism.",
+      "sideEffects": [
+        {
+          "text": "Nausea, the most common effect, especially at the start or after a dose increase."
+        },
+        {
+          "text": "Diarrhoea or constipation, bloating, quick feeling of fullness, belching."
+        },
+        {
+          "text": "Headaches, passing tiredness, a marked drop in appetite."
+        },
+        {
+          "text": "Most digestive complaints fade within a few days to a few weeks as the body adapts."
+        },
+        {
+          "text": "To watch for, with medical advice if intense or persistent: repeated vomiting, severe abdominal pain, signs of pancreatitis, severe hypoglycaemia, particularly alongside other treatments."
+        }
+      ],
+      "extraSections": [],
+      "short": "A peptide that activates the GIP and GLP-1 receptors at the same time, two incretins involved in regulating blood glucose and appetite."
+    }
+  },
+  "createdAt": "2026-11-16T17:36:20.249Z",
+  "updatedAt": "2026-11-24T20:04:50.996Z",
+  "publishedAt": "2026-11-24T20:04:50.528Z",
+  "image": {
+    "id": 77,
+    "documentId": "h3qqcvt65jstka0hjoji6tsn",
+    "name": "C9DAA2FF-2844-4372-83B0-CE3A9246D6DA.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2.png",
+        "hash": "large_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2",
+        "mime": "image/png",
+        "name": "large_C9DAA2FF-2844-4372-83B0-CE3A9246D6DA.png",
+        "path": null,
+        "size": 1756.86,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1756858
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2.png",
+        "hash": "small_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2",
+        "mime": "image/png",
+        "name": "small_C9DAA2FF-2844-4372-83B0-CE3A9246D6DA.png",
+        "path": null,
+        "size": 498.54,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 498536
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2.png",
+        "hash": "medium_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2",
+        "mime": "image/png",
+        "name": "medium_C9DAA2FF-2844-4372-83B0-CE3A9246D6DA.png",
+        "path": null,
+        "size": 1048.23,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1048235
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2.png",
+        "hash": "thumbnail_C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2",
+        "mime": "image/png",
+        "name": "thumbnail_C9DAA2FF-2844-4372-83B0-CE3A9246D6DA.png",
+        "path": null,
+        "size": 59.91,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 59914
+      }
+    },
+    "hash": "C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 614.72,
+    "url": "/uploads/C9_DAA_2_FF_2844_4372_83_B0_CE_3_A9246_D6_DA_686cc45cc2.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:40:13.526Z",
+    "updatedAt": "2026-11-16T21:40:13.526Z",
+    "publishedAt": "2026-11-16T21:40:13.526Z"
+  },
+  "facts": [
+    {
+      "label": "Longueur",
+      "value": "39 acides aminés",
+      "note": "Peptide modifié (2× Aib, Lys20 acylée par un diacide C20)"
+    },
+    {
+      "label": "Cibles",
+      "value": "Récepteurs GIP et GLP-1",
+      "note": "Double agoniste d’incrétines"
+    },
+    {
+      "label": "Demi-vie",
+      "value": "~5 jours",
+      "note": "Compatible avec une administration hebdomadaire"
+    },
+    {
+      "label": "Statut",
+      "value": "Approuvé par la FDA",
+      "note": "Mounjaro (2022) et Zepbound (2023) ; proposé ici comme composé de recherche"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "39-mer modifié (2× Aib, Lys20 acylée C20 diacide ; amide C-terminal)"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C225H348N48O68"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "4813.53 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "2023788-19-2"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Appétit réduit",
+      "text": "Agit sur les signaux centraux de la satiété pour atténuer la sensation de faim."
+    },
+    {
+      "title": "Glycémie plus stable",
+      "text": "Favorise la sécrétion d’insuline selon le taux de glucose et améliore la sensibilité à l’insuline."
+    },
+    {
+      "title": "Satiété prolongée",
+      "text": "Ralentit la vidange de l’estomac, ce qui prolonge la sensation d’être rassasié."
+    },
+    {
+      "title": "Composition corporelle",
+      "text": "Contribue à diminuer la masse grasse lorsqu’il s’accompagne d’un déficit calorique."
+    },
+    {
+      "title": "Perte de poids",
+      "text": "Dans l’essai SURMOUNT-1, la perte de poids atteint environ 21 % avec la dose de 15 mg sur 72 semaines."
+    },
+    {
+      "title": "Double action sur les incrétines",
+      "text": "L’activation conjointe de GIP et de GLP-1 donne sur la glycémie et l’appétit un effet décrit comme plus marqué que celui d’un agoniste GLP-1 seul."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "GLP-1 : active les neurones POMC/CART (satiété), freine les neurones NPY/AgRP (faim) et ralentit la vidange gastrique."
+    },
+    {
+      "text": "GIP : amplifie la réponse insulinique dépendante du glucose et module le métabolisme des lipides."
+    },
+    {
+      "text": "L’activation simultanée de GIP et de GLP-1 produit sur la glycémie et l’appétit un effet synergique, supérieur à celui d’un agoniste GLP-1 seul."
+    },
+    {
+      "text": "Sa demi-vie longue (~5 jours) entraîne une accumulation progressive : l’état d’équilibre est atteint après environ 4 semaines à dose stable."
+    },
+    {
+      "text": "La sécrétion d’insuline dépend du glucose : l’effet s’ajuste à la glycémie, ce qui limite le risque d’hypoglycémie en monothérapie."
+    }
+  ],
+  "history": [
+    {
+      "year": "2019",
+      "title": "Lancement des essais de phase 3",
+      "text": "Les programmes SURPASS (diabète) et SURMOUNT (obésité) démarrent ; l’essai SURMOUNT-1 évalue le tirzépatide sur 72 semaines."
+    },
+    {
+      "year": "Mai 2022",
+      "title": "Autorisation FDA dans le diabète",
+      "text": "Le 13 mai 2022, la FDA autorise le tirzépatide, commercialisé sous le nom Mounjaro, dans le diabète de type 2."
+    },
+    {
+      "year": "2022",
+      "title": "Résultats de SURMOUNT-1",
+      "text": "L’essai SURMOUNT-1, mené dans l’obésité, rapporte une perte de poids d’environ 21 % avec la dose de 15 mg après 72 semaines."
+    },
+    {
+      "year": "Nov. 2023",
+      "title": "Autorisation FDA dans l’obésité",
+      "text": "Le 8 novembre 2023, la FDA autorise la même molécule sous le nom Zepbound pour la prise en charge du poids."
+    },
+    {
+      "year": "2024",
+      "title": "Élargissement des indications",
+      "text": "D’autres indications sont autorisées, notamment l’apnée obstructive du sommeil associée à l’obésité."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Monter en exposition progressivement : attendre environ 4 semaines à chaque palier avant de l’augmenter."
+    },
+    {
+      "text": "Réaliser l’injection le même jour chaque semaine pour garder des concentrations stables."
+    },
+    {
+      "text": "Veiller à une bonne hydratation et à un apport suffisant en électrolytes (sodium, potassium, magnésium)."
+    },
+    {
+      "text": "Répartir l’alimentation en 4 à 6 petits repas pour atténuer les nausées."
+    },
+    {
+      "text": "Donner la priorité aux protéines (1,6 à 2,2 g/kg) afin de préserver la masse maigre."
+    },
+    {
+      "text": "Noter dans un journal les symptômes, les repas, les apports en liquide, le poids et le sommeil."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Avant reconstitution (poudre lyophilisée)",
+      "text": "Au réfrigérateur (2–8 °C), à l’abri de la lumière ; de courtes périodes à température ambiante pendant le transport sont tolérées."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "Au réfrigérateur (2–8 °C) ; à utiliser en général sous environ 4 semaines (28 jours)."
+    },
+    {
+      "label": "Note",
+      "text": "Ne pas congeler, ne pas agiter vigoureusement, éloigner de la chaleur et de la lumière directe."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Grossesse et allaitement : à éviter."
+    },
+    {
+      "text": "Antécédent personnel ou familial de carcinome médullaire de la thyroïde (CMT) ou de néoplasie endocrinienne multiple de type 2 (NEM 2) : contre-indiqué."
+    },
+    {
+      "text": "Antécédent de pancréatite, maladie de la vésicule biliaire, gastroparésie ou trouble digestif sévère : à utiliser avec prudence."
+    },
+    {
+      "text": "Interactions : risque d’hypoglycémie avec l’insuline ou les sulfamides hypoglycémiants ; le ralentissement de la vidange gastrique peut réduire l’efficacité des contraceptifs oraux et modifier l’absorption d’autres médicaments."
+    },
+    {
+      "text": "Hypersensibilité connue au tirzépatide ou à l’un de ses excipients."
+    }
+  ],
+  "references": [
+    {
+      "label": "Tirzépatide — Drugs.com",
+      "href": "https://www.drugs.com/tirzepatide.html"
+    },
+    {
+      "label": "Tirzépatide — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Tirzepatide"
+    },
+    {
+      "label": "Recherche PubMed : tirzépatide, SURMOUNT",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=tirzepatide+SURMOUNT"
+    }
+  ],
+  "timeline": [
+    {
+      "number": "01",
+      "period": "Semaines 1-4",
+      "text": "Dose de départ (2,5 mg) : l’appétit diminue ; des troubles digestifs en début de traitement sont possibles."
+    },
+    {
+      "number": "02",
+      "period": "Semaines 5-8",
+      "text": "Dose augmentée : rassasiement plus net, énergie plus régulière, début de la perte de masse grasse."
+    },
+    {
+      "number": "03",
+      "period": "Semaines 9+",
+      "text": "Évolution : perte de poids plus régulière, meilleur contrôle des portions et des envies de manger."
+    }
+  ],
+  "synergies": [
+    {
+      "title": "Électrolytes",
+      "text": "Le sodium, le potassium et le magnésium aident à prévenir la fatigue, les crampes et les maux de tête."
+    },
+    {
+      "title": "Protéines",
+      "text": "Elles contribuent à conserver la masse maigre pendant un déficit calorique."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "text": "Nausées, effet le plus fréquent, surtout en début de traitement ou après une augmentation de dose."
+    },
+    {
+      "text": "Diarrhée ou constipation, ballonnements, sensation de satiété rapide, éructations."
+    },
+    {
+      "text": "Maux de tête, fatigue passagère, baisse marquée de l’appétit."
+    },
+    {
+      "text": "La plupart des troubles digestifs s’estompent en quelques jours à quelques semaines, le temps que l’organisme s’adapte."
+    },
+    {
+      "text": "À surveiller, avec avis médical s’ils sont intenses ou persistants : vomissements répétés, fortes douleurs abdominales, signes de pancréatite, hypoglycémie sévère, notamment en association avec d’autres traitements."
+    }
+  ],
+  "extraSections": [],
+  "sourceInfo": {
+    "id": 9,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tirzepatide",
+    "sourceSlug": "tirzepatide",
+    "sourceSku": "TR10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Perte de poids / GLP1",
+    "editorialCategory": "Métabolisme & Composition corporelle",
+    "sourceBadge": null,
+    "sourceStage": "FDA",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 10,
+    "documentId": "arigpb9ytitsc8zk3dhmpt8h",
+    "slug": "metabolisme-composition-corporelle",
+    "label": "Métabolisme & composition corporelle",
+    "icon": "scale",
+    "translations": {
+      "en": {
+        "label": "Metabolism & body composition"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.724Z",
+    "updatedAt": "2026-11-16T17:36:16.724Z",
+    "publishedAt": "2026-11-16T17:36:16.705Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 29,
+      "label": "10 mg",
+      "price": 34.99,
+      "image": {
+        "id": 145,
+        "documentId": "ujn0s76hkjwiicphixmbdorb",
+        "name": "tirzepatide-10.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_tirzepatide_10_56f3ee7353.jpeg",
+            "hash": "large_tirzepatide_10_56f3ee7353",
+            "mime": "image/jpeg",
+            "name": "large_tirzepatide-10.jpeg",
+            "path": null,
+            "size": 168.96,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 168955
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_tirzepatide_10_56f3ee7353.jpeg",
+            "hash": "small_tirzepatide_10_56f3ee7353",
+            "mime": "image/jpeg",
+            "name": "small_tirzepatide-10.jpeg",
+            "path": null,
+            "size": 57.42,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 57424
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_tirzepatide_10_56f3ee7353.jpeg",
+            "hash": "medium_tirzepatide_10_56f3ee7353",
+            "mime": "image/jpeg",
+            "name": "medium_tirzepatide-10.jpeg",
+            "path": null,
+            "size": 109.3,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 109295
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_tirzepatide_10_56f3ee7353.jpeg",
+            "hash": "thumbnail_tirzepatide_10_56f3ee7353",
+            "mime": "image/jpeg",
+            "name": "thumbnail_tirzepatide-10.jpeg",
+            "path": null,
+            "size": 9.46,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9464
+          }
+        },
+        "hash": "tirzepatide_10_56f3ee7353",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 219.53,
+        "url": "/uploads/tirzepatide_10_56f3ee7353.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:13:40.155Z",
+        "updatedAt": "2026-11-18T13:13:40.155Z",
+        "publishedAt": "2026-11-18T13:13:40.156Z"
+      }
+    },
+    {
+      "id": 30,
+      "label": "20 mg",
+      "price": 49.99,
+      "image": {
+        "id": 146,
+        "documentId": "ge553lb7163jk7j83pxb4jzv",
+        "name": "tirzepatide-20.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_tirzepatide_20_80d2ce9145.jpeg",
+            "hash": "large_tirzepatide_20_80d2ce9145",
+            "mime": "image/jpeg",
+            "name": "large_tirzepatide-20.jpeg",
+            "path": null,
+            "size": 170.86,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 170855
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_tirzepatide_20_80d2ce9145.jpeg",
+            "hash": "small_tirzepatide_20_80d2ce9145",
+            "mime": "image/jpeg",
+            "name": "small_tirzepatide-20.jpeg",
+            "path": null,
+            "size": 58.4,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 58403
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_tirzepatide_20_80d2ce9145.jpeg",
+            "hash": "medium_tirzepatide_20_80d2ce9145",
+            "mime": "image/jpeg",
+            "name": "medium_tirzepatide-20.jpeg",
+            "path": null,
+            "size": 110.42,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 110420
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_tirzepatide_20_80d2ce9145.jpeg",
+            "hash": "thumbnail_tirzepatide_20_80d2ce9145",
+            "mime": "image/jpeg",
+            "name": "thumbnail_tirzepatide-20.jpeg",
+            "path": null,
+            "size": 9.67,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9670
+          }
+        },
+        "hash": "tirzepatide_20_80d2ce9145",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 222.94,
+        "url": "/uploads/tirzepatide_20_80d2ce9145.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:13:53.748Z",
+        "updatedAt": "2026-11-18T13:13:53.748Z",
+        "publishedAt": "2026-11-18T13:13:53.749Z"
+      }
+    },
+    {
+      "id": 31,
+      "label": "30 mg",
+      "price": 64.99,
+      "image": {
+        "id": 147,
+        "documentId": "k3t31o4llkplij3uux3qtso9",
+        "name": "tirzepatide-30.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_tirzepatide_30_1f42913969.jpeg",
+            "hash": "large_tirzepatide_30_1f42913969",
+            "mime": "image/jpeg",
+            "name": "large_tirzepatide-30.jpeg",
+            "path": null,
+            "size": 174.96,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 174960
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_tirzepatide_30_1f42913969.jpeg",
+            "hash": "small_tirzepatide_30_1f42913969",
+            "mime": "image/jpeg",
+            "name": "small_tirzepatide-30.jpeg",
+            "path": null,
+            "size": 59.91,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 59907
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_tirzepatide_30_1f42913969.jpeg",
+            "hash": "medium_tirzepatide_30_1f42913969",
+            "mime": "image/jpeg",
+            "name": "medium_tirzepatide-30.jpeg",
+            "path": null,
+            "size": 113.1,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 113100
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_tirzepatide_30_1f42913969.jpeg",
+            "hash": "thumbnail_tirzepatide_30_1f42913969",
+            "mime": "image/jpeg",
+            "name": "thumbnail_tirzepatide-30.jpeg",
+            "path": null,
+            "size": 9.82,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9820
+          }
+        },
+        "hash": "tirzepatide_30_1f42913969",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 228.56,
+        "url": "/uploads/tirzepatide_30_1f42913969.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:14:08.687Z",
+        "updatedAt": "2026-11-18T13:14:08.687Z",
+        "publishedAt": "2026-11-18T13:14:08.687Z"
+      }
+    },
+    {
+      "id": 32,
+      "label": "40 mg",
+      "price": 89.99,
+      "image": {
+        "id": 148,
+        "documentId": "dsmi4r9cs7a8vu6v4jm8nwg0",
+        "name": "tirzepatide-40.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_tirzepatide_40_0a7fbfc205.jpeg",
+            "hash": "large_tirzepatide_40_0a7fbfc205",
+            "mime": "image/jpeg",
+            "name": "large_tirzepatide-40.jpeg",
+            "path": null,
+            "size": 179.01,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 179009
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_tirzepatide_40_0a7fbfc205.jpeg",
+            "hash": "small_tirzepatide_40_0a7fbfc205",
+            "mime": "image/jpeg",
+            "name": "small_tirzepatide-40.jpeg",
+            "path": null,
+            "size": 60.19,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 60191
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_tirzepatide_40_0a7fbfc205.jpeg",
+            "hash": "medium_tirzepatide_40_0a7fbfc205",
+            "mime": "image/jpeg",
+            "name": "medium_tirzepatide-40.jpeg",
+            "path": null,
+            "size": 114.93,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 114934
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_tirzepatide_40_0a7fbfc205.jpeg",
+            "hash": "thumbnail_tirzepatide_40_0a7fbfc205",
+            "mime": "image/jpeg",
+            "name": "thumbnail_tirzepatide-40.jpeg",
+            "path": null,
+            "size": 9.8,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9797
+          }
+        },
+        "hash": "tirzepatide_40_0a7fbfc205",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 234.97,
+        "url": "/uploads/tirzepatide_40_0a7fbfc205.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:14:25.086Z",
+        "updatedAt": "2026-11-18T13:14:25.086Z",
+        "publishedAt": "2026-11-18T13:14:25.087Z"
+      }
+    },
+    {
+      "id": 33,
+      "label": "50 mg",
+      "price": 109.99,
+      "image": {
+        "id": 149,
+        "documentId": "blmow9cvninfnhnvfp3po4su",
+        "name": "tirzepatide-50.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_tirzepatide_50_eb69f1dfd6.jpeg",
+            "hash": "large_tirzepatide_50_eb69f1dfd6",
+            "mime": "image/jpeg",
+            "name": "large_tirzepatide-50.jpeg",
+            "path": null,
+            "size": 175.23,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 175227
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_tirzepatide_50_eb69f1dfd6.jpeg",
+            "hash": "small_tirzepatide_50_eb69f1dfd6",
+            "mime": "image/jpeg",
+            "name": "small_tirzepatide-50.jpeg",
+            "path": null,
+            "size": 60.36,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 60358
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_tirzepatide_50_eb69f1dfd6.jpeg",
+            "hash": "medium_tirzepatide_50_eb69f1dfd6",
+            "mime": "image/jpeg",
+            "name": "medium_tirzepatide-50.jpeg",
+            "path": null,
+            "size": 114.1,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 114103
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_tirzepatide_50_eb69f1dfd6.jpeg",
+            "hash": "thumbnail_tirzepatide_50_eb69f1dfd6",
+            "mime": "image/jpeg",
+            "name": "thumbnail_tirzepatide-50.jpeg",
+            "path": null,
+            "size": 9.85,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9848
+          }
+        },
+        "hash": "tirzepatide_50_eb69f1dfd6",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 227.43,
+        "url": "/uploads/tirzepatide_50_eb69f1dfd6.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:14:35.567Z",
+        "updatedAt": "2026-11-18T13:14:35.567Z",
+        "publishedAt": "2026-11-18T13:14:35.567Z"
+      }
+    },
+    {
+      "id": 34,
+      "label": "60 mg",
+      "price": 129.99,
+      "image": {
+        "id": 150,
+        "documentId": "jss0wmzj1n8pdgfc9qudjlxu",
+        "name": "tirzepatide-60.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_tirzepatide_60_2eba86ca57.jpeg",
+            "hash": "large_tirzepatide_60_2eba86ca57",
+            "mime": "image/jpeg",
+            "name": "large_tirzepatide-60.jpeg",
+            "path": null,
+            "size": 172.45,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 172449
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_tirzepatide_60_2eba86ca57.jpeg",
+            "hash": "small_tirzepatide_60_2eba86ca57",
+            "mime": "image/jpeg",
+            "name": "small_tirzepatide-60.jpeg",
+            "path": null,
+            "size": 59.44,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 59443
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_tirzepatide_60_2eba86ca57.jpeg",
+            "hash": "medium_tirzepatide_60_2eba86ca57",
+            "mime": "image/jpeg",
+            "name": "medium_tirzepatide-60.jpeg",
+            "path": null,
+            "size": 112.12,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 112120
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_tirzepatide_60_2eba86ca57.jpeg",
+            "hash": "thumbnail_tirzepatide_60_2eba86ca57",
+            "mime": "image/jpeg",
+            "name": "thumbnail_tirzepatide-60.jpeg",
+            "path": null,
+            "size": 9.77,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9774
+          }
+        },
+        "hash": "tirzepatide_60_2eba86ca57",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 224.73,
+        "url": "/uploads/tirzepatide_60_2eba86ca57.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:14:49.491Z",
+        "updatedAt": "2026-11-18T13:14:49.491Z",
+        "publishedAt": "2026-11-18T13:14:49.492Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 9,
+    "cycleLabel": "12 sem.",
+    "cycleWeeks": 12,
+    "pauseWeeks": null,
+    "timing": "Jour fixe chaque semaine (le soir pour la tolérance)",
+    "halfLife": "~5 jours (~120 h) — compatible avec une seule injection hebdomadaire",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n2.5 mg\nUsage courant\nDosage le plus utilisé\n5–10 mg\nÉlevé\nUtilisateurs expérimentés\n10 mg\nCycle 12 sem.\nTiming Jour fixe chaque semaine (le soir pour la tolérance)\nDemi-vie ~5 jours (~120 h) — compatible avec une seule injection hebdomadaire\nProtocole de titration\n1\nSemaines 1-4\n4 sem.\n2.5 mg\n2\nSemaines 5-8\n4 sem.\n5 mg\n3\nSemaines 9-12\n4 sem.\n7.5 mg\n4\nSemaines 13-16\n4 sem.\n10 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/tirzepatide#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 25,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 26,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "5–10 mg",
+        "valueMin": 5,
+        "valueMax": 10,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 27,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "10 mg",
+        "valueMin": 10,
+        "valueMax": 10,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 24,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Semaines 1-4",
+        "periodUnit": "semaine",
+        "periodStart": 1,
+        "periodEnd": 4,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "2.5 mg",
+        "valueMin": 2.5,
+        "valueMax": 2.5,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 25,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Semaines 5-8",
+        "periodUnit": "semaine",
+        "periodStart": 5,
+        "periodEnd": 8,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "5 mg",
+        "valueMin": 5,
+        "valueMax": 5,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 26,
+        "step": 3,
+        "position": 3,
+        "periodLabel": "Semaines 9-12",
+        "periodUnit": "semaine",
+        "periodStart": 9,
+        "periodEnd": 12,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "7.5 mg",
+        "valueMin": 7.5,
+        "valueMax": 7.5,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 27,
+        "step": 4,
+        "position": 4,
+        "periodLabel": "Semaines 13-16",
+        "periodUnit": "semaine",
+        "periodStart": 13,
+        "periodEnd": 16,
+        "openEnded": false,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "10 mg",
+        "valueMin": 10,
+        "valueMax": 10,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 198,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 19,
+        "title": "Logique d'accumulation",
+        "text": "Le tirzépatide possède une demi-vie longue (~5 jours). L'effet global s'installe progressivement sur plusieurs semaines à dose constante. Il est essentiel de progresser par paliers, de laisser le corps s'adapter et d'éviter les augmentations rapides qui majorent les effets digestifs."
+      },
+      {
+        "id": 20,
+        "title": "Signes à surveiller",
+        "text": "- Positifs : satiété naturelle, énergie stable, digestion correcte, perte de poids progressive.\n- À ajuster : fatigue importante, vertiges / maux de tête, crampes musculaires, nausées persistantes, absence totale d'appétit."
+      },
+      {
+        "id": 21,
+        "title": "Règle d'or",
+        "text": "La cohérence quotidienne prime sur l'intensité ponctuelle. On ajuste avec des données (poids, tour de taille, faim, énergie) et non des émotions."
+      },
+      {
+        "id": 22,
+        "title": "Échelle d'ajustement suggérée (indicatif)",
+        "text": "- Perte insuffisante / plateau → augmenter au palier suivant (généralement +2,5 mg) après ~4 semaines de tolérance.\n- Perte trop rapide (> 1 %/sem) → maintenir la dose ou augmenter les calories.\n- Effets secondaires gênants → rester au palier actuel plus longtemps, voire redescendre d'un palier."
+      }
+    ],
+    "extraStats": []
+  }
+}

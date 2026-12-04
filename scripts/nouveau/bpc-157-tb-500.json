@@ -1,0 +1,225 @@
+{
+  "slug": "bpc-157-tb-500",
+  "fr": {
+    "subtitle": "Mélange de deux peptides de recherche (BPC-157 + TB-500, fragment de la thymosine bêta-4)",
+    "short": "Flacon réunissant à parts égales le BPC-157 et le TB-500, deux peptides étudiés en laboratoire pour la réparation des tissus. Données chez l’humain très limitées.",
+    "description": "Mélange 1:1 de BPC-157 (pentadécapeptide dérivé d’une protéine du suc gastrique) et de TB-500 (fragment synthétique de la thymosine bêta-4). Les deux composés sont surtout cités dans des modèles animaux ou cellulaires ; leur association n’a pas fait l’objet d’essais comparatifs. Composés de recherche, non approuvés comme médicaments.",
+    "intro": "Ce produit rassemble deux molécules souvent étudiées côte à côte. Le BPC-157 est un peptide de 15 acides aminés dérivé d’une protéine du suc gastrique, examiné surtout chez l’animal pour la réparation locale des tissus (tendons, ligaments, muqueuse digestive) ; une revue systématique de 2025 n’a retenu qu’une seule étude clinique sur 36. Le TB-500 est décrit comme un fragment synthétique de la thymosine bêta-4 (Ac-LKKTETQ), associé dans la littérature au déplacement des cellules et à la cicatrisation ; selon les sources consultées, il n’a fait l’objet d’aucun essai chez l’humain. Aucune étude comparative n’établit un bénéfice de leur association. Chaque flacon de 20 mg contient les deux peptides au ratio 1:1, soit environ 10 mg de chacun. Réservé à la recherche en laboratoire.",
+    "purityNote": "Une pureté HPLC élevée indique que l’essentiel du signal mesuré correspond aux peptides visés, et non à des fragments ou à des impuretés. Ce n’est pas la quantité de peptide contenue dans le flacon : la poudre pèse aussi les contre-ions issus de la synthèse (acétate ou TFA) et un peu d’eau résiduelle, si bien que les « 10 mg de chaque » sont une valeur nominale. Pour un mélange, la pureté et la teneur nette doivent être précisées pour chaque composant sur le certificat d’analyse du lot.",
+    "facts": [
+      { "label": "Composition", "value": "BPC-157 + TB-500 (1:1)", "note": "Environ 10 mg de chacun dans un flacon de 20 mg" },
+      { "label": "BPC-157", "value": "15 acides aminés", "note": "Séquence tirée d’une protéine du suc gastrique" },
+      { "label": "TB-500", "value": "Heptapeptide Ac-LKKTETQ", "note": "Fragment 17–23 de la thymosine bêta-4" },
+      { "label": "Données chez l’humain", "value": "Très limitées", "note": "1 étude clinique pour le BPC-157 (revue 2025) ; aucun essai pour le TB-500 selon nos sources" }
+    ],
+    "chemistry": [
+      { "label": "BPC-157 : séquence", "value": "GEPPPGKPADDAGLV" },
+      { "label": "BPC-157 : masse", "value": "≈ 1419,5 g/mol" },
+      { "label": "TB-500 : séquence", "value": "Ac-LKKTETQ (N-acétyl-Leu-Lys-Lys-Thr-Glu-Thr-Gln)" },
+      { "label": "TB-500 : formule", "value": "C38H68N10O14" },
+      { "label": "TB-500 : masse", "value": "≈ 889,0 g/mol" },
+      { "label": "N° CAS", "value": "BPC-157 : 137525-51-0 ; TB-500 : 885340-08-9" }
+    ],
+"highlights": [
+  {
+    "title": "Recherche sur la réparation musculaire",
+    "text": "Des études précliniques sur le BPC-157 ont rapporté des améliorations de certains paramètres de réparation musculaire après des lésions expérimentales, principalement chez l’animal."
+  },
+  {
+    "title": "Études sur les tissus tendineux",
+    "text": "Le BPC-157 a montré des résultats expérimentaux intéressants dans des modèles de lésions tendineuses, avec des changements observés au niveau de la structure des tissus."
+  },
+  {
+    "title": "Recherche sur les ligaments",
+    "text": "Des modèles animaux ont exploré l’influence du BPC-157 sur la réparation ligamentaire et certains mécanismes associés à la récupération des tissus."
+  },
+  {
+    "title": "Intérêt pour la régénération tissulaire",
+    "text": "Les recherches sur le BPC-157 et la thymosine bêta-4 étudient différents mécanismes impliqués dans la migration cellulaire, l’angiogenèse et la réparation tissulaire."
+  },
+  {
+    "title": "Études sur les processus inflammatoires",
+    "text": "Le BPC-157 a également été étudié dans des modèles précliniques portant sur l’inflammation et certaines atteintes articulaires."
+  },
+  {
+    "title": "Potentiel musculosquelettique à confirmer",
+    "text": "Ces résultats restent principalement précliniques. L’efficacité clinique de l’association BPC-157 et TB-500, ainsi que l’existence d’un éventuel effet synergique, ne sont pas établies."
+  }
+],
+    "mechanism": [
+      { "text": "BPC-157 : des voies liées à l’angiogenèse, la migration de fibroblastes de tendon et une baisse de certaines cytokines pro-inflammatoires sont décrites dans des modèles cellulaires et animaux." },
+      { "text": "TB-500 : la thymosine bêta-4 se lie à l’actine et favorise la migration de cellules réparatrices ; ces effets sont décrits pour la protéine entière, et leur transposition au fragment synthétique n’est pas démontrée." },
+      { "text": "Angiogenèse : les deux peptides sont décrits, dans des modèles précliniques, comme liés à la formation de vaisseaux sanguins." },
+      { "text": "Association : aucune étude publiée dans nos sources ne compare le mélange à chaque peptide seul." },
+      { "text": "Ces mécanismes proviennent d’études précliniques ; ils ne sont pas confirmés chez l’humain." }
+    ],
+    "history": [
+      { "year": "1993", "title": "Premières publications sur le BPC-157", "text": "L’équipe de Predrag Sikirić (université de Zagreb) publie les premiers travaux sur un peptide issu d’une protéine du suc gastrique." },
+      { "year": "2022", "title": "Interdits en sport", "text": "Le BPC-157 est inscrit à la liste S0 de l’Agence mondiale antidopage ; le TB-500 figure lui aussi parmi les substances interdites." },
+      { "year": "2023", "title": "Catégorie 2 de la FDA", "text": "La FDA classe ces substances parmi les substances en vrac de catégorie 2 (section 503A), en raison de préoccupations de sécurité, ce qui bloque leur préparation en pharmacie magistrale aux États-Unis." },
+      { "year": "2025", "title": "Revue systématique du BPC-157", "text": "Une revue publiée dans HSS Journal recense 36 études, dont 35 précliniques et une seule clinique, et ne trouve aucune donnée clinique de sécurité." },
+      { "year": "2026", "title": "Sortie de la catégorie 2", "text": "En avril 2026, la FDA retire le BPC-157 et le TB-500 de la catégorie 2 après le retrait des demandes initiales, sans les approuver. Un comité consultatif s’est penché en juillet 2026 sur plusieurs de ces substances ; son avis n’est pas contraignant et aucune n’est approuvée." }
+    ],
+    "handling": [
+      { "text": "Manipuler la poudre lyophilisée dans un environnement propre, avec des gants et du matériel stérile." },
+      { "text": "Reconstituer avec le solvant prévu par le protocole du laboratoire, en faisant tourner doucement le flacon sans le secouer." },
+      { "text": "Répartir la solution en aliquotes afin d’éviter les prélèvements répétés dans un même flacon." },
+      { "text": "Étiqueter chaque préparation : date, concentration, numéro de lot." },
+      { "text": "Écarter toute solution trouble, colorée ou contenant des particules." },
+      { "text": "Consulter le certificat d’analyse du lot et appliquer les règles de sécurité habituelles du laboratoire." }
+    ],
+    "storage": [
+      { "label": "Poudre lyophilisée", "text": "Conserver fermée, à l’abri de la lumière et de l’humidité : au congélateur (−20 °C) pour le long terme, au réfrigérateur (2–8 °C) pour de courtes périodes." },
+      { "label": "Après reconstitution", "text": "Garder au réfrigérateur (2–8 °C), à l’abri de la lumière, et utiliser sous quelques semaines au maximum ; la durée dépend du solvant et de la stérilité de la préparation." },
+      { "label": "À éviter", "text": "Congélations et décongélations répétées de la solution, chaleur, agitation vigoureuse, exposition prolongée à l’air." }
+    ],
+    "safety": [
+      { "text": "Aucune donnée de sécurité clinique n’a été publiée pour le mélange ; l’absence de toxicité rapportée chez l’animal ne se transpose pas automatiquement à l’humain." },
+      { "text": "Prudence théorique liée à la stimulation de l’angiogenèse et de la migration cellulaire : leur effet n’a pas été évalué en présence d’une tumeur ou d’un antécédent de cancer ; des taux élevés de thymosine bêta-4 ont été associés à certaines tumeurs dans la littérature." },
+      { "text": "Aucune donnée sur la grossesse, l’allaitement ou l’usage chez l’enfant." },
+      { "text": "Substances interdites à tout moment aux sportifs soumis aux règles antidopage." },
+      { "text": "Produit destiné à la recherche en laboratoire uniquement. Il n’est pas destiné à un usage humain ou vétérinaire et ne remplace ni traitement ni avis médical." }
+    ],
+    "references": [
+      { "label": "Revue systématique du BPC-157 en médecine orthopédique et sportive (HSS Journal, 2025)", "href": "https://pubmed.ncbi.nlm.nih.gov/40756949/" },
+      { "label": "TB-500 : fiche de référence (Wikipédia, en anglais)", "href": "https://en.wikipedia.org/wiki/TB-500" },
+      { "label": "Fiche PubChem du BPC-157 (CID 9941957)", "href": "https://pubchem.ncbi.nlm.nih.gov/compound/9941957" },
+      { "label": "FDA — substances en vrac 503A", "href": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act" }
+    ],
+    "timeline": [],
+    "synergies": [
+      { "title": "GHK-Cu", "text": "Peptide-cuivre étudié pour la biologie de la peau et du collagène. Aucune donnée clinique n’établit un bénéfice de son association avec ce mélange. Voir la fiche & ajouter →" },
+      { "title": "CJC-1295 / Ipamorelin", "text": "Mélange ciblant l’axe de l’hormone de croissance, étudié séparément des peptides de réparation. À notre connaissance, aucune étude contrôlée de leur association n’est publiée. Voir la fiche & ajouter →" }
+    ],
+    "stacks": [],
+    "sideEffects": [
+      { "text": "Aucune donnée clinique de sécurité chez l’humain : tolérance, effets à long terme et interactions restent inconnus." },
+      { "text": "Les effets mentionnés hors cadre scientifique (irritation locale, maux de tête, fatigue, nausées) proviennent de témoignages, pas d’essais contrôlés." },
+      { "text": "Les rares études précliniques de toxicité du BPC-157 ne rapportent ni dose létale ni effet indésirable sur plusieurs organes ; elles ne portent pas sur le mélange." },
+      { "text": "Le fait que ces peptides soient « bien tolérés » n’est pas établi chez l’humain." }
+    ],
+    "extraSections": [
+      {
+        "title": "Pourquoi un mélange BPC-157 / TB-500 ?",
+        "level": 2,
+        "position": 1,
+        "text": "Les deux peptides sont souvent étudiés côte à côte, car leurs mécanismes décrits diffèrent. Les réunir dans un même flacon simplifie la préparation, sans que leur association soit validée.\n- BPC-157 : réparation locale décrite chez l’animal (tendons, ligaments, muqueuse digestive).\n- TB-500 : migration cellulaire et cicatrisation décrites pour la thymosine bêta-4.\n- Cadre : raisonnement mécanistique, sans essai comparatif ni donnée clinique sur l’association."
+      },
+      {
+        "title": "Ce que l’on sait, et ce que l’on ignore",
+        "level": 2,
+        "position": 2,
+        "text": "- Connu : la séquence et la masse de chaque peptide ; des effets cellulaires et tissulaires décrits chez le rongeur pour le BPC-157.\n- Connu : le TB-500 est un fragment synthétique de la thymosine bêta-4, mais son activité propre est peu documentée.\n- Inconnu : l’efficacité chez l’humain, la sécurité clinique, les effets à long terme, les interactions.\n- Inconnu : l’intérêt réel de l’association par rapport à chaque peptide seul.\n- À retenir : une revue de 2025 n’a identifié qu’une seule étude clinique pour le BPC-157."
+      }
+    ]
+  },
+  "en": {
+    "subtitle": "Blend of two research peptides (BPC-157 + TB-500, a thymosin beta-4 fragment)",
+    "short": "A vial combining BPC-157 and TB-500 in equal parts, two peptides studied in the laboratory for tissue repair. Human data are very limited.",
+    "description": "A 1:1 blend of BPC-157 (a pentadecapeptide derived from a gastric-juice protein) and TB-500 (a synthetic fragment of thymosin beta-4). Both compounds are mostly cited in animal or cell models; their combination has not been the subject of comparative trials. Research compounds, not approved as medicines.",
+    "intro": "This product brings together two molecules often studied side by side. BPC-157 is a 15-amino-acid peptide derived from a gastric-juice protein, examined mostly in animals for local tissue repair (tendons, ligaments, digestive mucosa); a 2025 systematic review retained only one clinical study out of 36. TB-500 is described as a synthetic fragment of thymosin beta-4 (Ac-LKKTETQ), linked in the literature to cell migration and healing; according to the sources consulted, it has not been the subject of any human trial. No comparative study establishes a benefit of combining them. Each 20 mg vial contains the two peptides at a 1:1 ratio, i.e. about 10 mg of each. For laboratory research use only.",
+    "purityNote": "A high HPLC purity means that most of the measured signal comes from the target peptides rather than from fragments or impurities. It is not the amount of peptide in the vial: the powder also weighs the counter-ions left by synthesis (acetate or TFA) and some residual water, so “10 mg of each” is a nominal value. For a blend, purity and net content should be stated for each component on the lot’s certificate of analysis.",
+    "facts": [
+      { "label": "Composition", "value": "BPC-157 + TB-500 (1:1)", "note": "About 10 mg of each in a 20 mg vial" },
+      { "label": "BPC-157", "value": "15 amino acids", "note": "Sequence taken from a gastric-juice protein" },
+      { "label": "TB-500", "value": "Heptapeptide Ac-LKKTETQ", "note": "Fragment 17–23 of thymosin beta-4" },
+      { "label": "Human data", "value": "Very limited", "note": "1 clinical study for BPC-157 (2025 review); no trial for TB-500 per our sources" }
+    ],
+    "chemistry": [
+      { "label": "BPC-157: sequence", "value": "GEPPPGKPADDAGLV" },
+      { "label": "BPC-157: mass", "value": "≈ 1419.5 g/mol" },
+      { "label": "TB-500: sequence", "value": "Ac-LKKTETQ (N-acetyl-Leu-Lys-Lys-Thr-Glu-Thr-Gln)" },
+      { "label": "TB-500: formula", "value": "C38H68N10O14" },
+      { "label": "TB-500: mass", "value": "≈ 889.0 g/mol" },
+      { "label": "CAS No.", "value": "BPC-157: 137525-51-0; TB-500: 885340-08-9" }
+    ],
+"highlights": [
+  {
+    "title": "Research on Muscle Tissue Repair",
+    "text": "Preclinical studies on BPC-157 have reported improvements in certain muscle repair parameters following experimental injuries, mainly in animal models."
+  },
+  {
+    "title": "Tendon Tissue Research",
+    "text": "BPC-157 has shown interesting experimental findings in tendon injury models, with changes observed in tissue structure."
+  },
+  {
+    "title": "Research on Ligament Repair",
+    "text": "Animal models have investigated the influence of BPC-157 on ligament repair and certain mechanisms associated with tissue recovery."
+  },
+  {
+    "title": "Interest in Tissue Regeneration",
+    "text": "Research on BPC-157 and thymosin beta-4 explores several mechanisms involved in cell migration, angiogenesis, and tissue repair."
+  },
+  {
+    "title": "Studies on Inflammatory Processes",
+    "text": "BPC-157 has also been investigated in preclinical models involving inflammation and certain joint conditions."
+  },
+  {
+    "title": "Musculoskeletal Potential Yet to Be Confirmed",
+    "text": "These findings remain primarily preclinical. The clinical effectiveness of the BPC-157 and TB-500 combination, as well as any potential synergistic effect, has not been established."
+  }
+],
+    "mechanism": [
+      { "text": "BPC-157: pathways linked to angiogenesis, migration of tendon fibroblasts and a drop in certain pro-inflammatory cytokines are described in cell and animal models." },
+      { "text": "TB-500: thymosin beta-4 binds actin and promotes the migration of repair cells; these effects are described for the whole protein, and their transfer to the synthetic fragment is not demonstrated." },
+      { "text": "Angiogenesis: both peptides are described, in preclinical models, as linked to blood-vessel formation." },
+      { "text": "Combination: no study published in our sources compares the blend with each peptide alone." },
+      { "text": "These mechanisms come from preclinical studies; they are not confirmed in humans." }
+    ],
+    "history": [
+      { "title": "First publications on BPC-157", "text": "Predrag Sikirić’s team (University of Zagreb) publishes the first papers on a peptide derived from a gastric-juice protein." },
+      { "title": "Banned in sport", "text": "BPC-157 is placed on the World Anti-Doping Agency’s S0 list; TB-500 is also among the prohibited substances." },
+      { "title": "FDA Category 2", "text": "The FDA places these substances among Category 2 bulk substances (section 503A) because of safety concerns, which blocks their compounding in US pharmacies." },
+      { "title": "Systematic review of BPC-157", "text": "A review published in HSS Journal identifies 36 studies, 35 preclinical and one clinical, and finds no clinical safety data." },
+      { "title": "Leaving Category 2", "text": "In April 2026 the FDA removes BPC-157 and TB-500 from Category 2 after the original nominations were withdrawn, without approving them. An advisory committee looked at several of these substances in July 2026; its opinion is non-binding and none is approved." }
+    ],
+    "handling": [
+      { "text": "Handle the freeze-dried powder in a clean environment, with gloves and sterile equipment." },
+      { "text": "Reconstitute with the solvent specified by the laboratory protocol, gently swirling the vial without shaking it." },
+      { "text": "Divide the solution into aliquots to avoid repeated withdrawals from the same vial." },
+      { "text": "Label each preparation: date, concentration, lot number." },
+      { "text": "Discard any solution that is cloudy, coloured or contains particles." },
+      { "text": "Check the lot’s certificate of analysis and follow standard laboratory safety rules." }
+    ],
+    "storage": [
+      { "label": "Freeze-dried powder", "text": "Keep closed, away from light and moisture: in the freezer (−20 °C) for the long term, in the fridge (2–8 °C) for short periods." },
+      { "label": "After reconstitution", "text": "Keep in the fridge (2–8 °C), away from light, and use within a few weeks at most; the exact time depends on the solvent and the sterility of the preparation." },
+      { "label": "Avoid", "text": "Repeated freezing and thawing of the solution, heat, vigorous shaking, prolonged exposure to air." }
+    ],
+    "safety": [
+      { "text": "No clinical safety data have been published for the blend; the absence of toxicity reported in animals does not automatically carry over to humans." },
+      { "text": "Theoretical caution linked to the stimulation of angiogenesis and cell migration: their effect has not been assessed in the presence of a tumour or a history of cancer; high levels of thymosin beta-4 have been associated with certain tumours in the literature." },
+      { "text": "No data on pregnancy, breastfeeding or use in children." },
+      { "text": "Substances prohibited at all times for athletes subject to anti-doping rules." },
+      { "text": "For laboratory research use only. Not intended for human or veterinary use and not a substitute for treatment or medical advice." }
+    ],
+    "references": [
+      { "label": "Systematic review of BPC-157 in orthopaedic sports medicine (HSS Journal, 2025)" },
+      { "label": "TB-500: reference entry (Wikipedia)" },
+      { "label": "PubChem record for BPC-157 (CID 9941957)" },
+      { "label": "FDA — 503A bulk substances" }
+    ],
+    "timeline": [],
+    "synergies": [
+      { "title": "GHK-Cu", "text": "A peptide-copper complex studied for skin and collagen biology. No clinical data establish a benefit of combining it with this blend. View product details & add →" },
+      { "title": "CJC-1295 / Ipamorelin", "text": "A blend targeting the growth hormone axis, studied separately from repair peptides. To our knowledge, no controlled study of their combination has been published. View details & add →" }
+    ],
+    "stacks": [],
+    "sideEffects": [
+      { "text": "No clinical safety data in humans: tolerance, long-term effects and interactions remain unknown." },
+      { "text": "Effects mentioned outside scientific settings (local irritation, headaches, tiredness, nausea) come from anecdotal reports, not controlled trials." },
+      { "text": "The few preclinical toxicity studies of BPC-157 report neither a lethal dose nor adverse effects on several organs; they do not cover the blend." },
+      { "text": "That these peptides are “well tolerated” is not established in humans." }
+    ],
+    "extraSections": [
+      {
+        "title": "Why a BPC-157 / TB-500 blend?",
+        "text": "The two peptides are often studied side by side because their described mechanisms differ. Putting them in one vial simplifies preparation, without their combination being validated.\n- BPC-157: local repair described in animals (tendons, ligaments, digestive mucosa).\n- TB-500: cell migration and healing described for thymosin beta-4.\n- Framework: mechanistic reasoning, with no comparative trial or clinical data on the combination."
+      },
+      {
+        "title": "What is known, and what is not",
+        "text": "- Known: the sequence and mass of each peptide; cellular and tissue effects described in rodents for BPC-157.\n- Known: TB-500 is a synthetic fragment of thymosin beta-4, but its own activity is poorly documented.\n- Unknown: efficacy in humans, clinical safety, long-term effects, interactions.\n- Unknown: the real value of the combination compared with each peptide alone.\n- Worth remembering: a 2025 review identified only one clinical study for BPC-157."
+      }
+    ]
+  }
+}

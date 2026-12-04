@@ -686,6 +686,59 @@ export interface ApiProtocolProtocol extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiWalletEntryWalletEntry extends Struct.CollectionTypeSchema {
+  collectionName: 'wallet_entries';
+  info: {
+    description: 'Journal des points et du cashback (le solde est toujours calcul\u00E9 \u00E0 partir de ces lignes)';
+    displayName: 'Wallet Entry';
+    pluralName: 'wallet-entries';
+    singularName: 'wallet-entry';
+  };
+  options: {
+    draftAndPublish: false;
+  };
+  attributes: {
+    amount: Schema.Attribute.Decimal & Schema.Attribute.Required;
+    availableAt: Schema.Attribute.DateTime & Schema.Attribute.Required;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    dedupeKey: Schema.Attribute.String &
+      Schema.Attribute.Required &
+      Schema.Attribute.Unique;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::wallet-entry.wallet-entry'
+    > &
+      Schema.Attribute.Private;
+    note: Schema.Attribute.String;
+    orderNumber: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    status: Schema.Attribute.Enumeration<['active', 'cancelled']> &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<'active'>;
+    type: Schema.Attribute.Enumeration<
+      [
+        'points_earned',
+        'points_exchanged',
+        'cashback_exchanged',
+        'order_spend',
+        'order_refund',
+        'referral_gain',
+        'adjustment',
+      ]
+    > &
+      Schema.Attribute.Required;
+    unit: Schema.Attribute.Enumeration<['points', 'euros']> &
+      Schema.Attribute.Required;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    userId: Schema.Attribute.Integer & Schema.Attribute.Required;
+  };
+}
+
 export interface PluginContentReleasesRelease
   extends Struct.CollectionTypeSchema {
   collectionName: 'strapi_releases';
@@ -1215,6 +1268,7 @@ declare module '@strapi/strapi' {
       'api::order.order': ApiOrderOrder;
       'api::product.product': ApiProductProduct;
       'api::protocol.protocol': ApiProtocolProtocol;
+      'api::wallet-entry.wallet-entry': ApiWalletEntryWalletEntry;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

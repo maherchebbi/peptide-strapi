@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "wallet_entries",
+  "info": {
+    "singularName": "wallet-entry",
+    "pluralName": "wallet-entries",
+    "displayName": "Wallet Entry",
+    "description": "Journal des points et du cashback (le solde est toujours calculé à partir de ces lignes)"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "userId": { "type": "integer", "required": true },
+    "unit": { "type": "enumeration", "enum": ["points", "euros"], "required": true },
+    "amount": { "type": "decimal", "required": true },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "points_earned",
+        "points_exchanged",
+        "cashback_exchanged",
+        "order_spend",
+        "order_refund",
+        "referral_gain",
+        "adjustment"
+      ],
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["active", "cancelled"],
+      "default": "active",
+      "required": true
+    },
+    "availableAt": { "type": "datetime", "required": true },
+    "orderNumber": { "type": "string" },
+    "dedupeKey": { "type": "string", "unique": true, "required": true },
+    "note": { "type": "string" }
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "id": 49,
+  "documentId": "jy5ktbpgtjwkkz613z9xbt5l",
+  "slug": "nad-plus",
+  "name": "NAD+",
+  "description": "Coenzyme universelle présente dans toutes les cellules, au cœur de la production d’énergie et du métabolisme cellulaire.",
+  "short": null,
+  "price": 49.99,
+  "featured": false,
+  "subtitle": "Nicotinamide Adénine Dinucléotide",
+  "status": null,
+  "intro": "Le NAD+ (nicotinamide adénine dinucléotide) est un coenzyme indispensable aux réactions d’oxydoréduction qui permettent de transformer les nutriments en ATP, la forme d’énergie utilisable par la cellule. Il intervient également dans la réparation de l’ADN et dans de nombreux processus biologiques fondamentaux. Les recherches s’intéressent particulièrement à son rôle dans le fonctionnement cellulaire, le métabolisme énergétique et à la diminution progressive de ses concentrations avec l’âge. Strictement réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté mesurée par HPLC indique la proportion du composé d’intérêt par rapport aux impuretés éventuelles. Elle ne correspond pas à la teneur nette : la masse totale du flacon inclut également des sels et des contre-ions (acétate, TFA). Cette nuance est essentielle pour calculer avec précision la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "NAD+ (nicotinamide adenine dinucleotide) is a universal coenzyme present in every cell. It is central to redox reactions that convert nutrients into usable ATP and also participates in DNA repair and many other fundamental biological processes. Research focuses on its contribution to cellular function, energy metabolism and the progressive decline of its levels with advancing age. Strictly for laboratory research use.",
+      "dosage": {
+        "notes": [
+          {
+            "text": "Stay at the same level and let the natural build-up take its course. Progress slowly."
+          }
+        ],
+        "timing": "In the morning (for energy and mental clarity), before training, or in the evening (optional, for cellular repair whilst sleeping). 2 to 5 times a week, depending on your goals and tolerance.",
+        "halfLife": "Circulating NAD+ has a short plasma half-life (of the order of a few minutes); it is rapidly taken up and recycled by cells, hence the importance of repeated and regular supplementation.",
+        "cycleLabel": "12 weeks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "relatedSections": [
+          {
+            "text": "Subcutaneous: 20 to 150 mg per injection. A very low starting dose (20 to 25 mg) is recommended to assess tolerance (NAD+ ‘spike’/‘burning’ sensation), followed by a gradual increase up to a maximum of ~150 mg subcutaneously. Higher doses (250 to 500 mg) should be administered via slow intravenous infusion in a medical setting — never subcutaneously.\n- General wellbeing: 2 to 3 injections per week.\n- Performance & recovery: 3 to 5 injections per week.\n- Longevity & optimisation: 3 to 5 injections per week.\n- Inject very slowly, changing the injection site to minimise the burning sensation.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [
+          {
+            "periodLabel": "Weeks 1–2: 25 mg subcutaneously, twice a week",
+            "durationLabel": "2 weeks"
+          },
+          {
+            "periodLabel": "Weeks 3–4: 50–100 mg subcutaneously, 2–3 times a week",
+            "durationLabel": "2 weeks"
+          },
+          {
+            "periodLabel": "Week 5+: 100–150 mg subcutaneously, 3 times a week",
+            "durationLabel": "4 weeks"
+          }
+        ],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding (insufficient safety data available)."
+        },
+        {
+          "text": "History of cancer or active malignancy: exercise caution and seek medical advice."
+        },
+        {
+          "text": "Severe hepatic or renal impairment, or unstable cardiovascular disease: use with caution."
+        },
+        {
+          "text": "Known hypersensitivity to NAD+ or any of its components."
+        },
+        {
+          "text": "Doses exceeding 150 mg must be given only as a slow intravenous infusion in a medical setting; never by rapid subcutaneous injection."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "In 1906 Arthur Harden and William Young identified a heat-stable factor in yeast that accelerated fermentation; they named it “coferment” (cozymase), later recognised as NAD+.",
+          "title": "Discovery of cozymase"
+        },
+        {
+          "text": "Harden and Hans von Euler-Chelpin received the Nobel Prize in Chemistry for their work on sugar fermentation and the role of cozymase.",
+          "title": "Nobel Prize in Chemistry"
+        },
+        {
+          "text": "Otto Warburg demonstrated that NAD+ participates in hydride-transfer redox reactions, establishing the active pyridine nucleotide cycle.",
+          "title": "Redox function clarified"
+        },
+        {
+          "text": "Imai and Guarente showed that the Sir2 protein is an NAD+-dependent deacetylase, forging a direct molecular link between NAD+ metabolism and ageing processes.",
+          "title": "NAD+ and ageing connection"
+        },
+        {
+          "text": "NAD+ precursors such as nicotinamide riboside and NMN have been extensively studied and commercialised as means to restore age-related declines in NAD+ levels.",
+          "title": "NAD+ and longevity research"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Keep the lyophilised powder refrigerated (2–8 °C), protected from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "After reconstitution store refrigerated (2–8 °C) and shielded from light; use within a relatively short period (a few weeks).",
+          "label": "After reconstitution"
+        },
+        {
+          "text": "Avoid heat, direct light and freeze-thaw cycles. Inject subcutaneously very slowly and rotate injection sites, as NAD+ commonly produces a stinging or burning sensation.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Adequate daily hydration (commonly described as 2–3 litres) is associated with improved absorption, distribution and toxin clearance."
+        },
+        {
+          "text": "Protocols recommend starting at a very low subcutaneous dose (20–25 mg) and increasing gradually according to tolerance, because NAD+ typically causes a stinging or burning sensation on injection."
+        },
+        {
+          "text": "Do not exceed approximately 150 mg per subcutaneous injection. Higher doses (250–500 mg and above) must be administered exclusively by slow intravenous infusion (2–4 hours) in a medical environment — never as a rapid subcutaneous injection."
+        },
+        {
+          "text": "Inject extremely slowly and rotate sites regularly to minimise local discomfort."
+        },
+        {
+          "text": "Consistency is essential: the observed effects are cumulative and tend to improve with sustained use over time."
+        },
+        {
+          "text": "Combine with a supportive lifestyle that includes appropriate nutrition, physical activity, quality sleep and stress management."
+        }
+      ],
+      "subtitle": "Nicotinamide Adenine Dinucleotide",
+      "timeline": [
+        {
+          "text": "Noticeable gains in energy and mental clarity.",
+          "period": "1 to 2 weeks"
+        },
+        {
+          "text": "Improved recovery capacity and physical performance.",
+          "period": "2 to 4 weeks"
+        },
+        {
+          "text": "Visible support for skin quality, anti-ageing markers and longer-term cellular resilience.",
+          "period": "4 to 8 weeks"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "663.43 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Essential coenzyme for mitochondrial ATP generation, the primary source of cellular energy."
+        },
+        {
+          "text": "Participates in the Krebs cycle and the mitochondrial electron-transport chain to convert nutrients into usable energy."
+        },
+        {
+          "text": "Activates PARP enzymes that detect and repair DNA strand breaks, thereby helping to maintain genomic integrity."
+        },
+        {
+          "text": "Activates sirtuins — NAD+-dependent proteins that regulate genes involved in longevity, cellular repair and stress resistance."
+        },
+        {
+          "text": "Supports mitochondrial biogenesis and improves energy efficiency, helping to counteract age-related functional decline."
+        },
+        {
+          "text": "Reinforces endogenous antioxidant defences and contributes to redox homeostasis, limiting oxidative damage."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "NAD+ precursors that feed the salvage and synthesis pathways."
+        },
+        {
+          "text": "Mitochondrial-support compounds that complement energy metabolism."
+        },
+        {
+          "text": "Agents that enhance NAD+ pathway activity."
+        },
+        {
+          "text": "Sirtuin activators linked to longevity signalling."
+        },
+        {
+          "text": "Antioxidant protection that works alongside NAD+-dependent defences."
+        },
+        {
+          "text": "Support for cellular energy production and recovery processes."
+        },
+        {
+          "text": "Anti-inflammatory and broader cellular-support elements."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Facilitates ATP synthesis and helps counteract cellular fatigue.",
+          "title": "Cellular energy support"
+        },
+        {
+          "text": "Contributes to cognitive performance, focus and memory processes.",
+          "title": "Mental clarity"
+        },
+        {
+          "text": "Accelerates energetic recovery and helps mitigate oxidative stress.",
+          "title": "Recovery optimisation"
+        },
+        {
+          "text": "Activates sirtuins and supports cellular repair mechanisms associated with healthy ageing.",
+          "title": "Cellular longevity"
+        },
+        {
+          "text": "Enhances resilience, stamina and overall physical performance capacity.",
+          "title": "Performance & endurance"
+        },
+        {
+          "text": "Strengthens adaptive responses to stress and supports global cellular health.",
+          "title": "Systemic resilience"
+        }
+      ],
+      "purityNote": "HPLC purity quantifies residual impurities and must be distinguished from net content. Counter-ions and residual salts (acetate, TFA) contribute to the total mass of the vial and must be considered when calculating the actual concentration after reconstitution.",
+      "description": "Naturally occurring coenzyme present in all cells, central to energy production and a wide range of biological processes related to cellular function and metabolism.",
+      "sideEffects": [
+        {
+          "text": "Transient sensation of warmth or flushing caused by temporary vasodilation."
+        },
+        {
+          "text": "Mild, short-lived fatigue (lasting a few hours to 24–48 hours), often interpreted as an adaptive response."
+        },
+        {
+          "text": "Occasional mild headaches."
+        },
+        {
+          "text": "Mild nausea (uncommon)."
+        },
+        {
+          "text": "Most effects are transient and typically resolve within minutes to a few hours."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "NAD+ is a coenzyme found in every living cell and is indispensable for life. Its concentrations can decline by more than 50 % between the ages of 30 and 60, a change associated with increased fatigue, cognitive slowing and reduced performance.\n- Energy production: indispensable for mitochondrial ATP generation.\n- DNA repair: supports cellular repair machinery and genomic integrity.\n- Cellular protection: contributes to defence against oxidative stress and damage.\n- Brain function: supports cognitive health, memory and mental clarity.\n- Cellular longevity: activates sirtuins linked to healthy ageing pathways.",
+          "title": "What is NAD+?"
+        },
+        {
+          "text": "Maintaining adequate NAD+ levels supports multiple physiological systems.\n- Energy & mitochondria: underpins ATP production and helps combat fatigue.\n- Brain: focus, mental clarity, neurological recovery and stress resilience.\n- Longevity: helps limit oxidative stress, mitochondrial dysfunction and cellular wear.\n- Performance & recovery: of particular interest for athletes, individuals experiencing fatigue and active older adults.\n- Metabolism: supports efficient utilisation of fats and glucose and overall energy balance.",
+          "title": "Research domains and targets"
+        },
+        {
+          "text": "The effects of NAD+ are cumulative and are described as being amplified by a comprehensive healthy lifestyle.\n- Regular physical activity naturally elevates NAD+ levels.\n- A diet rich in polyphenols and essential micronutrients.\n- High-quality sleep that supports cellular regeneration and NAD+ homeostasis.\n- Effective stress management, because chronic stress depletes NAD+ (meditation, breathing techniques).\n- Sufficient hydration to support cellular reactions and toxin elimination.",
+          "title": "Optimising experimental outcomes"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:23.014Z",
+  "updatedAt": "2026-11-24T20:00:47.177Z",
+  "publishedAt": "2026-11-24T20:00:46.752Z",
+  "image": {
+    "id": 70,
+    "documentId": "rlo9ukuhii9mlx0mn7ay4ez0",
+    "name": "f7fd2ee5-9b3a-4d90-a1e0-c6646bd3c211.jpeg",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13.jpeg",
+        "hash": "large_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13",
+        "mime": "image/jpeg",
+        "name": "large_f7fd2ee5-9b3a-4d90-a1e0-c6646bd3c211.jpeg",
+        "path": null,
+        "size": 170.01,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 170006
+      },
+      "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13.jpeg",
+        "hash": "small_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13",
+        "mime": "image/jpeg",
+        "name": "small_f7fd2ee5-9b3a-4d90-a1e0-c6646bd3c211.jpeg",
+        "path": null,
+        "size": 60.02,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 60023
+      },
+      "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13.jpeg",
+        "hash": "medium_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13",
+        "mime": "image/jpeg",
+        "name": "medium_f7fd2ee5-9b3a-4d90-a1e0-c6646bd3c211.jpeg",
+        "path": null,
+        "size": 110.61,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 110607
+      },
+      "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13.jpeg",
+        "hash": "thumbnail_f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13",
+        "mime": "image/jpeg",
+        "name": "thumbnail_f7fd2ee5-9b3a-4d90-a1e0-c6646bd3c211.jpeg",
+        "path": null,
+        "size": 10.12,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 10116
+      }
+    },
+    "hash": "f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13",
+    "ext": ".jpeg",
+    "mime": "image/jpeg",
+    "size": 220.5,
+    "url": "/uploads/f7fd2ee5_9b3a_4d90_a1e0_c6646bd3c211_e2ee535a13.jpeg",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:16:55.277Z",
+    "updatedAt": "2026-11-16T21:16:55.277Z",
+    "publishedAt": "2026-11-16T21:16:55.277Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 68,
+      "label": "Formule moléculaire",
+      "value": "C21H27N7O14P2"
+    },
+    {
+      "id": 69,
+      "label": "Poids moléculaire",
+      "value": "663.43 g/mol"
+    },
+    {
+      "id": 70,
+      "label": "N° CAS",
+      "value": "53-84-9"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 163,
+      "title": "Soutien à l’énergie cellulaire",
+      "text": "Facilite la synthèse d’ATP et contribue à lutter contre la fatigue cellulaire."
+    },
+    {
+      "id": 164,
+      "title": "Clarté mentale",
+      "text": "Participe aux processus cognitifs, à la concentration et à la mémoire."
+    },
+    {
+      "id": 165,
+      "title": "Optimisation de la récupération",
+      "text": "Accélère la récupération énergétique et aide à atténuer le stress oxydatif."
+    },
+    {
+      "id": 166,
+      "title": "Longévité cellulaire",
+      "text": "Active les sirtuines et soutient les mécanismes de réparation associés à un vieillissement plus sain."
+    },
+    {
+      "id": 167,
+      "title": "Performance et endurance",
+      "text": "Renforce la résilience, l’endurance et la capacité de performance globale."
+    },
+    {
+      "id": 168,
+      "title": "Résilience systémique",
+      "text": "Améliore l’adaptation au stress et soutient la santé cellulaire dans son ensemble."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 388,
+      "text": "Coenzyme indispensable à la production d’ATP au sein des mitochondries, principale source d’énergie cellulaire."
+    },
+    {
+      "id": 389,
+      "text": "Intervient dans le cycle de Krebs et la chaîne de transport des électrons mitochondriale pour convertir les nutriments en énergie utilisable."
+    },
+    {
+      "id": 390,
+      "text": "Active les enzymes PARP qui détectent et réparent les cassures de l’ADN, contribuant ainsi à préserver l’intégrité génomique."
+    },
+    {
+      "id": 391,
+      "text": "Active les sirtuines — protéines dépendantes du NAD+ qui régulent l’expression de gènes impliqués dans la longévité, la réparation cellulaire et la résistance au stress."
+    },
+    {
+      "id": 392,
+      "text": "Soutient la biogenèse mitochondriale et améliore l’efficacité énergétique, aidant à freiner le déclin fonctionnel lié à l’âge."
+    },
+    {
+      "id": 393,
+      "text": "Renforce les défenses antioxydantes endogènes et contribue à l’homéostasie redox, limitant les dommages oxydatifs."
+    }
+  ],
+  "history": [
+    {
+      "id": 75,
+      "year": "1906",
+      "title": "Découverte de la cozymase",
+      "text": "En 1906, Arthur Harden et William Young identifient un facteur thermostable présent dans la levure qui accélère la fermentation ; ils le nomment « coferment » (cozymase), plus tard reconnu comme le NAD+."
+    },
+    {
+      "id": 76,
+      "year": "1929",
+      "title": "Prix Nobel de chimie",
+      "text": "Harden et Hans von Euler-Chelpin reçoivent le prix Nobel de chimie pour leurs travaux sur la fermentation des sucres et le rôle de la cozymase."
+    },
+    {
+      "id": 77,
+      "year": "1936",
+      "title": "Fonction redox clarifiée",
+      "text": "Otto Warburg démontre que le NAD+ participe aux réactions d’oxydoréduction par transfert d’hydrure, établissant le cycle actif des nucléotides pyridiniques."
+    },
+    {
+      "id": 78,
+      "year": "2000",
+      "title": "Lien NAD+ et vieillissement",
+      "text": "Imai et Guarente montrent que la protéine Sir2 est une désacétylase dépendante du NAD+, établissant un lien moléculaire direct entre le métabolisme du NAD+ et les processus de vieillissement."
+    },
+    {
+      "id": 79,
+      "year": "Années 2010-2020",
+      "title": "NAD+ et recherche sur la longévité",
+      "text": "Des précurseurs du NAD+ tels que le nicotinamide riboside et le NMN ont été largement étudiés et commercialisés comme moyens de restaurer les baisses de NAD+ liées à l’âge."
+    }
+  ],
+  "handling": [
+    {
+      "id": 394,
+      "text": "Une hydratation quotidienne suffisante (souvent décrite entre 2 et 3 litres) est associée à une meilleure absorption, distribution et élimination des toxines."
+    },
+    {
+      "id": 395,
+      "text": "Les protocoles recommandent de débuter à une dose sous-cutanée très basse (20–25 mg) puis d’augmenter progressivement selon la tolérance, car le NAD+ provoque généralement une sensation de picotement ou de brûlure à l’injection."
+    },
+    {
+      "id": 396,
+      "text": "Ne pas dépasser environ 150 mg par injection sous-cutanée. Les doses plus élevées (250–500 mg et au-delà) doivent être administrées exclusivement par perfusion intraveineuse lente (2 à 4 heures) en milieu médical — jamais en injection sous-cutanée rapide."
+    },
+    {
+      "id": 397,
+      "text": "Injecter extrêmement lentement et alterner régulièrement les sites afin de minimiser l’inconfort local."
+    },
+    {
+      "id": 398,
+      "text": "La régularité est essentielle : les effets observés sont cumulatifs et tendent à s’améliorer avec un usage soutenu dans le temps."
+    },
+    {
+      "id": 399,
+      "text": "Associer à un mode de vie favorable comprenant une alimentation adaptée, une activité physique, un sommeil de qualité et une gestion du stress."
+    }
+  ],
+  "storage": [
+    {
+      "id": 58,
+      "label": "Avant reconstitution",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2–8 °C), à l’abri de la lumière et de l’humidité."
+    },
+    {
+      "id": 59,
+      "label": "Après reconstitution",
+      "text": "Après reconstitution, conserver au réfrigérateur (2–8 °C) et à l’abri de la lumière ; utiliser dans un délai relativement court (quelques semaines)."
+    },
+    {
+      "id": 60,
+      "label": "Note",
+      "text": "Éviter la chaleur, la lumière directe et les cycles de congélation-décongélation. Injecter très lentement en sous-cutané et alterner les sites, le NAD+ provoquant fréquemment une sensation de picotement ou de brûlure."
+    }
+  ],
+  "safety": [
+    {
+      "id": 400,
+      "text": "Grossesse et allaitement (données de sécurité insuffisantes)."
+    },
+    {
+      "id": 401,
+      "text": "Antécédent de cancer ou cancer actif : prudence et avis médical recommandés."
+    },
+    {
+      "id": 402,
+      "text": "Insuffisance hépatique ou rénale sévère, ou maladie cardiovasculaire instable : utiliser avec prudence."
+    },
+    {
+      "id": 403,
+      "text": "Hypersensibilité connue au NAD+ ou à l’un de ses composants."
+    },
+    {
+      "id": 404,
+      "text": "Les doses supérieures à 150 mg doivent être administrées uniquement en perfusion intraveineuse lente en milieu médical ; jamais en injection sous-cutanée rapide."
+    }
+  ],
+  "references": [
+    {
+      "id": 56,
+      "label": "Recherche PubMed : NAD+ metabolism aging sirtuins",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=NAD%2B+metabolism+aging+sirtuins"
+    },
+    {
+      "id": 57,
+      "label": "Nicotinamide adenine dinucleotide — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Nicotinamide_adenine_dinucleotide"
+    },
+    {
+      "id": 58,
+      "label": "NAD+ injection safety — ClinicalTrials.gov",
+      "href": "https://clinicaltrials.gov/search?term=NAD%2B%20injection"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 64,
+      "number": "01",
+      "period": "1 à 2 semaines",
+      "text": "Gains perceptibles d’énergie et de clarté mentale."
+    },
+    {
+      "id": 65,
+      "number": "02",
+      "period": "2 à 4 semaines",
+      "text": "Amélioration de la capacité de récupération et des performances physiques."
+    },
+    {
+      "id": 66,
+      "number": "03",
+      "period": "4 à 8 semaines",
+      "text": "Soutien visible à la qualité de la peau, aux marqueurs anti-âge et à la résilience cellulaire à plus long terme."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 169,
+      "title": "NMN ou NR",
+      "text": "Précurseurs qui alimentent les voies de sauvetage et de synthèse du NAD+."
+    },
+    {
+      "id": 170,
+      "title": "MOTS-c",
+      "text": "Composés de soutien mitochondrial qui complètent le métabolisme énergétique."
+    },
+    {
+      "id": 171,
+      "title": "Quercétine",
+      "text": "Agents favorisant l’activité de la voie NAD+."
+    },
+    {
+      "id": 172,
+      "title": "Resvératrol",
+      "text": "Activateurs de sirtuines liés aux signaux de longévité."
+    },
+    {
+      "id": 173,
+      "title": "Vitamine C",
+      "text": "Protection antioxydante qui agit en complément des défenses dépendantes du NAD+."
+    },
+    {
+      "id": 174,
+      "title": "Magnésium",
+      "text": "Soutien à la production d’énergie cellulaire et aux processus de récupération."
+    },
+    {
+      "id": 175,
+      "title": "Oméga-3",
+      "text": "Éléments anti-inflammatoires et de soutien cellulaire plus large."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 406,
+      "text": "Sensation transitoire de chaleur ou flush lié à une vasodilatation temporaire."
+    },
+    {
+      "id": 407,
+      "text": "Légère fatigue passagère (quelques heures à 24–48 h), souvent interprétée comme une réponse d’adaptation."
+    },
+    {
+      "id": 408,
+      "text": "Céphalées légères occasionnelles."
+    },
+    {
+      "id": 409,
+      "text": "Nausées légères (peu fréquentes)."
+    },
+    {
+      "id": 410,
+      "text": "La plupart des effets sont transitoires et disparaissent généralement en quelques minutes à quelques heures."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 27,
+      "title": "Qu’est-ce que le NAD+ ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le NAD+ est une coenzyme présente dans chaque cellule vivante et indispensable à la vie. Ses concentrations peuvent diminuer de plus de 50 % entre 30 et 60 ans, un changement associé à une fatigue accrue, un ralentissement cognitif et une baisse de performance.\n- Production d’énergie : indispensable à la génération d’ATP mitochondriale.\n- Réparation de l’ADN : soutient les mécanismes de réparation cellulaire et l’intégrité génomique.\n- Protection cellulaire : contribue à la défense contre le stress oxydatif et les dommages.\n- Fonction cérébrale : soutient la santé cognitive, la mémoire et la clarté mentale.\n- Longévité cellulaire : active les sirtuines liées aux voies d’un vieillissement plus sain."
+    },
+    {
+      "id": 28,
+      "title": "Domaines de recherche et cibles",
+      "level": 2,
+      "position": 2,
+      "text": "Le maintien de niveaux adéquats de NAD+ soutient plusieurs systèmes physiologiques.\n- Énergie et mitochondries : sous-tend la production d’ATP et aide à combattre la fatigue.\n- Cerveau : concentration, clarté mentale, récupération neurologique et résilience au stress.\n- Longévité : aide à limiter le stress oxydatif, la dysfonction mitochondriale et l’usure cellulaire.\n- Performance et récupération : d’un intérêt particulier pour les sportifs, les personnes fatiguées et les seniors actifs.\n- Métabolisme : soutient l’utilisation efficace des graisses et du glucose ainsi que l’équilibre énergétique global."
+    },
+    {
+      "id": 29,
+      "title": "Optimiser les résultats expérimentaux",
+      "level": 2,
+      "position": 3,
+      "text": "Les effets du NAD+ sont cumulatifs et sont décrits comme étant amplifiés par un mode de vie globalement favorable.\n- L’activité physique régulière élève naturellement les niveaux de NAD+.\n- Une alimentation riche en polyphénols et en micronutriments essentiels.\n- Un sommeil de qualité qui soutient la régénération cellulaire et l’homéostasie du NAD+.\n- Une gestion efficace du stress, car le stress chronique épuise le NAD+ (méditation, techniques respiratoires).\n- Une hydratation suffisante pour soutenir les réactions cellulaires et l’élimination des toxines."
+    }
+  ],
+  "sourceInfo": {
+    "id": 19,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/nad-plus",
+    "sourceSlug": "nad-plus",
+    "sourceSku": "NJ500",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Métabolisme cellulaire & Énergie",
+    "editorialCategory": "Longévité & Énergie",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 21,
+    "documentId": "asgzd6969lbo18a00egodk6t",
+    "slug": "stylos-esthetique-cosmetique",
+    "label": "Esthétique et cosmétique",
+    "icon": "flask",
+    "translations": null,
+    "createdAt": "2026-11-16T17:36:16.895Z",
+    "updatedAt": "2026-11-16T17:36:17.059Z",
+    "publishedAt": "2026-11-16T17:36:17.045Z",
+    "parent": {
+      "id": 19,
+      "documentId": "p4pbvq7f5xbsg48gzfwavn17",
+      "slug": "stylos",
+      "label": "Stylos",
+      "icon": "flask",
+      "translations": null,
+      "createdAt": "2026-11-16T17:36:16.871Z",
+      "updatedAt": "2026-11-16T17:36:16.871Z",
+      "publishedAt": "2026-11-16T17:36:16.868Z"
+    }
+  },
+  "variants": [
+    {
+      "id": 40,
+      "label": "500 mg",
+      "price": 49.99,
+      "image": {
+        "id": 140,
+        "documentId": "h4k48n0pfjihgqlemtms5ukn",
+        "name": "nad+500.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_nad_500_01fc85e147.jpeg",
+            "hash": "large_nad_500_01fc85e147",
+            "mime": "image/jpeg",
+            "name": "large_nad+500.jpeg",
+            "path": null,
+            "size": 173.99,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 173990
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_nad_500_01fc85e147.jpeg",
+            "hash": "small_nad_500_01fc85e147",
+            "mime": "image/jpeg",
+            "name": "small_nad+500.jpeg",
+            "path": null,
+            "size": 60.53,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 60533
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_nad_500_01fc85e147.jpeg",
+            "hash": "medium_nad_500_01fc85e147",
+            "mime": "image/jpeg",
+            "name": "medium_nad+500.jpeg",
+            "path": null,
+            "size": 113.53,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 113529
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_nad_500_01fc85e147.jpeg",
+            "hash": "thumbnail_nad_500_01fc85e147",
+            "mime": "image/jpeg",
+            "name": "thumbnail_nad+500.jpeg",
+            "path": null,
+            "size": 9.85,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9850
+          }
+        },
+        "hash": "nad_500_01fc85e147",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 226.16,
+        "url": "/uploads/nad_500_01fc85e147.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:09:28.798Z",
+        "updatedAt": "2026-11-18T13:09:28.798Z",
+        "publishedAt": "2026-11-18T13:09:28.798Z"
+      }
+    },
+    {
+      "id": 41,
+      "label": "1000 mg",
+      "price": 79.99,
+      "image": {
+        "id": 141,
+        "documentId": "ce09k7kdqnjivglj5yvm7boh",
+        "name": "nad+1000.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_nad_1000_70260b857e.jpeg",
+            "hash": "large_nad_1000_70260b857e",
+            "mime": "image/jpeg",
+            "name": "large_nad+1000.jpeg",
+            "path": null,
+            "size": 172.57,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 172570
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_nad_1000_70260b857e.jpeg",
+            "hash": "small_nad_1000_70260b857e",
+            "mime": "image/jpeg",
+            "name": "small_nad+1000.jpeg",
+            "path": null,
+            "size": 60.84,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 60841
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_nad_1000_70260b857e.jpeg",
+            "hash": "medium_nad_1000_70260b857e",
+            "mime": "image/jpeg",
+            "name": "medium_nad+1000.jpeg",
+            "path": null,
+            "size": 113.52,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 113522
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_nad_1000_70260b857e.jpeg",
+            "hash": "thumbnail_nad_1000_70260b857e",
+            "mime": "image/jpeg",
+            "name": "thumbnail_nad+1000.jpeg",
+            "path": null,
+            "size": 9.9,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9900
+          }
+        },
+        "hash": "nad_1000_70260b857e",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 223.54,
+        "url": "/uploads/nad_1000_70260b857e.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:09:42.576Z",
+        "updatedAt": "2026-11-18T13:09:42.576Z",
+        "publishedAt": "2026-11-18T13:09:42.577Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 19,
+    "cycleLabel": "12 sem.",
+    "cycleWeeks": 12,
+    "pauseWeeks": null,
+    "timing": "Matin (énergie, clarté mentale), avant l'entraînement, ou soir (optionnel, réparation cellulaire pendant le sommeil). 2 à 5 fois par semaine selon les objectifs et la tolérance.",
+    "halfLife": "Le NAD+ circulant a une demi-vie plasmatique courte (de l'ordre de quelques minutes) ; il est rapidement capté et recyclé par les cellules, d'où l'intérêt d'un apport répété et régulier.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n25 mg\nUsage courant\nDosage le plus utilisé\n50–100 mg\nÉlevé\nUtilisateurs expérimentés\n150 mg\nCycle 12 sem.\nTiming Matin (énergie, clarté mentale), avant l'entraînement, ou soir (optionnel, réparation cellulaire pendant le sommeil). 2 à 5 fois par semaine selon les objectifs et la tolérance.\nDemi-vie Le NAD+ circulant a une demi-vie plasmatique courte (de l'ordre de quelques minutes) ; il est rapidement capté et recyclé par les cellules, d'où l'intérêt d'un apport répété et régulier.\nProtocole de titration\n1\nSemaine 1-2 : 25 mg SC, 2 fois/semaine\n2 sem.\n25 mg\n2\nSemaine 3-4 : 50-100 mg SC, 2-3 fois/semaine\n2 sem.\n75 mg\n3\nSemaine 5+ : 100-150 mg SC, 3 fois/semaine\n4 sem.\n125 mg\nOn reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement.",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/nad-plus#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 55,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "25 mg",
+        "valueMin": 25,
+        "valueMax": 25,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 56,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "50–100 mg",
+        "valueMin": 50,
+        "valueMax": 100,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 57,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "150 mg",
+        "valueMin": 150,
+        "valueMax": 150,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [
+      {
+        "id": 30,
+        "step": 1,
+        "position": 1,
+        "periodLabel": "Semaine 1-2 : 25 mg SC, 2 fois/semaine",
+        "periodUnit": "semaine",
+        "periodStart": 1,
+        "periodEnd": 2,
+        "openEnded": false,
+        "durationLabel": "2 sem.",
+        "durationWeeks": 2,
+        "valueText": "25 mg",
+        "valueMin": 25,
+        "valueMax": 25,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 31,
+        "step": 2,
+        "position": 2,
+        "periodLabel": "Semaine 3-4 : 50-100 mg SC, 2-3 fois/semaine",
+        "periodUnit": "semaine",
+        "periodStart": 3,
+        "periodEnd": 4,
+        "openEnded": false,
+        "durationLabel": "2 sem.",
+        "durationWeeks": 2,
+        "valueText": "75 mg",
+        "valueMin": 75,
+        "valueMax": 75,
+        "unit": "mg",
+        "description": null
+      },
+      {
+        "id": 32,
+        "step": 3,
+        "position": 3,
+        "periodLabel": "Semaine 5+ : 100-150 mg SC, 3 fois/semaine",
+        "periodUnit": "semaine",
+        "periodStart": 5,
+        "periodEnd": 5,
+        "openEnded": true,
+        "durationLabel": "4 sem.",
+        "durationWeeks": 4,
+        "valueText": "125 mg",
+        "valueMin": 125,
+        "valueMax": 125,
+        "unit": "mg",
+        "description": null
+      }
+    ],
+    "reconstitution": null,
+    "notes": [
+      {
+        "id": 405,
+        "text": "On reste sur un palier et on laisse l'accumulation naturelle agir. Progresser lentement."
+      }
+    ],
+    "relatedSections": [
+      {
+        "id": 35,
+        "title": "Logique des protocoles de recherche",
+        "text": "En sous-cutané : 20 à 150 mg par injection. Un début très bas (20 à 25 mg) est décrit pour évaluer la tolérance (le NAD+ pique/brûle), puis une augmentation progressive jusqu'à ~150 mg maximum en SC. Les doses plus élevées (250 à 500 mg) relèvent de la perfusion IV lente en milieu médical — jamais du sous-cutané.\n- Bien-être général : 2 à 3 injections par semaine.\n- Performance & récupération : 3 à 5 injections par semaine.\n- Longévité & optimisation : 3 à 5 injections par semaine.\n- Injection très lente avec changement de site pour limiter la sensation de brûlure."
+      }
+    ],
+    "extraStats": []
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "id": 76,
+  "documentId": "p0l075klyh3jh10qz03v8trn",
+  "slug": "kisspeptin",
+  "name": "Kisspeptin",
+  "description": "Kisspeptin-10 (5 mg) : peptide synthétique constitué de dix acides aminés, reconnu pour son interaction avec le récepteur KISS1.",
+  "short": null,
+  "price": 39.99,
+  "featured": false,
+  "subtitle": null,
+  "status": null,
+  "intro": "Composé de dix acides aminés, le Kisspeptin-10 est un peptide obtenu par synthèse qui se lie au récepteur KISS1 (KISS1R), impliqué dans les mécanismes de régulation neuroendocrinienne. Présenté en flacon de 5 mg, ce produit est réservé aux travaux de recherche en laboratoire. Il n'est destiné ni à l'administration humaine ni à l'utilisation vétérinaire.",
+  "purityNote": null,
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Structure",
+          "value": "Synthetic decapeptide composed of 10 amino acids"
+        },
+        {
+          "label": "Sequence",
+          "value": "YNWNSFGLRF-NH₂"
+        },
+        {
+          "label": "Research areas",
+          "value": "KISS1R signalling, GnRH and neuroendocrine regulation of reproductive function"
+        },
+        {
+          "label": "Evidence level",
+          "value": "Experimental data and human studies are available; clinical implications remain limited"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Reproductive signalling",
+          "text": "May help researchers better understand the neuroendocrine signals involved in reproductive regulation."
+        },
+        {
+          "title": "GnRH release",
+          "text": "Its interaction with KISS1R is studied for a potential role in modulating GnRH release."
+        },
+        {
+          "title": "LH and FSH regulation",
+          "text": "Research explores its possible influence on hormonal signals controlling LH and FSH secretion."
+        },
+        {
+          "title": "Hypothalamic–pituitary axis",
+          "text": "May help clarify communication mechanisms between the hypothalamus and the pituitary gland."
+        },
+        {
+          "title": "Reproductive function",
+          "text": "It is investigated in relation to endocrine mechanisms associated with puberty and reproductive function."
+        },
+        {
+          "title": "Neuroendocrine research",
+          "text": "Provides a model for studying interactions between neuronal signalling and hormonal regulation."
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:26.544Z",
+  "updatedAt": "2026-11-24T19:57:42.240Z",
+  "publishedAt": "2026-11-24T19:57:42.039Z",
+  "image": {
+    "id": 153,
+    "documentId": "puaw9rmlnx0aeqtqsoin1ga1",
+    "name": "CB87316E-0799-412B-B5E3-167546D76B9F.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "large_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "large_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 1782.43,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1782426
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "small_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "small_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 508.25,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 508245
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "medium_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "medium_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 1065.06,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1065060
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+        "hash": "thumbnail_CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+        "mime": "image/png",
+        "name": "thumbnail_CB87316E-0799-412B-B5E3-167546D76B9F.png",
+        "path": null,
+        "size": 60.92,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60923
+      }
+    },
+    "hash": "CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 617.98,
+    "url": "/uploads/CB_87316_E_0799_412_B_B5_E3_167546_D76_B9_F_8c46e67cd2.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-22T15:42:35.046Z",
+    "updatedAt": "2026-11-22T15:42:35.046Z",
+    "publishedAt": "2026-11-22T15:42:35.047Z"
+  },
+  "variants": [],
+  "facts": [
+    {
+      "label": "Structure",
+      "value": "Décapeptide synthétique composé de 10 acides aminés"
+    },
+    {
+      "label": "Séquence",
+      "value": "YNWNSFGLRF-NH₂"
+    },
+    {
+      "label": "Domaines étudiés",
+      "value": "Signalisation KISS1R, GnRH et régulation neuroendocrinienne de la fonction reproductive"
+    },
+    {
+      "label": "Niveau de preuve",
+      "value": "Données expérimentales et études humaines disponibles ; portée clinique encore limitée"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "Structure",
+      "value": "Peptide formé d'une séquence de 10 acides aminés."
+    },
+    {
+      "label": "Origine",
+      "value": "Fragment biologiquement actif situé à l'extrémité C-terminale de la kisspeptine."
+    },
+    {
+      "label": "Séquence",
+      "value": "YNWNSFGLRF-NH₂."
+    },
+    {
+      "label": "Masse moléculaire",
+      "value": "Environ 1 302,5 Da."
+    },
+    {
+      "label": "Famille",
+      "value": "Peptides intervenant dans la signalisation neuroendocrinienne."
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Signalisation reproductive",
+      "text": "Pourrait contribuer à mieux comprendre les signaux neuroendocriniens impliqués dans la régulation de la fonction reproductive."
+    },
+    {
+      "title": "Libération de GnRH",
+      "text": "Son interaction avec KISS1R est étudiée pour son rôle potentiel dans la modulation de la libération de GnRH."
+    },
+    {
+      "title": "Régulation de LH et FSH",
+      "text": "Les recherches explorent son influence possible sur les signaux hormonaux qui contrôlent la sécrétion de LH et de FSH."
+    },
+    {
+      "title": "Axe hypothalamo-hypophysaire",
+      "text": "Pourrait aider à mieux caractériser les mécanismes de communication entre l’hypothalamus et l’hypophyse."
+    },
+    {
+      "title": "Fonction reproductive",
+      "text": "Fait l’objet d’études sur les mécanismes endocriniens associés à la puberté et à la fonction reproductive."
+    },
+    {
+      "title": "Recherche neuroendocrinienne",
+      "text": "Offre un modèle d’étude des interactions entre signalisation neuronale et régulation hormonale."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "Fixation au récepteur KISS1R — La kisspeptine reconnaît et se lie à son récepteur dédié."
+    },
+    {
+      "text": "Activation des neurones — Cette interaction mobilise des neurones hypothalamiques associés à la signalisation de la GnRH."
+    },
+    {
+      "text": "Signal GnRH — La voie activée participe à la libération de la gonadolibérine."
+    },
+    {
+      "text": "Relais hypophysaire — La GnRH intervient dans le contrôle de la sécrétion des hormones LH et FSH."
+    },
+    {
+      "text": "Réponse hormonale — LH et FSH prennent part aux processus endocriniens liés à la fonction reproductive."
+    }
+  ],
+  "history": [
+    {
+      "year": "1996 ",
+      "title": "Mise en évidence du gène KISS1",
+      "text": "Le gène KISS1 est identifié au cours de travaux portant sur la suppression des métastases tumorales."
+    },
+    {
+      "year": "2003",
+      "title": "Rôle de la kisspeptine dans la puberté",
+      "text": "Des recherches établissent l'importance de la kisspeptine et de son récepteur dans le déclenchement et la régulation de la puberté."
+    },
+    {
+      "year": "2005",
+      "title": "Début des investigations cliniques",
+      "text": "Des études menées chez l'humain mettent en évidence une modulation de la sécrétion de LH par la kisspeptine."
+    },
+    {
+      "year": "Aujourd'hui",
+      "title": "Poursuite des recherches",
+      "text": "Les travaux se poursuivent sur la voie Kisspeptin-GnRH et sa contribution aux mécanismes neuroendocriniens et reproductifs."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Effectuer les manipulations dans un espace de laboratoire approprié."
+    },
+    {
+      "text": "Prendre les précautions nécessaires pour prévenir toute contamination du flacon."
+    },
+    {
+      "text": "Protéger le produit de l'humidité pendant sa manipulation."
+    },
+    {
+      "text": "Réduire les ouvertures et manipulations répétées du contenant."
+    },
+    {
+      "text": "Suivre les consignes de manipulation communiquées par le fabricant."
+    }
+  ],
+  "storage": [],
+  "safety": [
+    {
+      "text": "Réservé exclusivement aux activités de recherche scientifique."
+    },
+    {
+      "text": "Ce produit n'est pas un médicament approuvé pour un usage personnel."
+    },
+    {
+      "text": "Les connaissances disponibles ne permettent pas de caractériser suffisamment sa sécurité à long terme."
+    },
+    {
+      "text": "Les observations concernant ses effets endocriniens doivent être évaluées dans un cadre expérimental contrôlé."
+    },
+    {
+      "text": "Ne pas détourner ce produit de son cadre de recherche pour une utilisation personnelle."
+    }
+  ],
+  "references": [],
+  "timeline": [],
+  "synergies": [
+    {
+      "title": "GnRH",
+      "text": "La GnRH constitue un relais physiologique central de la voie de régulation impliquant la kisspeptine."
+    },
+    {
+      "title": "LH",
+      "text": "La libération de cette hormone hypophysaire est influencée par la signalisation kisspeptine-GnRH."
+    },
+    {
+      "title": "FSH",
+      "text": "Cette hormone participe à la fonction reproductive et fait partie du même axe endocrinien étudié."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "text": "Sécurité à long terme : Les données actuellement disponibles restent insuffisantes pour établir un profil complet."
+    },
+    {
+      "text": "Réponse hormonale : Des variations de la sécrétion de LH et de FSH ont été rapportées dans certains travaux expérimentaux."
+    },
+    {
+      "text": "Désensibilisation possible : Une exposition répétée peut, selon le contexte, s'accompagner d'une atténuation de la réponse hormonale."
+    },
+    {
+      "text": "Incertitude d'utilisation : Les effets d'une utilisation en dehors d'un cadre contrôlé ne sont pas suffisamment établis."
+    }
+  ],
+  "extraSections": [],
+  "sourceInfo": {
+    "id": 31,
+    "sourceName": "The Emerging Therapeutic Potential of Kisspeptin and Neurokinin B",
+    "sourceUrl": "https://academic.oup.com/edrv/article/45/1/30/7226658?utm_source=chatgpt.com",
+    "sourceSlug": null,
+    "sourceSku": null,
+    "scrapedAt": null,
+    "shopCategory": null,
+    "editorialCategory": null,
+    "sourceBadge": null,
+    "sourceStage": null,
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": null,
+    "rightsNote": null
+  },
+  "dosage": null,
+  "category": {
+    "id": 17,
+    "documentId": "zmufim7sxmsa10lt7fpid9rd",
+    "slug": "sante-sexuelle",
+    "label": "Santé sexuelle",
+    "icon": "heart",
+    "translations": {
+      "en": {
+        "label": "Sexual health"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.843Z",
+    "updatedAt": "2026-11-16T17:36:16.843Z",
+    "publishedAt": "2026-11-16T17:36:16.839Z",
+    "parent": null
+  }
+}

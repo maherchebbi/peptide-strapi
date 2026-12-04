@@ -1,0 +1,773 @@
+{
+  "id": 58,
+  "documentId": "aroy5bprt7h9e5c59uubs3hr",
+  "slug": "pt-141",
+  "name": "PT-141 (Bremélanotide)",
+  "description": "Peptide de synthèse agissant sur les récepteurs de la mélanocortine, étudié pour les circuits cérébraux du désir sexuel.",
+  "short": null,
+  "price": 24.99,
+  "featured": false,
+  "subtitle": "Bremélanotide",
+  "status": null,
+  "intro": "Le PT-141, ou bremélanotide, active des récepteurs de la mélanocortine, en particulier le MC4-R, situés dans le système nerveux central. Les travaux le décrivent comme agissant sur les circuits cérébraux du désir et de l'excitation plutôt que sur la circulation sanguine. Il sert de modèle pour comprendre ces mécanismes neurologiques. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "PT-141 (Bremelanotide) is a synthetic peptide that acts as an agonist on the melanocortin receptors (MC4-R) in the brain. It stimulates sexual desire naturally by activating the neural centres responsible for arousal, without acting directly on the vascular system. Unlike conventional medicines, it does not directly induce an erection: it awakens sexual desire, arousal and motivation.",
+      "dosage": {
+        "notes": [],
+        "timing": "To be taken as required, ~30 to 60 minutes before sexual activity. Vyleesi package leaflet: maximum of 8 doses per month.",
+        "halfLife": "Terminal half-life of approximately 2.7 hours; the effects on libido are felt for several hours following subcutaneous injection.",
+        "cycleLabel": "0 weeks",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- Initial dose: 0.5 mg, 1 to 2 times a week, to assess tolerance.\n- Standard dose: 1.0 mg; advanced dose: up to 1.5 mg, 2 to 3 times a week.\n- Do not exceed 2 to 3 injections per week: excessive use desensitises the receptors.\n- Effects begin within 30 to 60 minutes; peak effects occur within 1 to 3 hours; total duration is 4 to 6 hours.\n- A gap of approximately 24 hours is recommended before the next dose.",
+            "title": "The rationale behind research protocols"
+          },
+          {
+            "text": "- Chest pain.\n- Irregular heartbeats.\n- Severe dizziness.\n- Visual disturbances.\n- An allergic reaction or any unusual and persistent reaction.",
+            "title": "Signs to look out for"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Uncontrolled hypertension: contraindicated (the product causes a temporary rise in blood pressure and a fall in heart rate)."
+        },
+        {
+          "text": "Known cardiovascular disease (coronary artery disease, history of heart attack or stroke): contraindicated."
+        },
+        {
+          "text": "Pregnancy and breastfeeding: avoid."
+        },
+        {
+          "text": "High cardiovascular risk (diabetes, obesity, smoking, treated hypertension): check blood pressure before use; medical advice required."
+        },
+        {
+          "text": "May reduce the absorption of oral medicines (e.g. naltrexone); do not exceed the recommended frequency. Known hypersensitivity: avoid."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "Developed as a result of research into Melanotan II at the University of Arizona, it has attracted attention following the observation of unexpected effects relating to sexual arousal.",
+          "title": "Derived from Melanotan II"
+        },
+        {
+          "text": "Palatin Technologies is refining the centrally acting melanocortin agonist molecule and is initially investigating its use via the nasal route to treat erectile dysfunction.",
+          "title": "Developed by Palatin"
+        },
+        {
+          "text": "The intranasal treatment programme for erectile dysfunction has been discontinued due to rises in blood pressure, and has been replaced by a subcutaneous injection for women.",
+          "title": "Programme reorientation"
+        },
+        {
+          "text": "Phase III trials in premenopausal women have met their endpoints of improving sexual desire and reducing distress in hypoactive sexual desire disorder.",
+          "title": "RECONNECT Phase III trials"
+        },
+        {
+          "text": "The FDA approved bremelanotide (Vyleesi) on 21 June 2019 for the treatment of hypoactive sexual desire disorder in premenopausal women.",
+          "title": "FDA approval (Vyleesi)"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8 °C), away from light and moisture.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C) and use within ~28 days.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Do not freeze the reconstituted solution; protect it from light and do not leave it at room temperature.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Contraindication: uncontrolled high blood pressure or treatment with antihypertensive medication — PT-141 may lower blood pressure; medical advice is required before use."
+        },
+        {
+          "text": "Ensure you stay adequately hydrated; avoid alcohol before and after the injection."
+        },
+        {
+          "text": "Do not take on an empty stomach / when your stomach is completely empty."
+        },
+        {
+          "text": "Mental and physical stimulation is described as a co-factor in the response."
+        },
+        {
+          "text": "The protocols describe the process of determining the minimum effective dose and ensuring that the timing is adhered to."
+        },
+        {
+          "text": "Vary the injection sites to avoid irritation and lipodystrophy."
+        }
+      ],
+      "subtitle": "Bremelanotide",
+      "timeline": [
+        {
+          "text": "Onset of effects: natural arousal and increased desire.",
+          "period": "30 to 60 minutes"
+        },
+        {
+          "text": "Optimal effects: desire, arousal, confidence, stamina.",
+          "period": "1 to 2 hours"
+        },
+        {
+          "text": "Total duration of effects (up to 8 hours in some cases).",
+          "period": "4 to 6 hours"
+        },
+        {
+          "text": "It is recommended that the item be left to dry before further use.",
+          "period": "24 hours"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "Ac-Nle-cyclo[Asp-His-D-Phe-Arg-Trp-Lys]-OH (cyclic heptapeptide)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "1025.2 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "PT-141 crosses the blood-brain barrier."
+        },
+        {
+          "text": "It binds to MC4-R receptors in the brain, particularly in the hypothalamus."
+        },
+        {
+          "text": "Activation of the neural pathways involved in sexual desire and arousal."
+        },
+        {
+          "text": "Increased desire, motivation and receptiveness."
+        },
+        {
+          "text": "Improved sexual experience and satisfaction."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "PDE5 inhibitor: PT-141 + Tadalafil = desire + erection + stamina. Start with low doses to assess tolerance."
+        },
+        {
+          "text": "Desire & Libido Stack: boosts desire, arousal and hormonal balance."
+        },
+        {
+          "text": "PT-141 + Maca + Ashwagandha = libido & pleasure; reduces stress and supports hormonal balance."
+        },
+        {
+          "text": "Supports hormonal balance in the Desire & Libido stack."
+        },
+        {
+          "text": "Sexual Performance Stack: improves erections, stamina and the quality of sexual intercourse."
+        },
+        {
+          "text": "A supplement to the Sexual Performance stack for firmer erections and greater confidence."
+        },
+        {
+          "text": "Stack Circulation & Pumps: optimises blood flow and relieves congestion."
+        },
+        {
+          "text": "Improves circulation and sensitivity (Circulation & Pumps stack)."
+        },
+        {
+          "text": "Supports the Circulation & Pumps stack."
+        },
+        {
+          "text": "Stack Recovery & Confidence: rapid recovery and reduced stress."
+        },
+        {
+          "text": "Reduces stress and supports mental confidence (Recovery & Confidence stack)."
+        },
+        {
+          "text": "Promotes relaxation and mental confidence (Recovery & Confidence stack)."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Naturally stimulates sexual desire in both men and women.",
+          "title": "Increased desire"
+        },
+        {
+          "text": "Enhances the response to sexual stimulation.",
+          "title": "Enhances arousal and responsiveness"
+        },
+        {
+          "text": "Promotes commitment, trust and stamina.",
+          "title": "Supports performance"
+        },
+        {
+          "text": "Rapid results with no direct effect on blood vessels.",
+          "title": "Fast-acting & natural"
+        },
+        {
+          "text": "Enhances desire and satisfaction in both sexes.",
+          "title": "For men and women"
+        },
+        {
+          "text": "Boosts confidence, mood and overall sexual wellbeing.",
+          "title": "Overall wellbeing"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A synthetic peptide described as a melanocortin receptor agonist. It is discussed in the context of research into the neurological mechanisms of sexual desire.",
+      "sideEffects": [
+        {
+          "text": "Nausea (the most common symptom; it often subsides within 15 to 30 minutes)"
+        },
+        {
+          "text": "Flushing (temporary facial or body warmth)"
+        },
+        {
+          "text": "Headaches (mild to moderate, caused by vasodilation)"
+        },
+        {
+          "text": "Drop in blood pressure (rare; may cause dizziness or tiredness)"
+        },
+        {
+          "text": "Stomach discomfort (mild, rarely observed)"
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "- PT-141 acts on the brain and sexual desire; Viagra/Cialis acts on blood flow.\n- PT-141 increases arousal and motivation; Viagra causes an erection without sexual desire.\n- PT-141 does not cause an automatic erection: sexual stimulation is still required.\n- PT-141 has a natural and gradual effect, with no direct effect on blood vessels.",
+          "title": "Differences compared with Viagra / Cialis"
+        },
+        {
+          "text": "The research focuses on issues affecting both sexes.\n- Men: low libido, lack of desire or motivation, difficulty becoming aroused, reduced sexual confidence.\n- Women: low sexual desire (HSDD), difficulty becoming aroused, increased responsiveness and satisfaction.",
+          "title": "Populations studied in the research"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:25.237Z",
+  "updatedAt": "2026-11-24T20:01:14.099Z",
+  "publishedAt": "2026-11-24T20:01:13.743Z",
+  "image": {
+    "id": 152,
+    "documentId": "ukgv63j04t59hlb3omszb2p0",
+    "name": "211C1F4D-5A5C-4F77-B08E-9F57FEFB4E1E.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839.png",
+        "hash": "large_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839",
+        "mime": "image/png",
+        "name": "large_211C1F4D-5A5C-4F77-B08E-9F57FEFB4E1E.png",
+        "path": null,
+        "size": 1776.69,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1776685
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839.png",
+        "hash": "small_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839",
+        "mime": "image/png",
+        "name": "small_211C1F4D-5A5C-4F77-B08E-9F57FEFB4E1E.png",
+        "path": null,
+        "size": 504.64,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 504641
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839.png",
+        "hash": "medium_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839",
+        "mime": "image/png",
+        "name": "medium_211C1F4D-5A5C-4F77-B08E-9F57FEFB4E1E.png",
+        "path": null,
+        "size": 1059.84,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1059836
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839.png",
+        "hash": "thumbnail_211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839",
+        "mime": "image/png",
+        "name": "thumbnail_211C1F4D-5A5C-4F77-B08E-9F57FEFB4E1E.png",
+        "path": null,
+        "size": 60.62,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60620
+      }
+    },
+    "hash": "211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 628.09,
+    "url": "/uploads/211_C1_F4_D_5_A5_C_4_F77_B08_E_9_F57_FEFB_4_E1_E_bc7f534839.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-22T15:39:43.585Z",
+    "updatedAt": "2026-11-22T15:39:43.585Z",
+    "publishedAt": "2026-11-22T15:39:43.585Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 95,
+      "label": "Séquence",
+      "value": "Ac-Nle-cyclo[Asp-His-D-Phe-Arg-Trp-Lys]-OH (heptapeptide cyclique)"
+    },
+    {
+      "id": 96,
+      "label": "Formule moléculaire",
+      "value": "C50H68N14O10"
+    },
+    {
+      "id": 97,
+      "label": "Poids moléculaire",
+      "value": "1025.2 g/mol"
+    },
+    {
+      "id": 98,
+      "label": "N° CAS",
+      "value": "189691-06-3"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 254,
+      "title": "Augmentation du désir",
+      "text": "Réveille le désir sexuel naturellement, chez l'homme et la femme."
+    },
+    {
+      "id": 255,
+      "title": "Améliore l'excitation et la réceptivité",
+      "text": "Accentue la réponse à la stimulation sexuelle."
+    },
+    {
+      "id": 256,
+      "title": "Soutient la performance",
+      "text": "Favorise l'engagement, la confiance et l'endurance."
+    },
+    {
+      "id": 257,
+      "title": "Effet rapide & naturel",
+      "text": "Résultats rapides sans effet vasculaire direct."
+    },
+    {
+      "id": 258,
+      "title": "Pour hommes et femmes",
+      "text": "Améliore le désir et la satisfaction dans les deux sexes."
+    },
+    {
+      "id": 259,
+      "title": "Bien-être global",
+      "text": "Augmente la confiance, l'humeur et le bien-être sexuel général."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 581,
+      "text": "Le PT-141 traverse la barrière hémato-encéphalique."
+    },
+    {
+      "id": 582,
+      "text": "Il se lie aux récepteurs MC4-R dans le cerveau, notamment dans l'hypothalamus."
+    },
+    {
+      "id": 583,
+      "text": "Activation des voies neuronales impliquées dans le désir sexuel et l'excitation."
+    },
+    {
+      "id": 584,
+      "text": "Augmentation du désir, de la motivation et de la réceptivité."
+    },
+    {
+      "id": 585,
+      "text": "Amélioration de l'expérience sexuelle et de la satisfaction."
+    }
+  ],
+  "history": [
+    {
+      "id": 109,
+      "year": "Années 1990",
+      "title": "Issu du Melanotan II",
+      "text": "Dérivé de la recherche sur le Melanotan II à l'Université d'Arizona, il attire l'attention après l'observation d'effets d'excitation sexuelle inattendus."
+    },
+    {
+      "id": 110,
+      "year": "Années 2000",
+      "title": "Développement par Palatin",
+      "text": "Palatin Technologies affine la molécule en agoniste mélanocortine à action centrale et l'étudie d'abord par voie nasale contre la dysfonction érectile."
+    },
+    {
+      "id": 111,
+      "year": "2008",
+      "title": "Réorientation du programme",
+      "text": "Le programme intranasal contre la dysfonction érectile est abandonné en raison de hausses de tension artérielle, au profit d'une injection sous-cutanée chez la femme."
+    },
+    {
+      "id": 112,
+      "year": "2016",
+      "title": "Essais de phase III RECONNECT",
+      "text": "Les essais de phase III chez des femmes préménopausées atteignent leurs critères d'amélioration du désir et de réduction de la détresse dans le trouble du désir sexuel hypoactif."
+    },
+    {
+      "id": 113,
+      "year": "2019",
+      "title": "Approbation FDA (Vyleesi)",
+      "text": "La FDA approuve le bremélanotide (Vyleesi) le 21 juin 2019 pour le trouble du désir sexuel hypoactif chez la femme préménopausée."
+    }
+  ],
+  "handling": [
+    {
+      "id": 586,
+      "text": "Contre-indication : hypertension non contrôlée ou traitement antihypertenseur — le PT-141 peut abaisser la tension ; avis médical requis avant usage."
+    },
+    {
+      "id": 587,
+      "text": "Maintenir une hydratation suffisante ; éviter l'alcool avant et après l'injection."
+    },
+    {
+      "id": 588,
+      "text": "Ne pas utiliser à jeun complet / sur estomac complètement vide."
+    },
+    {
+      "id": 589,
+      "text": "La stimulation mentale et physique est décrite comme un cofacteur de la réponse."
+    },
+    {
+      "id": 590,
+      "text": "Les protocoles décrivent la recherche de la dose minimale efficace et le respect du timing."
+    },
+    {
+      "id": 591,
+      "text": "Alterner les zones d'injection pour éviter irritations et lipodystrophies."
+    }
+  ],
+  "storage": [
+    {
+      "id": 86,
+      "label": "Avant reconstitution",
+      "text": "conserver la poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière et de l'humidité."
+    },
+    {
+      "id": 87,
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C) et utiliser sous ~28 jours."
+    },
+    {
+      "id": 88,
+      "label": "Note",
+      "text": "Ne pas congeler la solution reconstituée ; la protéger de la lumière et ne pas la laisser à température ambiante."
+    }
+  ],
+  "safety": [
+    {
+      "id": 592,
+      "text": "Hypertension non contrôlée : contre-indiquée (le produit augmente transitoirement la pression artérielle et abaisse la fréquence cardiaque)."
+    },
+    {
+      "id": 593,
+      "text": "Maladie cardiovasculaire connue (coronaropathie, antécédent d'infarctus/AVC) : contre-indiquée."
+    },
+    {
+      "id": 594,
+      "text": "Grossesse et allaitement : à éviter."
+    },
+    {
+      "id": 595,
+      "text": "Risque cardiovasculaire élevé (diabète, obésité, tabagisme, HTA traitée) : contrôler la tension avant usage, avis médical requis."
+    },
+    {
+      "id": 596,
+      "text": "Peut réduire l'absorption des médicaments oraux (ex. naltrexone) ; ne pas dépasser la fréquence recommandée. Hypersensibilité connue : à éviter."
+    }
+  ],
+  "references": [
+    {
+      "id": 80,
+      "label": "VYLEESI (bremelanotide) — FDA Prescribing Information",
+      "href": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/210557s000lbl.pdf"
+    },
+    {
+      "id": 81,
+      "label": "Bremelanotide — Drugs.com",
+      "href": "https://www.drugs.com/monograph/bremelanotide.html"
+    },
+    {
+      "id": 82,
+      "label": "Bremelanotide — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Bremelanotide"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 104,
+      "number": "01",
+      "period": "30 à 60 minutes",
+      "text": "Début des effets : excitation naturelle et désir accru."
+    },
+    {
+      "id": 105,
+      "number": "02",
+      "period": "1 à 2 heures",
+      "text": "Effets optimaux : désir, excitation, confiance, endurance."
+    },
+    {
+      "id": 106,
+      "number": "03",
+      "period": "4 à 6 heures",
+      "text": "Durée totale des effets (jusqu'à 8 heures dans certains cas)."
+    },
+    {
+      "id": 107,
+      "number": "04",
+      "period": "24 heures",
+      "text": "Récupération recommandée avant une nouvelle utilisation."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 260,
+      "title": "Tadalafil (Cialis)",
+      "text": "Inhibiteur de la PDE5 : PT-141 + Tadalafil = désir + érection + endurance. Commencer avec de faibles doses pour évaluer la tolérance."
+    },
+    {
+      "id": 261,
+      "title": "Maca",
+      "text": "Stack Désir & Libido : booste le désir, l'excitation et l'équilibre hormonal."
+    },
+    {
+      "id": 262,
+      "title": "Ashwagandha",
+      "text": "PT-141 + Maca + Ashwagandha = libido & plaisir ; réduit le stress et soutient l'équilibre hormonal."
+    },
+    {
+      "id": 263,
+      "title": "Zinc",
+      "text": "Soutient l'équilibre hormonal dans le stack Désir & Libido."
+    },
+    {
+      "id": 264,
+      "title": "L-Arginine",
+      "text": "Stack Performance sexuelle : améliore l'érection, l'endurance et la qualité des rapports."
+    },
+    {
+      "id": 265,
+      "title": "Tongkat Ali",
+      "text": "Complément du stack Performance sexuelle pour érections plus fermes et confiance."
+    },
+    {
+      "id": 266,
+      "title": "Citrulline Malate",
+      "text": "Stack Circulation & Pumps : optimise le flux sanguin et la congestion."
+    },
+    {
+      "id": 267,
+      "title": "Nitrates (Betterave)",
+      "text": "Améliore la circulation et la sensibilité (stack Circulation & Pumps)."
+    },
+    {
+      "id": 268,
+      "title": "P5P (Vitamine B6)",
+      "text": "Soutient le stack Circulation & Pumps."
+    },
+    {
+      "id": 269,
+      "title": "Magnésium",
+      "text": "Stack Récupération & Confiance : récupération rapide et réduction du stress."
+    },
+    {
+      "id": 270,
+      "title": "Rhodiola",
+      "text": "Réduit le stress et soutient la confiance mentale (stack Récupération & Confiance)."
+    },
+    {
+      "id": 271,
+      "title": "L-Théanine",
+      "text": "Favorise la détente et la confiance mentale (stack Récupération & Confiance)."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 597,
+      "text": "Nausées (les plus courantes, disparaissent souvent en 15 à 30 min)"
+    },
+    {
+      "id": 598,
+      "text": "Rougeurs (chaleur faciale ou corporelle temporaire)"
+    },
+    {
+      "id": 599,
+      "text": "Maux de tête (légers à modérés, liés à la vasodilatation)"
+    },
+    {
+      "id": 600,
+      "text": "Baisse de la pression (rare, peut provoquer étourdissements ou fatigue)"
+    },
+    {
+      "id": 601,
+      "text": "Gêne gastrique (discrète, rarement observée)"
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 53,
+      "title": "Différence avec le Viagra / Cialis",
+      "level": 2,
+      "position": 1,
+      "text": "- PT-141 agit sur le cerveau et le désir ; le Viagra/Cialis agit sur le flux sanguin.\n- PT-141 augmente l'excitation et la motivation ; le Viagra provoque une érection sans désir.\n- PT-141 ne provoque pas d'érection automatique : une stimulation sexuelle reste nécessaire.\n- Effet naturel et progressif du PT-141, sans action vasculaire directe."
+    },
+    {
+      "id": 54,
+      "title": "Populations étudiées dans la recherche",
+      "level": 2,
+      "position": 2,
+      "text": "Les travaux de recherche portent sur des sujets des deux sexes.\n- Hommes : faible libido, manque de désir ou de motivation, difficultés d'excitation, confiance sexuelle réduite.\n- Femmes : faible désir sexuel (HSDD), difficulté à atteindre l'excitation, réceptivité et satisfaction accrues."
+    }
+  ],
+  "sourceInfo": {
+    "id": 28,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/pt-141",
+    "sourceSlug": "pt-141",
+    "sourceSku": "P41",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Hormones & Fertilité",
+    "editorialCategory": "Santé sexuelle",
+    "sourceBadge": null,
+    "sourceStage": "FDA",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 17,
+    "documentId": "zmufim7sxmsa10lt7fpid9rd",
+    "slug": "sante-sexuelle",
+    "label": "Santé sexuelle",
+    "icon": "heart",
+    "translations": {
+      "en": {
+        "label": "Sexual health"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.843Z",
+    "updatedAt": "2026-11-16T17:36:16.843Z",
+    "publishedAt": "2026-11-16T17:36:16.839Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 28,
+    "cycleLabel": "0 sem.",
+    "cycleWeeks": null,
+    "pauseWeeks": null,
+    "timing": "À la demande, ~30 à 60 min avant l'activité sexuelle. Notice Vyleesi : plafond de 8 doses maximum par mois.",
+    "halfLife": "Demi-vie terminale d'environ 2,7 heures ; les effets sur le désir sont ressentis pendant plusieurs heures après l'injection sous-cutanée.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n0.5 mg\nUsage courant\nDosage le plus utilisé\n1–1.5 mg\nÉlevé\nUtilisateurs expérimentés\n1.5 mg\nCycle 0 sem.\nTiming À la demande, ~30 à 60 min avant l'activité sexuelle. Notice Vyleesi : plafond de 8 doses maximum par mois.\nDemi-vie Demi-vie terminale d'environ 2,7 heures ; les effets sur le désir sont ressentis pendant plusieurs heures après l'injection sous-cutanée.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/pt-141#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 82,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "0.5 mg",
+        "valueMin": 0.5,
+        "valueMax": 0.5,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 83,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "1–1.5 mg",
+        "valueMin": 1,
+        "valueMax": 1.5,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 84,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "1.5 mg",
+        "valueMin": 1.5,
+        "valueMax": 1.5,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 16,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=pt-141",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 45,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Palier initial : 0,5 mg, 1 à 2 fois par semaine, pour évaluer la tolérance.\n- Palier courant 1,0 mg ; palier avancé jusqu'à 1,5 mg, 2 à 3 fois par semaine.\n- Ne pas dépasser 2 à 3 injections par semaine : l'excès désensibilise les récepteurs.\n- Début des effets 30 à 60 min ; effets optimaux 1 à 3 h ; durée totale 4 à 6 h.\n- Intervalle décrit d'environ 24 heures avant une nouvelle administration."
+      },
+      {
+        "id": 46,
+        "title": "Signes à surveiller",
+        "text": "- Douleur thoracique.\n- Palpitations irrégulières.\n- Vertiges sévères.\n- Troubles visuels.\n- Réaction allergique ou toute réaction inhabituelle et persistante."
+      }
+    ],
+    "extraStats": []
+  }
+}

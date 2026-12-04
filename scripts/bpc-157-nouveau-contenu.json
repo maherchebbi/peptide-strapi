@@ -1,0 +1,893 @@
+{
+  "id": 40,
+  "documentId": "krglp0zqpthz1c41rnbnztbq",
+  "slug": "bpc-157",
+  "name": "BPC-157",
+  "description": "Le BPC-157 est un pentadécapeptide de synthèse dont la séquence reprend un fragment d’une protéine du suc gastrique. Il est surtout cité dans des modèles animaux de lésions tendineuses, musculaires et digestives. Les données chez l’humain restent quasi inexistantes : il s’agit d’un composé de recherche, non approuvé comme médicament.",
+  "short": "Courte chaîne de 15 acides aminés, apparentée à une protéine du suc gastrique, étudiée en laboratoire pour ses effets sur la cicatrisation des tendons, des muscles et de la muqueuse digestive.",
+  "price": 23.99,
+  "featured": true,
+  "subtitle": "Pentadécapeptide de synthèse (Body Protection Compound-157)",
+  "status": null,
+  "intro": "Le BPC-157 (Body Protection Compound-157) est un peptide linéaire de 15 acides aminés, produit par synthèse chimique. Sa séquence est tirée d’une protéine plus grande, nommée BPC, repérée dans le suc gastrique ; les premiers travaux ont été publiés au début des années 1990 par l’équipe de Predrag Sikirić, à Zagreb. Depuis, la littérature l’a surtout examiné dans des modèles animaux : sections de tendon, lésions musculaires, fractures, ulcères et atteintes nerveuses. Une revue systématique publiée en 2025 n’a retenu que 36 études, dont 35 précliniques et une seule clinique : le niveau de preuve reste donc préclinique. Le BPC-157 est proposé ici exclusivement comme composé de recherche en laboratoire.",
+  "purityNote": "Une pureté HPLC élevée indique que l’essentiel du signal mesuré correspond au peptide visé, et non à des fragments ou à des impuretés. Ce n’est pas la quantité de peptide contenue dans le flacon : la poudre pèse aussi les contre-ions issus de la synthèse (acétate ou TFA) et un peu d’eau résiduelle. Pour calculer une concentration réelle après reconstitution, il faut donc se référer à la teneur nette en peptide indiquée sur le certificat d’analyse.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Length",
+          "value": "15 amino acids",
+          "note": "Linear pentadecapeptide"
+        },
+        {
+          "label": "Origin",
+          "value": "Chemical synthesis",
+          "note": "Sequence taken from a gastric-juice protein"
+        },
+        {
+          "label": "Plasma half-life",
+          "value": "Under 30 minutes",
+          "note": "Measured in animals"
+        },
+        {
+          "label": "Human data",
+          "value": "Very limited",
+          "note": "1 clinical study out of 36 in a 2025 review"
+        }
+      ],
+      "intro": "BPC-157 (Body Protection Compound-157) is a linear peptide of 15 amino acids, made by chemical synthesis. Its sequence comes from a larger protein, called BPC, identified in gastric juice; the first papers were published in the early 1990s by Predrag Sikirić’s team in Zagreb. Since then the literature has mostly examined it in animal models: tendon transection, muscle injury, fractures, ulcers and nerve damage. A systematic review published in 2025 retained only 36 studies, 35 preclinical and one clinical, so the level of evidence remains preclinical. BPC-157 is offered here exclusively as a laboratory research compound.",
+      "dosage": {
+        "notes": [],
+        "timing": "1 to 2 injections a day, depending on the objective; maintenance: 2 to 5 injections a week",
+        "halfLife": "Short plasma half-life (ranging from a few minutes to less than ~30 minutes in animals), but prolonged tissue effects extending beyond clearance.",
+        "cycleLabel": "8 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2.5 ml BAC water = 4 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- Acute repair: the protocols describe frequent sessions over 4 to 8 weeks.\n- Chronic regeneration: longer protocols (8 to 12 weeks or more) for tendinopathies and chronic pain.\n- Post-operative context: protocols described over 4 to 12 weeks.\n- Digestive models: protocols over 4 to 12 weeks, often under fasting conditions as reported in the literature.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "No clinical safety data have been published to date; the absence of toxicity reported in animals does not automatically carry over to humans."
+        },
+        {
+          "text": "Theoretical caution linked to angiogenesis stimulation: its effect has not been assessed in the presence of a tumour or a history of cancer."
+        },
+        {
+          "text": "No data on pregnancy, breastfeeding or use in children."
+        },
+        {
+          "text": "Substance on the WADA S0 list: prohibited at all times for athletes subject to anti-doping rules."
+        },
+        {
+          "text": "For laboratory research use only. Not intended for human or veterinary use and not a substitute for treatment or medical advice."
+        }
+      ],
+      "stacks": [
+        {
+          "title": "BPC-157 / TB-500 duo: soft tissue",
+          "text": "A combination of two peptides whose mechanisms are described as different.\nBPC-157 Local repair, tendons and ligaments, digestive mucosa TB-500 Cell migration, tissue flexibility, regeneration\nWhy this combination: it rests on mechanistic reasoning (local angiogenesis on one side, broader cell migration on the other), not on comparative trials.\nResearch content: neither dosage nor efficacy of the combination is validated in humans."
+        }
+      ],
+      "history": [
+        {
+          "title": "First publications",
+          "text": "Predrag Sikirić’s team (University of Zagreb) publishes the first papers on a peptide derived from a gastric-juice protein, initially studied for its protective effects on the stomach."
+        },
+        {
+          "title": "Digestive lesions and arthritis",
+          "text": "Rat studies link BPC-157 to milder digestive lesions caused by anti-inflammatory drugs and to an arthritis model."
+        },
+        {
+          "title": "Tendons and fibroblasts",
+          "text": "Studies on Achilles tendon transection in rats, then on tendon fibroblasts, describe better healing and increased cell migration."
+        },
+        {
+          "title": "Banned in sport",
+          "text": "The World Anti-Doping Agency lists BPC-157 under category S0 (non-approved substances), which prohibits it at all times."
+        },
+        {
+          "title": "FDA Category 2",
+          "text": "The FDA places BPC-157 among Category 2 bulk substances (section 503A) because of safety concerns, which blocks its compounding in US pharmacies."
+        },
+        {
+          "title": "First orthopaedic systematic review",
+          "text": "A review published in HSS Journal identifies 36 studies, 35 preclinical and one clinical, and finds no clinical safety data."
+        },
+        {
+          "title": "Leaving Category 2",
+          "text": "In April 2026 the FDA removes BPC-157 from Category 2 after the original nominations were withdrawn, without approving it. The agency’s compounding advisory committee reviewed it in July 2026; its opinion is non-binding and the compound remains unapproved."
+        }
+      ],
+      "storage": [
+        {
+          "label": "Freeze-dried powder",
+          "text": "Keep closed, away from light and moisture: in the freezer (−20 °C) for the long term, in the fridge (2–8 °C) for short periods."
+        },
+        {
+          "label": "After reconstitution",
+          "text": "Keep in the fridge (2–8 °C), away from light, and use within a few weeks at most; the exact time depends on the solvent and the sterility of the preparation."
+        },
+        {
+          "label": "Avoid",
+          "text": "Repeated freezing and thawing, heat, prolonged exposure to air. Place the vial at the back of the fridge rather than in the door."
+        }
+      ],
+      "handling": [
+        {
+          "text": "Handle the freeze-dried powder in a clean environment, with gloves and sterile equipment."
+        },
+        {
+          "text": "Let the vial return to room temperature before opening to limit condensation."
+        },
+        {
+          "text": "Divide the reconstituted solution into aliquots to avoid repeated withdrawals from the same vial."
+        },
+        {
+          "text": "Label each preparation: date, concentration, lot number."
+        },
+        {
+          "text": "Discard any solution that is cloudy, coloured or contains particles."
+        },
+        {
+          "text": "Check the lot’s certificate of analysis and follow standard laboratory safety rules."
+        }
+      ],
+      "subtitle": "Synthetic pentadecapeptide (Body Protection Compound-157)",
+      "timeline": [],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "GEPPPGKPADDAGLV"
+        },
+        {
+          "label": "Molecular formula",
+          "value": "C62H98N16O22"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "≈ 1419.5 g/mol"
+        },
+        {
+          "label": "CAS No.",
+          "value": "137525-51-0"
+        },
+        {
+          "label": "Synonyms",
+          "value": "Bepecin, PL 14736"
+        },
+        {
+          "label": "PubChem ID",
+          "value": "CID 9941957"
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Angiogenesis: pathways linked to blood-vessel formation are activated in cell and animal models, which could improve blood supply to injured tissue."
+        },
+        {
+          "text": "Cell migration: in rat tendon fibroblasts, the peptide increases migration and F-actin formation, two steps of repair."
+        },
+        {
+          "text": "Growth signalling: increased expression of the growth hormone receptor and activation of proliferation pathways (including ERK1/2 in endothelial cells) are reported."
+        },
+        {
+          "text": "Inflammation: a drop in certain pro-inflammatory cytokines is described in several models."
+        },
+        {
+          "text": "Nitric oxide: the peptide is described as modulating the NO system, involved in mucosal protection and vascularisation."
+        },
+        {
+          "text": "These mechanisms come from preclinical studies; they are not confirmed in humans."
+        }
+      ],
+      "synergies": [
+        {
+          "title": "BPC-157 + TB-500",
+          "text": "Two peptides often studied side by side: one is described as acting locally on angiogenesis, the other on cell migration more broadly. No clinical data establish a benefit of the combination. View product details & add to basket →"
+        },
+        {
+          "title": "BPC-157 + CJC-1295 / Ipamorelin",
+          "text": "The catalogue also offers a CJC-1295 / Ipamorelin blend, which targets the growth hormone axis. These peptides are studied separately; to our knowledge, no controlled study of their combination with BPC-157 has been published."
+        },
+        {
+          "title": "BPC-157 + GHK-Cu",
+          "text": "GHK-Cu is studied for skin and collagen biology. The catalogue’s GLOW and KLOW blends combine it with BPC-157 and TB-500; each component remains documented separately."
+        }
+      ],
+     "highlights": [
+  {
+    "title": "Potential Support for Tendon and Ligament Repair",
+    "text": "Preclinical studies suggest that BPC-157 may support certain tendon and ligament repair processes, with structural and functional improvements observed in animal models."
+  },
+  {
+    "title": "Muscle Recovery",
+    "text": "Experimental models of muscle injury have reported encouraging findings regarding tissue recovery and certain aspects of muscle function."
+  },
+  {
+    "title": "Gastrointestinal Mucosal Protection",
+    "text": "BPC-157 has shown potential protective effects in animal models of gastric and intestinal injury, including damage caused by certain irritating agents."
+  },
+  {
+    "title": "Potential Support for Nerve Regeneration",
+    "text": "Preclinical research suggests that BPC-157 may contribute to peripheral nerve regeneration following experimental injury."
+  },
+  {
+    "title": "Bone Repair Potential",
+    "text": "Animal studies have explored its influence on fracture healing and certain mechanisms involved in bone tissue repair."
+  },
+  {
+    "title": "Support for Tissue Repair Mechanisms",
+    "text": "BPC-157 is being investigated for its potential influence on new blood vessel formation, cell migration, and other mechanisms associated with tissue repair."
+  }
+],
+      "purityNote": "A high HPLC purity means that most of the measured signal comes from the target peptide rather than from fragments or impurities. It is not the amount of peptide in the vial: the powder also weighs the counter-ions left by synthesis (acetate or TFA) and some residual water. To work out a real concentration after reconstitution, use the net peptide content stated on the certificate of analysis.",
+      "description": "BPC-157 is a synthetic pentadecapeptide whose sequence is taken from a fragment of a protein found in gastric juice. It is mostly cited in animal models of tendon, muscle and digestive injuries. Human data remain almost non-existent: it is a research compound, not approved as a medicine.",
+      "sideEffects": [
+        {
+          "text": "The few preclinical toxicity studies report neither a lethal dose nor adverse effects on several organs."
+        },
+        {
+          "text": "No clinical safety data in humans: tolerance, long-term effects and interactions remain unknown."
+        },
+        {
+          "text": "Effects mentioned outside scientific settings (local irritation, headaches) come from anecdotal reports, not controlled trials."
+        },
+        {
+          "text": "The sometimes-claimed “non-hormonal” character is not established: increased growth hormone receptor expression has been described in models."
+        }
+      ],
+      "extraSections": [
+        {
+          "title": "Identity card",
+          "text": "BPC-157 is a linear peptide whose sequence reproduces a fragment of the BPC protein, identified in gastric juice.\n- Name: Body Protection Compound-157 (also called Bepecin or PL 14736)\n- Sequence: GEPPPGKPADDAGLV, i.e. 15 amino acids\n- Production: chemical synthesis\n- Molecular mass: about 1419.5 Da\n- Form: freeze-dried powder"
+        },
+        {
+          "title": "What animal models show",
+          "text": "Nearly all published results come from rodents, tissue by tissue.\n- Tendons and ligaments: transection or avulsion injuries, with improved structural and biomechanical outcomes.\n- Muscle: transection and crush models.\n- Bone: fracture models.\n- Digestive tract: induced ulcers and lesions, the historical field of research.\n- Nervous system: regeneration after nerve transection, traumatic brain lesions.\n- Heart and vessels: cytoprotective effects described in a few models."
+        },
+        {
+          "title": "What is known, and what is not",
+          "text": "- Known: the sequence, mass and structure of the peptide; cellular and tissue effects described in several rodent models.\n- Known: a plasma half-life under 30 minutes in animals, liver metabolism and kidney clearance.\n- Unknown: efficacy in humans, clinical safety, long-term effects, interactions.\n- Unknown: the link between doses used in rodents and any human exposure.\n- Worth remembering: a 2025 systematic review identified only one clinical study, retrospective, in 12 patients with knee pain."
+        },
+        {
+          "title": "Frequently asked questions",
+          "text": "- Is BPC-157 a medicine? No. It is not approved by the FDA for any indication; leaving Category 2 in 2026 is not an approval.\n- Is it allowed in competition? No, it has been on the WADA S0 list since 2022.\n- What does HPLC purity mean? It measures the share of the target peptide among impurities, not the net amount of peptide in the vial.\n- Why is the half-life mentioned? It shows that the peptide is cleared quickly in animals; it says nothing about how long biological effects last."
+        }
+      ],
+      "short": "A short chain of 15 amino acids related to a gastric-juice protein, studied in the laboratory for its effects on tendon, muscle and digestive-mucosa healing.",
+      "references": [
+        {
+          "label": "Systematic review in orthopaedic sports medicine (HSS Journal, 2025)"
+        },
+        {
+          "label": "Narrative review on musculoskeletal healing (2025)"
+        },
+        {
+          "label": "Review on soft-tissue healing (Cell and Tissue Research, 2019)"
+        },
+        {
+          "label": "PubChem compound record (CID 9941957)"
+        },
+        {
+          "label": "FDA — 503A bulk substances"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:20.565Z",
+  "updatedAt": "2026-11-24T19:51:46.188Z",
+  "publishedAt": "2026-11-24T19:51:45.720Z",
+  "image": {
+    "id": 86,
+    "documentId": "ix48dyl9xa97yctntzszelyw",
+    "name": "E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "large_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "large_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 1797.87,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1797869
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "small_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "small_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 512.07,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 512069
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "medium_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "medium_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 1074.21,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1074206
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "thumbnail_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "thumbnail_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 60.98,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60976
+      }
+    },
+    "hash": "E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 624.25,
+    "url": "/uploads/E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:20:45.469Z",
+    "updatedAt": "2026-11-16T22:20:45.469Z",
+    "publishedAt": "2026-11-16T22:20:45.473Z"
+  },
+  "facts": [
+    {
+      "label": "Longueur",
+      "value": "15 acides aminés",
+      "note": "Pentadécapeptide linéaire"
+    },
+    {
+      "label": "Origine",
+      "value": "Synthèse chimique",
+      "note": "Séquence tirée d’une protéine du suc gastrique"
+    },
+    {
+      "label": "Demi-vie plasmatique",
+      "value": "Moins de 30 minutes",
+      "note": "Mesurée chez l’animal"
+    },
+    {
+      "label": "Données chez l’humain",
+      "value": "Très limitées",
+      "note": "1 étude clinique sur 36 dans une revue de 2025"
+    }
+  ],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "GEPPPGKPADDAGLV"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C62H98N16O22"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "≈ 1419,5 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "137525-51-0"
+    },
+    {
+      "label": "Synonymes",
+      "value": "Bepecin, PL 14736"
+    },
+    {
+      "label": "Identifiant PubChem",
+      "value": "CID 9941957"
+    }
+  ],
+"highlights": [
+  {
+    "title": "Soutien potentiel à la réparation des tendons et ligaments",
+    "text": "Les études précliniques suggèrent que le BPC-157 pourrait favoriser certains processus de réparation des tendons et des ligaments, avec des améliorations structurelles et fonctionnelles observées chez l’animal."
+  },
+  {
+    "title": "Récupération musculaire",
+    "text": "Des modèles expérimentaux de lésions musculaires ont rapporté des résultats encourageants concernant la récupération des tissus et certains paramètres de la fonction musculaire."
+  },
+  {
+    "title": "Protection de la muqueuse digestive",
+    "text": "Le BPC-157 a montré un potentiel protecteur dans des modèles animaux de lésions gastriques et intestinales, notamment celles provoquées par certains agents irritants."
+  },
+  {
+    "title": "Soutien potentiel à la régénération nerveuse",
+    "text": "Des recherches précliniques suggèrent une possible contribution du BPC-157 à la régénération des nerfs périphériques après une lésion expérimentale."
+  },
+  {
+    "title": "Potentiel de réparation osseuse",
+    "text": "Des études animales ont exploré son influence sur la consolidation des fractures et certains mécanismes impliqués dans la réparation du tissu osseux."
+  },
+  {
+    "title": "Soutien aux mécanismes de réparation tissulaire",
+    "text": "Le BPC-157 est étudié pour son influence potentielle sur la formation de nouveaux vaisseaux sanguins, la migration cellulaire et d’autres mécanismes associés à la réparation des tissus."
+  }
+],
+  "mechanism": [
+    {
+      "text": "Angiogenèse : des voies liées à la formation de vaisseaux sanguins sont activées dans des modèles cellulaires et animaux, ce qui pourrait améliorer l’irrigation des tissus lésés."
+    },
+    {
+      "text": "Migration cellulaire : sur des fibroblastes de tendon de rat, le peptide augmente la migration et la formation de F-actine, deux étapes de la réparation."
+    },
+    {
+      "text": "Signalisation de croissance : une hausse de l’expression du récepteur de l’hormone de croissance et l’activation de voies de prolifération (dont ERK1/2 dans des cellules endothéliales) sont rapportées."
+    },
+    {
+      "text": "Inflammation : une baisse de certaines cytokines pro-inflammatoires est décrite dans plusieurs modèles."
+    },
+    {
+      "text": "Monoxyde d’azote : le peptide est décrit comme modulant le système du NO, impliqué dans la protection de la muqueuse et dans la vascularisation."
+    },
+    {
+      "text": "Ces mécanismes proviennent d’études précliniques ; ils ne sont pas confirmés chez l’humain."
+    }
+  ],
+  "history": [
+    {
+      "year": "1993",
+      "title": "Premières publications",
+      "text": "L’équipe de Predrag Sikirić (université de Zagreb) publie les premiers travaux sur un peptide issu d’une protéine du suc gastrique, d’abord étudié pour ses effets protecteurs sur l’estomac."
+    },
+    {
+      "year": "1997",
+      "title": "Lésions digestives et arthrite",
+      "text": "Des travaux sur le rat associent le BPC-157 à une atténuation des lésions digestives provoquées par des anti-inflammatoires, ainsi qu’à un modèle d’arthrite."
+    },
+    {
+      "year": "2003–2011",
+      "title": "Tendons et fibroblastes",
+      "text": "Des études sur la section du tendon d’Achille chez le rat, puis sur des fibroblastes tendineux, décrivent une meilleure cicatrisation et une migration cellulaire accrue."
+    },
+    {
+      "year": "2022",
+      "title": "Interdit en sport",
+      "text": "L’Agence mondiale antidopage inscrit le BPC-157 dans la catégorie S0 (substances non approuvées), qui l’interdit à tout moment."
+    },
+    {
+      "year": "2023",
+      "title": "Catégorie 2 de la FDA",
+      "text": "La FDA classe le BPC-157 parmi les substances en vrac de catégorie 2 (section 503A), en raison de préoccupations de sécurité, ce qui bloque sa préparation en pharmacie magistrale aux États-Unis."
+    },
+    {
+      "year": "2025",
+      "title": "Première revue systématique orthopédique",
+      "text": "Une revue publiée dans HSS Journal recense 36 études, dont 35 précliniques et une seule clinique, et ne trouve aucune donnée clinique de sécurité."
+    },
+    {
+      "year": "2026",
+      "title": "Sortie de la catégorie 2",
+      "text": "En avril 2026, la FDA retire le BPC-157 de la catégorie 2 après le retrait des demandes initiales, sans l’approuver. Le comité consultatif de l’agence sur la préparation pharmaceutique l’a examiné en juillet 2026 ; son avis n’est pas contraignant et le composé reste non approuvé."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Manipuler la poudre lyophilisée dans un environnement propre, avec des gants et du matériel stérile."
+    },
+    {
+      "text": "Laisser le flacon revenir à température ambiante avant de l’ouvrir, pour limiter la condensation."
+    },
+    {
+      "text": "Répartir la solution reconstituée en aliquotes afin d’éviter les prélèvements répétés dans un même flacon."
+    },
+    {
+      "text": "Étiqueter chaque préparation : date, concentration, numéro de lot."
+    },
+    {
+      "text": "Écarter toute solution trouble, colorée ou contenant des particules."
+    },
+    {
+      "text": "Consulter le certificat d’analyse du lot et appliquer les règles de sécurité habituelles du laboratoire."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Poudre lyophilisée",
+      "text": "Conserver fermée, à l’abri de la lumière et de l’humidité : au congélateur (−20 °C) pour le long terme, au réfrigérateur (2–8 °C) pour de courtes périodes."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "Garder au réfrigérateur (2–8 °C), à l’abri de la lumière, et utiliser sous quelques semaines au maximum ; la durée dépend du solvant et de la stérilité de la préparation."
+    },
+    {
+      "label": "À éviter",
+      "text": "Congélations et décongélations répétées, chaleur, exposition prolongée à l’air. Placer le flacon au fond du réfrigérateur plutôt que dans la porte."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Aucune donnée de sécurité clinique n’a été publiée à ce jour ; l’absence de toxicité rapportée chez l’animal ne se transpose pas automatiquement à l’humain."
+    },
+    {
+      "text": "Prudence théorique liée à la stimulation de l’angiogenèse : son effet n’a pas été évalué en présence d’une tumeur ou d’un antécédent de cancer."
+    },
+    {
+      "text": "Aucune donnée sur la grossesse, l’allaitement ou l’usage chez l’enfant."
+    },
+    {
+      "text": "Substance inscrite à la liste S0 de l’AMA : interdite à tout moment aux sportifs soumis aux règles antidopage."
+    },
+    {
+      "text": "Produit destiné à la recherche en laboratoire uniquement. Il n’est pas destiné à un usage humain ou vétérinaire et ne remplace ni traitement ni avis médical."
+    }
+  ],
+  "references": [
+    {
+      "label": "Revue systématique en médecine orthopédique et sportive (HSS Journal, 2025)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/40756949/"
+    },
+    {
+      "label": "Revue narrative sur la cicatrisation musculo-squelettique (2025)",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12446177/"
+    },
+    {
+      "label": "Revue sur la cicatrisation des tissus mous (Cell and Tissue Research, 2019)",
+      "href": "https://link.springer.com/article/10.1007/s00441-019-03016-8"
+    },
+    {
+      "label": "Fiche PubChem du composé (CID 9941957)",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/compound/9941957"
+    },
+    {
+      "label": "FDA — substances en vrac 503A",
+      "href": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act"
+    }
+  ],
+  "timeline": [],
+  "synergies": [
+    {
+      "title": "BPC-157 + TB-500",
+      "text": "Deux peptides souvent étudiés côte à côte : l’un est décrit comme agissant localement sur l’angiogenèse, l’autre sur la migration cellulaire de façon plus étendue. Aucune donnée clinique n’établit un bénéfice de l’association. Voir la fiche & ajouter →"
+    },
+    {
+      "title": "BPC-157 + CJC-1295 / Ipamorelin",
+      "text": "Le catalogue propose aussi un mélange CJC-1295 / Ipamorelin, qui cible l’axe de l’hormone de croissance. Ces peptides sont étudiés séparément ; à notre connaissance, aucune étude contrôlée de leur association avec le BPC-157 n’est publiée."
+    },
+    {
+      "title": "BPC-157 + GHK-Cu",
+      "text": "Le GHK-Cu est étudié pour la biologie de la peau et du collagène. Les mélanges GLOW et KLOW du catalogue le réunissent au BPC-157 et au TB-500 ; chaque composant reste documenté séparément."
+    }
+  ],
+  "stacks": [
+    {
+      "title": "Duo BPC-157 / TB-500 : tissus mous",
+      "text": "Association de deux peptides aux mécanismes décrits comme différents.\nBPC-157 Réparation locale, tendons et ligaments, muqueuse digestive TB-500 Migration cellulaire, souplesse des tissus, régénération\nPourquoi cette association : elle repose sur un raisonnement mécanistique (angiogenèse locale d’un côté, migration cellulaire plus étendue de l’autre) et non sur des essais comparatifs.\nContenu de recherche : ni posologie ni efficacité de l’association ne sont validées chez l’humain."
+    }
+  ],
+  "sideEffects": [
+    {
+      "text": "Les rares études précliniques de toxicité ne rapportent ni dose létale ni effet indésirable sur plusieurs organes."
+    },
+    {
+      "text": "Aucune donnée clinique de sécurité chez l’humain : tolérance, effets à long terme et interactions restent inconnus."
+    },
+    {
+      "text": "Les effets mentionnés hors cadre scientifique (irritation locale, maux de tête) proviennent de témoignages, pas d’essais contrôlés."
+    },
+    {
+      "text": "Le caractère « non hormonal » parfois avancé n’est pas établi : une hausse de l’expression du récepteur de l’hormone de croissance a été décrite dans des modèles."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Fiche d’identité",
+      "level": 2,
+      "position": 1,
+      "text": "Le BPC-157 est un peptide linéaire dont la séquence reprend un fragment de la protéine BPC, identifiée dans le suc gastrique.\n- Nom : Body Protection Compound-157 (aussi appelé Bepecin ou PL 14736)\n- Séquence : GEPPPGKPADDAGLV, soit 15 acides aminés\n- Obtention : synthèse chimique\n- Masse moléculaire : environ 1419,5 Da\n- Présentation : poudre lyophilisée"
+    },
+    {
+      "title": "Ce que montrent les modèles animaux",
+      "level": 2,
+      "position": 2,
+      "text": "La quasi-totalité des résultats publiés vient de rongeurs, tissu par tissu.\n- Tendons et ligaments : lésions par section ou arrachement, avec des critères structurels et biomécaniques améliorés.\n- Muscles : modèles de section et d’écrasement.\n- Os : modèles de fracture.\n- Tube digestif : ulcères et lésions induites, domaine historique des recherches.\n- Système nerveux : régénération après section nerveuse, lésions cérébrales traumatiques.\n- Cœur et vaisseaux : effets cytoprotecteurs décrits dans quelques modèles."
+    },
+    {
+      "title": "Ce que l’on sait, et ce que l’on ignore",
+      "level": 2,
+      "position": 3,
+      "text": "- Connu : la séquence, la masse et la structure du peptide ; des effets cellulaires et tissulaires décrits dans plusieurs modèles de rongeurs.\n- Connu : une demi-vie plasmatique inférieure à 30 minutes chez l’animal, un métabolisme hépatique et une élimination rénale.\n- Inconnu : l’efficacité chez l’humain, la sécurité clinique, les effets à long terme, les interactions.\n- Inconnu : le lien entre les doses utilisées chez le rongeur et toute exposition humaine.\n- À retenir : une revue systématique de 2025 n’a identifié qu’une seule étude clinique, rétrospective, sur 12 patients souffrant du genou."
+    },
+    {
+      "title": "Questions fréquentes",
+      "level": 2,
+      "position": 4,
+      "text": "- Le BPC-157 est-il un médicament ? Non. Il n’est approuvé par la FDA pour aucune indication ; sa sortie de la catégorie 2 en 2026 ne vaut pas approbation.\n- Est-il autorisé en compétition ? Non, il figure sur la liste S0 de l’AMA depuis 2022.\n- Que signifie la pureté HPLC ? Elle mesure la part du peptide visé parmi les impuretés, pas la quantité nette de peptide du flacon.\n- Pourquoi la demi-vie est-elle mentionnée ? Elle indique que le peptide est éliminé rapidement chez l’animal ; elle ne renseigne pas sur la durée des effets biologiques."
+    }
+  ],
+  "sourceInfo": {
+    "id": 10,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/bpc-157",
+    "sourceSlug": "bpc-157",
+    "sourceSku": "BC10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Réparation & Régénération",
+    "editorialCategory": "Réparation & Récupération",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 35,
+      "label": "5 mg",
+      "price": 23.99,
+      "image": {
+        "id": 130,
+        "documentId": "crfxebwtjxgq9tzlrwzzto7i",
+        "name": "Fiole BPC-157 5 MG au laboratoire néon.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "large_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "large_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 1798.54,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1798544
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "small_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "small_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 505.06,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 505061
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "medium_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "medium_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 1066.51,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1066513
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "thumbnail_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "thumbnail_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 60.09,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60088
+          }
+        },
+        "hash": "Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 650.82,
+        "url": "/uploads/Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:59:23.129Z",
+        "updatedAt": "2026-11-18T12:59:23.129Z",
+        "publishedAt": "2026-11-18T12:59:23.129Z"
+      }
+    },
+    {
+      "id": 36,
+      "label": "10 mg",
+      "price": 39.99,
+      "image": {
+        "id": 131,
+        "documentId": "m2rc4y5niud3w2peb36mnj61",
+        "name": "bpc-10mg.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "large_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "large_bpc-10mg.jpeg",
+            "path": null,
+            "size": 173.43,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 173432
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "small_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "small_bpc-10mg.jpeg",
+            "path": null,
+            "size": 61.45,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 61449
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "medium_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "medium_bpc-10mg.jpeg",
+            "path": null,
+            "size": 113.81,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 113807
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "thumbnail_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "thumbnail_bpc-10mg.jpeg",
+            "path": null,
+            "size": 10.15,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 10151
+          }
+        },
+        "hash": "bpc_10mg_ef1ad83331",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 225.61,
+        "url": "/uploads/bpc_10mg_ef1ad83331.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:59:38.180Z",
+        "updatedAt": "2026-11-18T12:59:38.180Z",
+        "publishedAt": "2026-11-18T12:59:38.181Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 10,
+    "cycleLabel": "8 sem. + 4 pause",
+    "cycleWeeks": 8,
+    "pauseWeeks": 4,
+    "timing": "1 à 2 injections par jour selon l'objectif ; entretien 2 à 5 injections par semaine",
+    "halfLife": "Demi-vie plasmatique courte (de quelques minutes à moins de ~30 min chez l'animal), mais effets tissulaires prolongés au-delà de la clairance.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n200 mcg\nUsage courant\nDosage le plus utilisé\n250–500 mcg\nÉlevé\nUtilisateurs expérimentés\n500 mcg\nCycle 8 sem. + 4 pause\nTiming 1 à 2 injections par jour selon l'objectif ; entretien 2 à 5 injections par semaine\nDemi-vie Demi-vie plasmatique courte (de quelques minutes à moins de ~30 min chez l'animal), mais effets tissulaires prolongés au-delà de la clairance.\nReconstitution\n10 mg\nfiole\n+\n2.5 ml\neau BAC\n=\n4\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/bpc-157#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 28,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "200 mcg",
+        "valueMin": 200,
+        "valueMax": 200,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 29,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "250–500 mcg",
+        "valueMin": 250,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 30,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "500 mcg",
+        "valueMin": 500,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 4,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2.5 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "4 mg/ml",
+      "resultValue": 4,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=bpc-157",
+      "originalText": "10 mg fiole + 2.5 ml eau BAC = 4 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 23,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Réparation aiguë : les protocoles décrivent des expositions rapprochées sur 4 à 8 semaines.\n- Régénération chronique : protocoles plus longs (8 à 12 semaines ou plus) pour tendinopathies et douleurs chroniques.\n- Contexte post-opératoire : protocoles décrits sur 4 à 12 semaines.\n- Modèles digestifs : protocoles sur 4 à 12 semaines, souvent en conditions de jeûne dans la littérature."
+      }
+    ],
+    "extraStats": []
+  }
+}

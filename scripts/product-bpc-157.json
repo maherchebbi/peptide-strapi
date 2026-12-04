@@ -1,0 +1,870 @@
+{
+  "id": 40,
+  "documentId": "krglp0zqpthz1c41rnbnztbq",
+  "slug": "bpc-157",
+  "name": "BPC-157",
+  "description": "Peptide de 15 acides aminés examiné dans des modèles de réparation des tendons, de la muqueuse digestive et de la cicatrisation.",
+  "short": null,
+  "price": 23.99,
+  "featured": true,
+  "subtitle": "Body Protection Compound-157",
+  "status": null,
+  "intro": "Le BPC-157 est une séquence synthétique de 15 acides aminés inspirée d'une protéine retrouvée dans le suc gastrique. Dans la littérature, on le rencontre principalement dans des études sur la protection et la réparation de différents tissus : tendons, ligaments, paroi digestive, plaies. L'essentiel des résultats publiés provient de modèles animaux et de travaux précliniques. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "BPC-157 is one of the most powerful peptides for tissue repair, protection and regeneration. Versatile and very well tolerated, it acts on numerous systems to deliver rapid and long-lasting results...",
+      "dosage": {
+        "notes": [],
+        "timing": "1 to 2 injections a day, depending on the objective; maintenance: 2 to 5 injections a week",
+        "halfLife": "Short plasma half-life (ranging from a few minutes to less than ~30 minutes in animals), but prolonged tissue effects extending beyond clearance.",
+        "cycleLabel": "8 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2.5 ml BAC water = 4 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- Acute repair: the protocols describe frequent sessions over 4 to 8 weeks.\n- Chronic regeneration: longer protocols (8 to 12 weeks or more) for tendinopathies and chronic pain.\n- Post-operative context: protocols described over 4 to 12 weeks.\n- Digestive models: protocols over 4 to 12 weeks, often under fasting conditions as reported in the literature.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding (insufficient safety data)."
+        },
+        {
+          "text": "History of cancer or active cancer: exercise caution, as the effect of angiogenesis stimulation has not been assessed in this context."
+        },
+        {
+          "text": "Known hypersensitivity to the peptide or to any of the excipients."
+        },
+        {
+          "text": "Unapproved compound (for research purposes only): this is not a substitute for medical treatment or medical advice."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "The go-to combination for soft tissue repair: the rapid local action of BPC-157 and the prolonged systemic action of TB-500.\nBPC-157 Local repair, tendons/ligaments, digestive comfort TB-500 Systemic recovery, flexibility, regeneration\nWhy it works: BPC-157 and TB-500 act via complementary mechanisms (local angiogenesis vs systemic cell migration) — this combination is the most widely cited for accelerating recovery following injury or overexertion.\nResearch findings: no clinically validated dosage in humans.\nStart with low doses of each peptide and assess tolerance.",
+          "title": "Tissue recovery & repair"
+        }
+      ],
+      "history": [
+        {
+          "text": "Predrag Sikirić’s team (University of Zagreb) has isolated and characterised the pentadecapeptide BPC-157, a fragment of a protein that protects against gastric juice.",
+          "title": "First scientific description"
+        },
+        {
+          "text": "Preclinical studies are broadening the scope of BPC-157’s applications from digestive ulcers to the healing of tendons, muscles, bones and the nervous system.",
+          "title": "Extension to tissue repair"
+        },
+        {
+          "text": "The peptide is gaining recognition in research and in the world of sport, whilst remaining an unapproved compound with no published large-scale human clinical trials.",
+          "title": "Distribution and investigational status"
+        },
+        {
+          "text": "The FDA classifies BPC-157 as a Category 2 bulk substance (Section 503A), deeming it to pose a risk and ineligible for compounding.",
+          "title": "FDA Class 2 classification"
+        },
+        {
+          "text": "In April 2026, the FDA removed BPC-157 from the Category 2 list without approving it; an advisory committee is due to review its case in July 2026.",
+          "title": "Withdrawal from Category 2"
+        }
+      ],
+      "storage": [
+        {
+          "text": "freeze-dried powder that remains stable for several months at room temperature; can be stored for a longer period in the fridge (2–8 °C), protected from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C), away from light; use within ~28 days.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Avoid cycles of freezing and thawing; place the vial at the back of the fridge (not in the door).",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "The protocols describe starting treatment at the lowest effective dose, which is then adjusted according to the individual’s response."
+        },
+        {
+          "text": "The protocols describe alternating injection sites to minimise local irritation."
+        },
+        {
+          "text": "The literature links an anti-inflammatory diet, good hydration (2–3 litres of water per day) and good-quality sleep to better outcomes."
+        },
+        {
+          "text": "Tissue regeneration is described as a gradual process that requires consistency and time."
+        },
+        {
+          "text": "Special precautions are outlined in the event of pregnancy, breastfeeding or a pre-existing medical condition."
+        }
+      ],
+      "subtitle": "Body Protection Compound-157",
+      "timeline": [
+        {
+          "text": "Reduces inflammation and pain. Improves blood circulation.",
+          "period": "1–3 days"
+        },
+        {
+          "text": "Tissue repair begins. Improved mobility.",
+          "period": "3–7 days"
+        },
+        {
+          "text": "Visible tissue regeneration. Significant reduction in symptoms.",
+          "period": "1–2 weeks"
+        },
+        {
+          "text": "Advanced functional recovery. Strengthening of repaired tissues.",
+          "period": "2–4 weeks"
+        },
+        {
+          "text": "Optimal and long-lasting results. Prevention of relapses and greater resilience.",
+          "period": "4–8 weeks+"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "1419.55 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Angiogenesis: stimulates the formation of new blood vessels to improve tissue perfusion."
+        },
+        {
+          "text": "Cytoprotection: protects cells from oxidative and chemical damage, as well as mechanical injury."
+        },
+        {
+          "text": "Tissue regeneration: accelerates the repair of tendons, ligaments, muscles, bones, skin and mucous membranes."
+        },
+        {
+          "text": "Anti-inflammatory: reduces inflammation by modulating cytokines and the activity of the NF-kB factor."
+        },
+        {
+          "text": "Neuroprotection: supports nerve regeneration and protects neurons."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Exceptional synergy for the repair of tendons, ligaments and muscles, and for overall recovery; ideal for severe injuries and post-operative care. View product details & add to basket →"
+        },
+        {
+          "text": "Promotes regeneration, tissue growth and hormonal recovery; ideal for athletes, body recomposition and anti-ageing."
+        },
+        {
+          "text": "Supports collagen synthesis and improves the quality of the skin, tendons and ligaments."
+        },
+        {
+          "text": "Omega-3, curcumin, magnesium, zinc, MSM, vitamin D3, probiotics."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Speeds up the healing of tendons, ligaments and muscles.",
+          "title": "Repairs fabrics"
+        },
+        {
+          "text": "Reduces inflammation and pain.",
+          "title": "Anti-inflammatory"
+        },
+        {
+          "text": "Promotes tissue regeneration and wound healing.",
+          "title": "Regeneration & healing"
+        },
+        {
+          "text": "Protects and heals the stomach and intestinal lining.",
+          "title": "Gastric protection"
+        },
+        {
+          "text": "Improves joint mobility and flexibility.",
+          "title": "Joint mobility"
+        },
+        {
+          "text": "Supports recovery and helps prevent injuries.",
+          "title": "Post-operative recovery"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A peptide described as having been studied in the context of tissue repair and protection. The areas mentioned include connective tissues, the digestive mucosa and wound healing.",
+      "sideEffects": [
+        {
+          "text": "Very well tolerated; no serious side effects have been reported to date."
+        },
+        {
+          "text": "Redness or mild irritation at the injection site."
+        },
+        {
+          "text": "Mild headaches."
+        },
+        {
+          "text": "Temporary fatigue at the start of the treatment regimen (rare)."
+        },
+        {
+          "text": "Non-hormonal and does not constitute doping."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "BPC-157 is a stable peptide comprising 15 amino acids, which occurs naturally in human gastric juice and is involved in tissue healing and protection.\n- Name: Body Protection Compound 157\n- Sequence: GEPPPGKPADDAGLV (15 amino acids)\n- Origin: human gastric juice (succus)\n- Molecular weight: 1419.47 Da\n- Form: freeze-dried, excellent solubility in water",
+          "title": "What is BPC-157?"
+        },
+        {
+          "text": "BPC-157 acts wherever the body needs repair.\n- Musculoskeletal system: tendons, ligaments, muscles, bones and cartilage (shoulders, elbows, wrists, knees, ankles).\n- Digestive system: protection and healing of the gastric and intestinal mucosa.\n- Nervous system: regeneration of peripheral nerves and neuroprotection.\n- Skin and connective tissues: healing of wounds, burns and skin lesions.\n- Cardiovascular system: protection of blood vessels and improved circulation.\n- Overall recovery: reduces recovery time and improves resilience.",
+          "title": "Areas and targets for action"
+        },
+        {
+          "text": "- An anti-inflammatory diet rich in antioxidants, omega-3 and high-quality protein.\n- Optimal hydration (at least 2–3 litres per day) to support the healing process.\n- Deep sleep and rest, which are essential for tissue regeneration.\n- Stress management: chronic stress can slow down recovery.\n- Mobility exercises and rehabilitation tailored to the injury; limit alcohol, tobacco and sugar.",
+          "title": "Optimising results"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:20.565Z",
+  "updatedAt": "2026-11-24T19:51:46.188Z",
+  "publishedAt": "2026-11-24T19:51:45.720Z",
+  "image": {
+    "id": 86,
+    "documentId": "ix48dyl9xa97yctntzszelyw",
+    "name": "E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "large_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "large_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 1797.87,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1797869
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "small_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "small_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 512.07,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 512069
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "medium_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "medium_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 1074.21,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1074206
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+        "hash": "thumbnail_E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+        "mime": "image/png",
+        "name": "thumbnail_E61FCD2C-6B52-4E97-B042-BBB74B36F76F.png",
+        "path": null,
+        "size": 60.98,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60976
+      }
+    },
+    "hash": "E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 624.25,
+    "url": "/uploads/E61_FCD_2_C_6_B52_4_E97_B042_BBB_74_B36_F76_F_f67b8103d0.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:20:45.469Z",
+    "updatedAt": "2026-11-16T22:20:45.469Z",
+    "publishedAt": "2026-11-16T22:20:45.473Z"
+  },
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 40,
+      "label": "Séquence",
+      "value": "GEPPPGKPADDAGLV"
+    },
+    {
+      "id": 41,
+      "label": "Formule moléculaire",
+      "value": "C62H98N16O22"
+    },
+    {
+      "id": 42,
+      "label": "Poids moléculaire",
+      "value": "1419.55 g/mol"
+    },
+    {
+      "id": 43,
+      "label": "N° CAS",
+      "value": "137525-51-0"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 76,
+      "title": "Répare les tissus",
+      "text": "Accélère la guérison des tendons, ligaments et muscles."
+    },
+    {
+      "id": 77,
+      "title": "Anti-inflammatoire",
+      "text": "Réduit l'inflammation et la douleur."
+    },
+    {
+      "id": 78,
+      "title": "Régénération & cicatrisation",
+      "text": "Favorise la régénération des tissus et la cicatrisation."
+    },
+    {
+      "id": 79,
+      "title": "Protection gastrique",
+      "text": "Protège et guérit la muqueuse gastrique et intestinale."
+    },
+    {
+      "id": 80,
+      "title": "Mobilité articulaire",
+      "text": "Améliore la mobilité et la flexibilité articulaire."
+    },
+    {
+      "id": 81,
+      "title": "Récupération post-opératoire",
+      "text": "Soutient la récupération et la prévention des blessures."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 204,
+      "text": "Angiogenèse : stimule la formation de nouveaux vaisseaux sanguins pour une meilleure vascularisation des tissus."
+    },
+    {
+      "id": 205,
+      "text": "Cytoprotection : protège les cellules des dommages oxydatifs, chimiques et des blessures mécaniques."
+    },
+    {
+      "id": 206,
+      "text": "Régénération tissulaire : accélère la réparation des tendons, ligaments, muscles, os, peau et muqueuses."
+    },
+    {
+      "id": 207,
+      "text": "Anti-inflammatoire : réduit l'inflammation en modulant les cytokines et l'activité du facteur NF-kB."
+    },
+    {
+      "id": 208,
+      "text": "Neuroprotection : soutient la régénération nerveuse et protège les neurones."
+    }
+  ],
+  "history": [
+    {
+      "id": 44,
+      "year": "1993",
+      "title": "Première description scientifique",
+      "text": "L'équipe de Predrag Sikirić (Université de Zagreb) isole et décrit le pentadécapeptide BPC-157, fragment d'une protéine protectrice du suc gastrique."
+    },
+    {
+      "id": 45,
+      "year": "Années 2000",
+      "title": "Extension à la réparation tissulaire",
+      "text": "Les travaux précliniques élargissent l'intérêt du BPC-157 des ulcères digestifs à la cicatrisation des tendons, muscles, os et au système nerveux."
+    },
+    {
+      "id": 46,
+      "year": "Années 2010",
+      "title": "Diffusion et statut investigational",
+      "text": "Le peptide gagne en notoriété dans la recherche et l'usage sportif tout en restant un composé non approuvé, sans essai clinique humain publié de grande ampleur."
+    },
+    {
+      "id": 47,
+      "year": "2023",
+      "title": "Classement FDA catégorie 2",
+      "text": "La FDA place le BPC-157 en catégorie 2 des substances en vrac (section 503A), le jugeant à risque et non éligible à la préparation magistrale."
+    },
+    {
+      "id": 48,
+      "year": "2026",
+      "title": "Retrait de la catégorie 2",
+      "text": "En avril 2026 la FDA retire le BPC-157 de la liste catégorie 2 sans l'approuver, un comité consultatif devant réexaminer son cas en juillet 2026."
+    }
+  ],
+  "handling": [
+    {
+      "id": 209,
+      "text": "Les protocoles décrivent un début à la dose la plus basse efficace, ajustée selon la réponse individuelle."
+    },
+    {
+      "id": 210,
+      "text": "Les protocoles décrivent une alternance des sites d'injection pour limiter les irritations locales."
+    },
+    {
+      "id": 211,
+      "text": "La littérature associe une alimentation anti-inflammatoire, une bonne hydratation (2 – 3 L d'eau/jour) et un sommeil de qualité à de meilleurs résultats."
+    },
+    {
+      "id": 212,
+      "text": "La régénération tissulaire est décrite comme un processus progressif exigeant régularité et durée."
+    },
+    {
+      "id": 213,
+      "text": "Prudence particulière décrite en cas de grossesse, d'allaitement ou de condition médicale préexistante."
+    }
+  ],
+  "storage": [
+    {
+      "id": 31,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée stable plusieurs mois à température ambiante ; conservation prolongée au réfrigérateur (2-8 °C), à l'abri de la lumière."
+    },
+    {
+      "id": 32,
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser sous ~28 jours."
+    },
+    {
+      "id": 33,
+      "label": "Note",
+      "text": "Éviter les cycles de congélation/décongélation ; placer le flacon au fond du réfrigérateur (pas dans la porte)."
+    }
+  ],
+  "safety": [
+    {
+      "id": 214,
+      "text": "Grossesse et allaitement (données de sécurité insuffisantes)."
+    },
+    {
+      "id": 215,
+      "text": "Antécédent ou cancer actif : prudence, la stimulation de l'angiogenèse n'est pas évaluée dans ce contexte."
+    },
+    {
+      "id": 216,
+      "text": "Hypersensibilité connue au peptide ou à un excipient."
+    },
+    {
+      "id": 217,
+      "text": "Composé non approuvé (usage recherche) : ne remplace pas un traitement médical ni un avis médical."
+    }
+  ],
+  "references": [
+    {
+      "id": 29,
+      "label": "BPC-157 — recherche PubMed",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157"
+    },
+    {
+      "id": 30,
+      "label": "FDA — 503A bulk substances",
+      "href": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act"
+    },
+    {
+      "id": 31,
+      "label": "Recherche PubMed : BPC-157 pharmacokinetics",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157+pharmacokinetics"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 29,
+      "number": "01",
+      "period": "1 – 3 jours",
+      "text": "Réduction de l'inflammation et de la douleur. Amélioration de la circulation sanguine."
+    },
+    {
+      "id": 30,
+      "number": "02",
+      "period": "3 – 7 jours",
+      "text": "Début de la réparation tissulaire. Amélioration de la mobilité."
+    },
+    {
+      "id": 31,
+      "number": "03",
+      "period": "1 – 2 semaines",
+      "text": "Régénération visible des tissus. Réduction significative des symptômes."
+    },
+    {
+      "id": 32,
+      "number": "04",
+      "period": "2 – 4 semaines",
+      "text": "Récupération fonctionnelle avancée. Renforcement des tissus réparés."
+    },
+    {
+      "id": 33,
+      "number": "05",
+      "period": "4 – 8 semaines+",
+      "text": "Résultats optimaux et durables. Prévention des récidives et meilleure résilience."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 82,
+      "title": "BPC-157 + TB-500",
+      "text": "Synergie exceptionnelle pour la réparation des tendons, ligaments, muscles et la récupération globale ; idéal pour blessures sévères et post-opératoire. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 83,
+      "title": "BPC-157 + CJC-1295 / Ipamorelin",
+      "text": "Favorise la régénération, la croissance tissulaire et la récupération hormonale ; idéal pour athlètes, recomposition et anti-âge."
+    },
+    {
+      "id": 84,
+      "title": "BPC-157 + Collagène + Vitamine C",
+      "text": "Soutient la synthèse du collagène et améliore la qualité de la peau, des tendons et des ligaments."
+    },
+    {
+      "id": 85,
+      "title": "Autres compléments utiles",
+      "text": "Oméga-3, Curcumine, Magnésium, Zinc, MSM, Vitamine D3, Probiotiques."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 86,
+      "title": "Récupération & réparation tissulaire",
+      "text": "Le duo de référence pour la réparation des tissus mous : action locale rapide du BPC-157 et action systémique prolongée du TB-500.\nBPC-157 Réparation locale, tendons/ligaments, confort digestif TB-500 Récupération systémique, souplesse, régénération\nPourquoi ça marche BPC-157 et TB-500 agissent par des voies complémentaires (angiogenèse locale vs migration cellulaire systémique) — l'association est la plus citée pour accélérer la récupération après blessure ou surmenage.\nContenu de recherche : aucune posologie validée cliniquement chez l'humain.\nCommencer par les doses basses de chaque peptide et évaluer la tolérance."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 218,
+      "text": "Très bien toléré ; aucun effet secondaire grave rapporté à ce jour."
+    },
+    {
+      "id": 219,
+      "text": "Rougeur ou légère irritation au site d'injection."
+    },
+    {
+      "id": 220,
+      "text": "Maux de tête légers."
+    },
+    {
+      "id": 221,
+      "text": "Fatigue passagère au début du protocole (rare)."
+    },
+    {
+      "id": 222,
+      "text": "Non hormonal et non dopant."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 13,
+      "title": "Qu'est-ce que le BPC-157 ?",
+      "level": 2,
+      "position": 1,
+      "text": "Le BPC-157 est un peptide stable composé de 15 acides aminés, naturellement présent dans le suc gastrique humain et impliqué dans les processus de guérison et de protection des tissus.\n- Nom : Body Protection Compound 157\n- Séquence : GEPPPGKPADDAGLV (15 acides aminés)\n- Origine : suc (succus) gastrique humain\n- Poids moléculaire : 1419,47 Da\n- Forme : lyophilisée, excellente solubilité dans l'eau"
+    },
+    {
+      "id": 14,
+      "title": "Domaines et cibles d'action",
+      "level": 2,
+      "position": 2,
+      "text": "Le BPC-157 agit là où le corps a besoin de réparation.\n- Système musculo-squelettique : tendons, ligaments, muscles, os et cartilages (épaules, coudes, poignets, genoux, chevilles).\n- Système digestif : protection et guérison de la muqueuse gastrique et intestinale.\n- Système nerveux : régénération des nerfs périphériques et neuroprotection.\n- Peau & tissus conjonctifs : cicatrisation des plaies, brûlures et lésions cutanées.\n- Système cardiovasculaire : protection des vaisseaux et amélioration de la circulation.\n- Récupération globale : réduit le temps de récupération et améliore la résilience."
+    },
+    {
+      "id": 15,
+      "title": "Optimisation des résultats",
+      "level": 2,
+      "position": 3,
+      "text": "- Nutrition anti-inflammatoire riche en antioxydants, oméga-3 et protéines de qualité.\n- Hydratation optimale (au moins 2 – 3 L/jour) pour soutenir les processus de guérison.\n- Sommeil profond et repos, essentiels à la régénération tissulaire.\n- Gestion du stress : le stress chronique peut ralentir la récupération.\n- Mobilité & rééducation adaptées à la lésion ; limiter alcool, tabac et sucres."
+    }
+  ],
+  "sourceInfo": {
+    "id": 10,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/bpc-157",
+    "sourceSlug": "bpc-157",
+    "sourceSku": "BC10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Réparation & Régénération",
+    "editorialCategory": "Réparation & Récupération",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 11,
+    "documentId": "a6bk9rbsiu4br0gbyecvxbcz",
+    "slug": "reparation-recuperation",
+    "label": "Réparation & récupération",
+    "icon": "recovery",
+    "translations": {
+      "en": {
+        "label": "Repair & Recovery"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.746Z",
+    "updatedAt": "2026-11-16T17:36:16.746Z",
+    "publishedAt": "2026-11-16T17:36:16.740Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 35,
+      "label": "5 mg",
+      "price": 23.99,
+      "image": {
+        "id": 130,
+        "documentId": "crfxebwtjxgq9tzlrwzzto7i",
+        "name": "Fiole BPC-157 5 MG au laboratoire néon.png",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".png",
+            "url": "/uploads/large_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "large_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "large_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 1798.54,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 1798544
+          },
+          "small": {
+            "ext": ".png",
+            "url": "/uploads/small_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "small_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "small_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 505.06,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 505061
+          },
+          "medium": {
+            "ext": ".png",
+            "url": "/uploads/medium_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "medium_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "medium_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 1066.51,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 1066513
+          },
+          "thumbnail": {
+            "ext": ".png",
+            "url": "/uploads/thumbnail_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+            "hash": "thumbnail_Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+            "mime": "image/png",
+            "name": "thumbnail_Fiole BPC-157 5 MG au laboratoire néon.png",
+            "path": null,
+            "size": 60.09,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 60088
+          }
+        },
+        "hash": "Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 650.82,
+        "url": "/uploads/Fiole_BPC_157_5_MG_au_laboratoire_neon_b031ff920c.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:59:23.129Z",
+        "updatedAt": "2026-11-18T12:59:23.129Z",
+        "publishedAt": "2026-11-18T12:59:23.129Z"
+      }
+    },
+    {
+      "id": 36,
+      "label": "10 mg",
+      "price": 39.99,
+      "image": {
+        "id": 131,
+        "documentId": "m2rc4y5niud3w2peb36mnj61",
+        "name": "bpc-10mg.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "large_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "large_bpc-10mg.jpeg",
+            "path": null,
+            "size": 173.43,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 173432
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "small_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "small_bpc-10mg.jpeg",
+            "path": null,
+            "size": 61.45,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 61449
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "medium_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "medium_bpc-10mg.jpeg",
+            "path": null,
+            "size": 113.81,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 113807
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_bpc_10mg_ef1ad83331.jpeg",
+            "hash": "thumbnail_bpc_10mg_ef1ad83331",
+            "mime": "image/jpeg",
+            "name": "thumbnail_bpc-10mg.jpeg",
+            "path": null,
+            "size": 10.15,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 10151
+          }
+        },
+        "hash": "bpc_10mg_ef1ad83331",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 225.61,
+        "url": "/uploads/bpc_10mg_ef1ad83331.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T12:59:38.180Z",
+        "updatedAt": "2026-11-18T12:59:38.180Z",
+        "publishedAt": "2026-11-18T12:59:38.181Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 10,
+    "cycleLabel": "8 sem. + 4 pause",
+    "cycleWeeks": 8,
+    "pauseWeeks": 4,
+    "timing": "1 à 2 injections par jour selon l'objectif ; entretien 2 à 5 injections par semaine",
+    "halfLife": "Demi-vie plasmatique courte (de quelques minutes à moins de ~30 min chez l'animal), mais effets tissulaires prolongés au-delà de la clairance.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n200 mcg\nUsage courant\nDosage le plus utilisé\n250–500 mcg\nÉlevé\nUtilisateurs expérimentés\n500 mcg\nCycle 8 sem. + 4 pause\nTiming 1 à 2 injections par jour selon l'objectif ; entretien 2 à 5 injections par semaine\nDemi-vie Demi-vie plasmatique courte (de quelques minutes à moins de ~30 min chez l'animal), mais effets tissulaires prolongés au-delà de la clairance.\nReconstitution\n10 mg\nfiole\n+\n2.5 ml\neau BAC\n=\n4\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/bpc-157#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 28,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "200 mcg",
+        "valueMin": 200,
+        "valueMax": 200,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 29,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "250–500 mcg",
+        "valueMin": 250,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 30,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "500 mcg",
+        "valueMin": 500,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 4,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2.5 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "4 mg/ml",
+      "resultValue": 4,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=bpc-157",
+      "originalText": "10 mg fiole + 2.5 ml eau BAC = 4 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 23,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Réparation aiguë : les protocoles décrivent des expositions rapprochées sur 4 à 8 semaines.\n- Régénération chronique : protocoles plus longs (8 à 12 semaines ou plus) pour tendinopathies et douleurs chroniques.\n- Contexte post-opératoire : protocoles décrits sur 4 à 12 semaines.\n- Modèles digestifs : protocoles sur 4 à 12 semaines, souvent en conditions de jeûne dans la littérature."
+      }
+    ],
+    "extraStats": []
+  }
+}

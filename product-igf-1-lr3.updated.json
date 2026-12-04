@@ -1,0 +1,569 @@
+{
+  "id": 56,
+  "documentId": "nb2mnswn0ydebr6dkig8wern",
+  "slug": "igf-1-lr3",
+  "name": "IGF-1 LR3",
+  "description": "Analogue modifié de l’IGF-1, conçu pour présenter une persistance biologique accrue et utilisé dans les recherches sur la croissance cellulaire.",
+  "short": null,
+  "price": 49.99,
+  "featured": false,
+  "subtitle": "Long R3 IGF-1 — analogue modifié du facteur de croissance IGF-1",
+  "status": null,
+  "intro": "L’IGF-1 LR3 se distingue de l’IGF-1 humain par deux modifications structurales : le remplacement de l’acide aminé en position 3 par une arginine et l’ajout d’une séquence de 13 acides aminés à l’extrémité N-terminale. Ces changements diminuent son interaction avec les protéines de liaison IGFBP et prolongent sa demi-vie, avec une activité biologique estimée supérieure à celle de l’IGF-1 natif. Il est étudié dans les modèles de croissance tissulaire, de signalisation cellulaire et de synthèse protéique. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "IGF-1 LR3 differs from human IGF-1 through two structural changes: arginine replaces the amino acid at position 3, and a 13-amino-acid sequence is added to the N-terminus. These changes reduce its interaction with IGF-binding proteins (IGFBPs) and extend its reported half-life, with estimated biological activity above that of native IGF-1. It is investigated in models of tissue growth, cellular signalling and protein synthesis. For laboratory research only.",
+      "dosage": {
+        "notes": [],
+        "timing": "1 injection per day (long half-life: no need to split the dose)",
+        "halfLife": "~20 to 30 hours — significantly longer than native IGF-1 (a few minutes), due to resistance to binding by carrier proteins (IGFBP)",
+        "cycleLabel": "4 weeks + 4 days off",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "0.1 mg vial + 1 ml water BAC = 0.1 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "The long half-life (~20 to 30 hours) allows for a single daily injection. The aim is a sustained, rather than maximal, anabolic signal: the usual doses in community-based research are around 20 to 100 mcg per day.",
+            "title": "How to use"
+          },
+          {
+            "text": "- Positive effects: improved recovery, normal digestive tolerance, stable blood sugar levels.\n- To be adjusted: signs of hypoglycaemia (sweating, tremors, intense hunger), marked water retention, joint pain.",
+            "title": "Signs to look out for"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Pregnancy and breastfeeding: safety data are insufficient; exposure should be avoided outside an authorised medical or research setting."
+        },
+        {
+          "text": "A history of cancer or proliferative disease is a major concern because IGF-1 is involved in cellular growth."
+        },
+        {
+          "text": "Diabetes and blood-glucose disorders: potential hypoglycaemia requires medical assessment."
+        },
+        {
+          "text": "This investigational compound is not approved as a medicine for human use."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "IGF-1, also known as somatomedin C, was identified as one of the peripheral mediators of growth-hormone activity.",
+          "title": "The discovery of IGF-1"
+        },
+        {
+          "text": "An analogue was subsequently engineered with arginine at position 3 and a 13-amino-acid N-terminal extension, reducing its binding to IGFBPs.",
+          "title": "Long R3 Design Engineering"
+        },
+        {
+          "text": "Its persistence and activity led to the use of Long R3 IGF-1 as a growth factor in cell-culture systems.",
+          "title": "Use in cell culture"
+        },
+        {
+          "text": "Research has focused in particular on anabolic signalling pathways, satellite-cell activity and protein synthesis.",
+          "title": "Adoption in research"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the lyophilised powder refrigerated (2–8 °C) and protected from light.",
+          "label": "Before reconstitution (freeze-dried powder)"
+        },
+        {
+          "text": "After reconstitution, keep refrigerated (2–8 °C); stability depends on the protocol and preparation conditions.",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Avoid freezing the reconstituted solution and do not shake it vigorously.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Experimental procedures should follow an approved institutional protocol; no human-administration method is established."
+        },
+        {
+          "text": "Potential hypoglycaemia is an important safety consideration in research involving IGF-1 activity."
+        },
+        {
+          "text": "Exposure and tolerability parameters must be specified by the research protocol and should not be extrapolated to personal use."
+        },
+        {
+          "text": "Record experimental conditions, measurements and observations to maintain traceability."
+        }
+      ],
+      "subtitle": "Long R3 IGF-1 — modified insulin-like growth factor analogue",
+      "timeline": [
+        {
+          "text": "Early experimental observations focus on signalling pathways and cellular responses; they do not establish a clinical effect.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Studies may examine protein synthesis and muscle cells under controlled experimental conditions.",
+          "period": "Weeks 3–4"
+        },
+        {
+          "text": "Off-periods described in some protocols are not validated medical recommendations.",
+          "period": "Post-cycle"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "MFPAMPLSSLFVNGPRTLCGAELVDALQFVCGDRGFYFNKPTGYGSSSRRAPQTGIVDECCFRSCDLRRLEMYCAPLKPAKSA (83 amino acids: human IGF-1 with Arg³ substitution and a 13-residue N-terminal extension)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "9117.5 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "IGF-1 LR3 binds to IGF-1R and can activate PI3K/Akt/mTOR and MAPK signalling pathways associated with growth and protein synthesis."
+        },
+        {
+          "text": "The Arg3 substitution and 13-residue N-terminal extension reduce interaction with IGFBPs, increasing the free fraction and duration of presence."
+        },
+        {
+          "text": "Studies explore activation of muscle satellite cells, precursor cells involved in fibre growth and repair."
+        },
+        {
+          "text": "Biological-potency estimates place it at around three times native IGF-1 at an equivalent dose; this value depends on the experimental model."
+        }
+      ],
+      "synergies": [],
+      "highlights": [
+        {
+          "text": "IGF-1 LR3 is investigated for its interaction with IGF-1R and associated intracellular pathways.",
+          "title": "Growth signalling"
+        },
+        {
+          "text": "Research focuses on cellular signals involved in protein synthesis.",
+          "title": "Protein metabolism"
+        },
+        {
+          "text": "Experimental models examine IGF-1 activity in muscle satellite cells.",
+          "title": "Muscle-cell biology"
+        },
+        {
+          "text": "Structural changes reduce IGFBP affinity and extend the reported half-life.",
+          "title": "Extended persistence"
+        },
+        {
+          "title": "Tissue-growth research",
+          "text": "The compound is used in some studies of cellular growth and differentiation."
+        },
+        {
+          "title": "Research reagent",
+          "text": "IGF-1 LR3 is also investigated as a growth factor in cell-culture systems."
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A modified IGF-1 analogue designed for greater biological persistence and used in research on cell growth.",
+      "sideEffects": [
+        {
+          "text": "Excessive lowering of blood glucose is a potential risk associated with IGF-1’s insulin-like activity."
+        },
+        {
+          "text": "Fluid retention, oedema, joint pain or unusual sensations may be associated with higher exposure."
+        },
+        {
+          "text": "Redness or local discomfort may occur at the administration site."
+        },
+        {
+          "text": "Marked hypoglycaemia or unusual swelling requires medical assessment."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "The vial contains 0.1 mg (100 mcg). This small quantity is intended for research work and does not indicate a human-use protocol.",
+          "title": "About this format"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:24.852Z",
+  "updatedAt": "2026-11-24T19:56:34.730Z",
+  "publishedAt": "2026-11-24T19:56:34.356Z",
+  "image": {
+    "id": 151,
+    "documentId": "yeb5iatt809pt6sppqj88mol",
+    "name": "1630AC42-ADC3-49F0-B00E-BE2F27022A51.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc.png",
+        "hash": "large_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc",
+        "mime": "image/png",
+        "name": "large_1630AC42-ADC3-49F0-B00E-BE2F27022A51.png",
+        "path": null,
+        "size": 1790.67,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1790667
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc.png",
+        "hash": "small_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc",
+        "mime": "image/png",
+        "name": "small_1630AC42-ADC3-49F0-B00E-BE2F27022A51.png",
+        "path": null,
+        "size": 508.05,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 508048
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc.png",
+        "hash": "medium_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc",
+        "mime": "image/png",
+        "name": "medium_1630AC42-ADC3-49F0-B00E-BE2F27022A51.png",
+        "path": null,
+        "size": 1068.12,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1068120
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc.png",
+        "hash": "thumbnail_1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc",
+        "mime": "image/png",
+        "name": "thumbnail_1630AC42-ADC3-49F0-B00E-BE2F27022A51.png",
+        "path": null,
+        "size": 60.48,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 60484
+      }
+    },
+    "hash": "1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 626.73,
+    "url": "/uploads/1630_AC_42_ADC_3_49_F0_B00_E_BE_2_F27022_A51_c69db4f0dc.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-22T15:34:30.992Z",
+    "updatedAt": "2026-11-22T15:34:30.992Z",
+    "publishedAt": "2026-11-22T15:34:30.992Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "label": "Séquence",
+      "value": "MFPAMPLSSLFVNGPRTLCGAELVDALQFVCGDRGFYFNKPTGYGSSSRRAPQTGIVDECCFRSCDLRRLEMYCAPLKPAKSA (83 acides aminés : IGF-1 humain avec substitution Arg³ et extension N-terminale de 13 résidus)"
+    },
+    {
+      "label": "Formule moléculaire",
+      "value": "C400H625N111O115S9"
+    },
+    {
+      "label": "Poids moléculaire",
+      "value": "9117.5 g/mol"
+    },
+    {
+      "label": "N° CAS",
+      "value": "946870-92-4"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Signalisation de croissance",
+      "text": "L’IGF-1 LR3 est étudié pour son interaction avec le récepteur IGF-1R et les voies intracellulaires associées."
+    },
+    {
+      "title": "Métabolisme protéique",
+      "text": "Les recherches portent sur les signaux cellulaires impliqués dans la synthèse des protéines."
+    },
+    {
+      "title": "Biologie musculaire",
+      "text": "Des modèles expérimentaux examinent l’activité de l’IGF-1 sur les cellules satellites musculaires."
+    },
+    {
+      "title": "Persistance prolongée",
+      "text": "Les modifications de structure réduisent l’affinité pour les IGFBP et prolongent la demi-vie rapportée."
+    },
+    {
+      "title": "Croissance tissulaire",
+      "text": "Ce composé est utilisé dans certains travaux de recherche sur la croissance et la différenciation cellulaires."
+    },
+    {
+      "title": "Outil de recherche",
+      "text": "L’IGF-1 LR3 est notamment étudié comme facteur de croissance dans des systèmes de culture cellulaire."
+    }
+  ],
+  "mechanism": [
+    {
+      "text": "L’IGF-1 LR3 se lie au récepteur IGF-1R et peut activer les voies de signalisation PI3K/Akt/mTOR et MAPK associées à la croissance et à la synthèse protéique."
+    },
+    {
+      "text": "La substitution Arg3 et l’extension N-terminale de 13 résidus diminuent l’interaction avec les IGFBP ; la fraction libre et la durée de présence sont ainsi augmentées."
+    },
+    {
+      "text": "Les études explorent l’activation des cellules satellites musculaires, précurseurs impliqués dans la croissance et la réparation des fibres."
+    },
+    {
+      "text": "Les estimations de puissance biologique le situent autour de trois fois celle de l’IGF-1 natif à dose équivalente ; cette valeur dépend du modèle expérimental."
+    }
+  ],
+  "history": [
+    {
+      "year": "1978",
+      "title": "Découverte de l'IGF-1",
+      "text": "L’IGF-1, également appelé somatomédine C, est identifié comme l’un des médiateurs périphériques de l’action de l’hormone de croissance."
+    },
+    {
+      "year": "Années 1990",
+      "title": "Ingénierie de la forme Long R3",
+      "text": "Une forme analogue est ensuite développée en associant une arginine en position 3 à une extension de 13 acides aminés à l’extrémité N-terminale, ce qui réduit la liaison aux IGFBP."
+    },
+    {
+      "year": "Années 1990",
+      "title": "Usage en culture cellulaire",
+      "text": "Grâce à sa persistance et à son activité, le Long R3 IGF-1 trouve une application comme facteur de croissance dans des systèmes de culture cellulaire."
+    },
+    {
+      "year": "2000s+",
+      "title": "Adoption en recherche",
+      "text": "Les travaux portent notamment sur les voies anaboliques, l’activité des cellules satellites et la synthèse des protéines."
+    }
+  ],
+  "handling": [
+    {
+      "text": "Les modalités expérimentales doivent suivre un protocole institutionnel validé ; aucune méthode d’administration humaine n’est établie."
+    },
+    {
+      "text": "Le risque d’hypoglycémie constitue un point de sécurité important dans les recherches portant sur l’activité de l’IGF-1."
+    },
+    {
+      "text": "Les paramètres d’exposition et de tolérance doivent être définis par le protocole de recherche, sans extrapolation à un usage personnel."
+    },
+    {
+      "text": "Documenter les conditions expérimentales, les mesures et les observations pour assurer la traçabilité."
+    }
+  ],
+  "storage": [
+    {
+      "label": "Avant reconstitution (poudre lyophilisée)",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur (2–8 °C), à l’abri de la lumière."
+    },
+    {
+      "label": "Après reconstitution",
+      "text": "Après reconstitution, maintenir au réfrigérateur (2–8 °C) ; la période de stabilité dépend du protocole et des conditions de préparation."
+    },
+    {
+      "label": "Note",
+      "text": "Éviter la congélation de la solution reconstituée et les agitations vigoureuses."
+    }
+  ],
+  "safety": [
+    {
+      "text": "Grossesse et allaitement : données de sécurité insuffisantes ; éviter toute exposition hors cadre médical ou de recherche autorisé."
+    },
+    {
+      "text": "Les antécédents de cancer ou de maladie proliférative constituent un point de vigilance majeur en raison du rôle de l’IGF-1 dans la croissance cellulaire."
+    },
+    {
+      "text": "Diabète et troubles de la glycémie : risque potentiel d’hypoglycémie, nécessitant une évaluation médicale."
+    },
+    {
+      "text": "Ce composé expérimental n’est pas approuvé comme médicament pour un usage humain."
+    }
+  ],
+  "references": [
+    {
+      "label": "IGF-1 (Insulin-like growth factor 1) — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Insulin-like_growth_factor_1"
+    },
+    {
+      "label": "Recherche PubMed : Long R3 IGF-1",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=long+r3+igf-1"
+    },
+    {
+      "label": "IGF-1 LR3 — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/IGF-1_LR3"
+    }
+  ],
+  "timeline": [
+    {
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Les premières observations expérimentales portent sur les voies de signalisation et les réponses cellulaires ; elles ne préjugent pas d’un effet clinique."
+    },
+    {
+      "number": "02",
+      "period": "Semaines 3-4",
+      "text": "Les études peuvent examiner la synthèse protéique et les cellules musculaires dans des conditions expérimentales contrôlées."
+    },
+    {
+      "number": "03",
+      "period": "Après cycle",
+      "text": "Les périodes d’arrêt mentionnées dans certains protocoles ne constituent pas des recommandations médicales validées."
+    }
+  ],
+  "synergies": [],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "text": "Une baisse excessive de la glycémie est un risque potentiel lié à l’activité de type insulinique de l’IGF-1."
+    },
+    {
+      "text": "Des œdèmes, une rétention hydrique, des douleurs articulaires ou des sensations anormales peuvent être associés à une exposition élevée."
+    },
+    {
+      "text": "Une rougeur ou une gêne locale peut apparaître au site d’administration."
+    },
+    {
+      "text": "Une hypoglycémie importante ou un gonflement inhabituel nécessite une évaluation médicale."
+    }
+  ],
+  "extraSections": [
+    {
+      "title": "Présentation du format",
+      "level": 2,
+      "position": 1,
+      "text": "Le flacon contient 0,1 mg (100 mcg). Ce conditionnement correspond à une petite quantité de matière destinée aux travaux de recherche ; il ne constitue pas une indication d’utilisation chez l’humain."
+    }
+  ],
+  "sourceInfo": {
+    "id": 26,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/igf-1lr3-0-1mg",
+    "sourceSlug": "igf-1lr3-0-1mg",
+    "sourceSku": "IG",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Croissance & Performance",
+    "editorialCategory": "Performance & Vitalité",
+    "sourceBadge": null,
+    "sourceStage": null,
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 15,
+    "documentId": "rcbl1b23mgbbwwxhck8qsotb",
+    "slug": "performance-vitalite",
+    "label": "Performance & vitalité",
+    "icon": "bolt",
+    "translations": {
+      "en": {
+        "label": "Performance & vitality"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.814Z",
+    "updatedAt": "2026-11-16T17:36:16.814Z",
+    "publishedAt": "2026-11-16T17:36:16.810Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 26,
+    "cycleLabel": "4 sem. + 4 pause",
+    "cycleWeeks": 4,
+    "pauseWeeks": 4,
+    "timing": "1 injection par jour (demi-vie longue : pas de fractionnement)",
+    "halfLife": "~20 à 30 heures — nettement plus longue que l'IGF-1 natif (quelques minutes), grâce à la résistance à la liaison des protéines porteuses (IGFBP)",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n20 mcg\nUsage courant\nDosage le plus utilisé\n40 mcg\nÉlevé\nUtilisateurs expérimentés\n80 mcg\nCycle 4 sem. + 4 pause\nTiming 1 injection par jour (demi-vie longue : pas de fractionnement)\nDemi-vie ~20 à 30 heures — nettement plus longue que l'IGF-1 natif (quelques minutes), grâce à la résistance à la liaison des protéines porteuses (IGFBP)\nReconstitution\n0.1 mg\nfiole\n+\n1 ml\neau BAC\n=\n0.1\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/igf-1lr3-0-1mg#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 76,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "20 mcg",
+        "valueMin": 20,
+        "valueMax": 20,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 77,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "40 mcg",
+        "valueMin": 40,
+        "valueMax": 40,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 78,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "80 mcg",
+        "valueMin": 80,
+        "valueMax": 80,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 14,
+      "vialAmountText": "0.1 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "1 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "0.1 mg/ml",
+      "resultValue": 0.1,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=igf-1lr3-0-1mg",
+      "originalText": "0.1 mg fiole + 1 ml eau BAC = 0.1 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 42,
+        "title": "Logique d'utilisation",
+        "text": "La demi-vie longue (~20 à 30 h) permet une seule injection quotidienne. L'objectif est un signal anabolique soutenu, pas maximal : les doses usuelles en contexte de recherche communautaire se situent autour de 20 à 100 mcg/jour."
+      },
+      {
+        "id": 43,
+        "title": "Signes à surveiller",
+        "text": "- Positifs : récupération améliorée, tolérance digestive normale, glycémie stable.\n- À ajuster : signes d'hypoglycémie (sueurs, tremblements, faim intense), rétention d'eau marquée, douleurs articulaires."
+      }
+    ],
+    "extraStats": []
+  }
+}

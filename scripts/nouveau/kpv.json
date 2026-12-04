@@ -1,0 +1,806 @@
+{
+  "id": 57,
+  "documentId": "uxumsajolyrsvwiocdgak7xf",
+  "slug": "kpv",
+  "name": "KPV",
+  "description": "Tripeptide Lys-Pro-Val correspondant à l’extrémité C-terminale de l’α-MSH, étudié notamment dans le cadre des mécanismes inflammatoires.",
+  "short": null,
+  "price": 44.99,
+  "featured": false,
+  "subtitle": "Lys-Pro-Val",
+  "status": null,
+  "intro": "Le KPV correspond à trois acides aminés — lysine, proline et valine — situés à l’extrémité C-terminale de l’α-MSH, une hormone mélanotrope. Ce court fragment fait l’objet de travaux expérimentaux consacrés à la signalisation inflammatoire et à certains processus de réparation tissulaire. Produit réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [
+        {
+          "label": "Structure",
+          "value": "Tripeptide composed of three amino acids"
+        },
+        {
+          "label": "Sequence",
+          "value": "Lys-Pro-Val (lysine–proline–valine)"
+        },
+        {
+          "label": "Research areas",
+          "value": "Inflammatory signalling, intestinal mucosa, epithelial barriers and immune modulation"
+        },
+        {
+          "label": "Evidence level",
+          "value": "Evidence is mainly preclinical; human clinical data remain insufficient"
+        }
+      ],
+      "intro": "KPV consists of three amino acids—lysine, proline and valine—located at the C-terminal end of α-MSH, a melanotropic hormone. This short peptide fragment is the subject of experimental research into inflammatory signalling and selected tissue-repair processes. For laboratory research only.",
+      "dosage": {
+        "notes": [],
+        "timing": "In the morning on an empty stomach – ideal for an anti-inflammatory effect throughout the day",
+        "halfLife": "The plasma half-life is estimated to be approximately 2–4 hours (longer than that of native α-MSH, ~10 minutes); the anti-inflammatory cascade continues for 12–24 hours after clearance.",
+        "cycleLabel": "12 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "10 mg vial + 2 ml BAC water = 5 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "- Start with the lowest effective dose, adjusted according to the individual’s response.\n- Anti-inflammatory treatment: 250 to 500 mcg per day, for 8 to 12 weeks.\n- Tissue repair: 500 mcg per day, for 8 to 16 weeks.\n- Gut or skin support: 250 to 500 mcg per day, for 4 to 12 weeks.\n- Recommended cycle: 8 to 12 weeks’ use followed by a 2 to 4-week break.",
+            "title": "The rationale behind research protocols"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Avoid exposure in the event of known hypersensitivity to KPV or any excipient."
+        },
+        {
+          "text": "Available human data are insufficient to establish safety during pregnancy or breastfeeding."
+        },
+        {
+          "text": "Particular caution is warranted in the context of autoimmune disease or treatment that alters immune responses."
+        },
+        {
+          "text": "This unapproved compound is for research only; it is not a substitute for medical management of IBD or any other inflammatory condition."
+        }
+      ],
+      "stacks": [
+        {
+          "text": "Two-stage skin regeneration: GHK-Cu remodels collagen whilst KPV soothes skin inflammation.\nGHK-Cu: Collagen, firmness, wound healing, radiance; KPV: Skin anti-inflammatory — soothes redness and irritation\nWhy it works: GHK-Cu stimulates collagen remodelling and skin repair whilst KPV calms inflammation: this combination aims to achieve clearer, firmer and soothed skin. Two distinct molecules, with no overlap.\nCycle GHK-Cu to manage copper levels (~4 weeks on / 4 weeks off).\nTopical GHK-Cu can be used as a complement to the injectable form.",
+          "title": "Skin, radiance & anti-ageing"
+        }
+      ],
+      "history": [
+        {
+          "text": "Research by Catania, Lipton and colleagues helped document the effects of α-MSH on fever and inflammation in addition to its role in pigmentation.",
+          "title": "α-MSH and inflammation"
+        },
+        {
+          "text": "Hiltz and Lipton investigated the Lys-Pro-Val tripeptide, associated with α-MSH anti-inflammatory activity without reproducing its pigmentary effect.",
+          "title": "Research on the KPV fragment"
+        },
+        {
+          "text": "Preclinical studies have examined KPV interactions with the NF-κB pathway in different inflammation models.",
+          "title": "NF-κB pathway"
+        },
+        {
+          "text": "Work by Dalmasso, Merlin and colleagues investigated KPV uptake through the PepT1 transporter and its effects in intestinal models.",
+          "title": "Intestinal transport"
+        },
+        {
+          "text": "KPV remains a subject of preclinical investigation, particularly in digestive and skin inflammation models; no KPV-based medicine is approved.",
+          "title": "Ongoing research"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the lyophilised powder refrigerated at 2–8 °C and protected from light.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Keep refrigerated at 2–8 °C and away from light; follow the documented storage period.",
+          "label": "After reconstitution"
+        },
+        {
+          "text": "Avoid repeated freeze–thaw cycles and apply sterile handling procedures.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "All handling should follow laboratory procedures and the manufacturer’s instructions."
+        },
+        {
+          "text": "Maintain consistent sample-handling practices and accurate sample traceability."
+        },
+        {
+          "text": "Experimental conditions should be based on scientific documentation and not extrapolated to personal use."
+        },
+        {
+          "text": "Reduce contamination risk by using suitable equipment and appropriate working conditions."
+        },
+        {
+          "text": "Dietary or lifestyle measures do not constitute validated protocols for this compound."
+        },
+        {
+          "text": "Study duration and conditions depend on the selected experimental model."
+        }
+      ],
+      "subtitle": "Lys-Pro-Val",
+      "timeline": [
+        {
+          "text": "Initial observations come from experimental models examining inflammatory markers; they do not establish a clinical onset of effect.",
+          "period": "1 to 2 weeks"
+        },
+        {
+          "text": "Research continues to examine inflammatory signalling and selected tissue-repair parameters.",
+          "period": "With consistency"
+        },
+        {
+          "text": "Preclinical studies include assessments of intestinal barriers and tissue responses in different models.",
+          "period": "8- to 12-week course of treatment"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "KPV (Lys-Pro-Val)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "342.43 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Cytokine modulation: experimental studies assess how KPV may influence several pro-inflammatory mediators, including TNF-α, IL-6, IL-1β and IFN-γ."
+        },
+        {
+          "text": "Cell protection: preclinical work investigates its interactions with mechanisms associated with oxidative stress and inflammatory responses."
+        },
+        {
+          "text": "Tissue repair: its possible role in fibroblast activity and collagen-related processes is being explored experimentally."
+        },
+        {
+          "text": "Epithelial barriers: models investigate potential effects on skin and intestinal barrier integrity and tight-junction function."
+        },
+        {
+          "text": "Immune response: KPV is being studied for its potential to modulate selected immune signals involved in inflammation."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Speeds up the repair of tissues, tendons and the gut. View details & add →"
+        },
+        {
+          "text": "Promotes cell regeneration and wound healing. View product details & add to basket →"
+        },
+        {
+          "text": "Supports collagen synthesis and wound healing."
+        },
+        {
+          "text": "Support the immune response and cell repair."
+        },
+        {
+          "text": "Enhances the anti-inflammatory effect and promotes cellular health."
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Inflammatory signalling",
+          "text": "May help clarify the regulation of mediators involved in inflammatory responses."
+        },
+        {
+          "title": "NF-κB pathway",
+          "text": "Its potential interaction with the NF-κB pathway is investigated in several experimental inflammation models."
+        },
+        {
+          "title": "Intestinal barrier",
+          "text": "Preclinical research evaluates a possible role in maintaining mucosal integrity and the intestinal barrier."
+        },
+        {
+          "title": "Epithelial protection",
+          "text": "Its potential influence on epithelial-cell protection mechanisms is explored in skin and digestive models."
+        },
+        {
+          "title": "Immune modulation",
+          "text": "KPV is studied for its potential to modulate selected signals associated with the immune response."
+        },
+        {
+          "title": "Tissue repair",
+          "text": "Experimental work examines possible links with tissue-repair processes and cellular responses."
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "The Lys-Pro-Val tripeptide corresponding to the C-terminal end of α-MSH, investigated in research on inflammatory mechanisms.",
+      "sideEffects": [
+        {
+          "text": "Available tolerability data remain limited and are derived mainly from experimental research."
+        },
+        {
+          "text": "Local reactions, such as redness or discomfort, may be reported depending on the application method studied."
+        },
+        {
+          "text": "Hypersensitivity reactions are possible, although they are not frequently documented."
+        },
+        {
+          "text": "The lack of human clinical data prevents a precise definition of the compound’s safety profile."
+        }
+      ],
+      "extraSections": [
+        {
+          "text": "KPV is a natural tripeptide (lysine – proline – valine) corresponding to the C-terminal sequence of α-MSH. It targets inflammatory and regenerative processes at their source.\n- Composition: Lysine (tissue repair), Proline (collagen), Valine (recovery).\n- Formula C16H30N4O4, ~342.4 Da; stable for systemic or topical use.\n- Multi-systemic action: skin, intestines, joints, muscles, immunity.\n- No hormonal effect: does not influence androgenic or thyroid receptors.\n- Acts at the root cause rather than on the symptoms.",
+          "title": "What is the KPV?"
+        },
+        {
+          "text": "- Gut health: inflammatory bowel diseases (Crohn’s, ulcerative colitis), irritable bowel syndrome, leaky gut, dysbiosis.\n- Skin health: acne, eczema/dermatitis, psoriasis, wound healing, skin regeneration.\n- Joint health: arthritis, tendinitis, joint pain, cartilage repair.\n- Immune support: modulation of inflammation, autoimmunity, recovery phase.\n- Recovery: reduction of muscle soreness, tissue repair, sustained performance.\n- Overall health: systemic anti-inflammatory effects, cellular protection, general well-being.",
+          "title": "Areas and targets for action"
+        },
+        {
+          "text": "The effects of KPV are described as being optimised by a holistic approach.\n- Consistency is more important than the exact timing: incorporate the injection into your routine.\n- An anti-inflammatory diet rich in antioxidants, omega-3s and polyphenols.\n- Optimal hydration, restful sleep (7 to 9 hours), stress management.\n- Can be used continuously or in cycles depending on needs and objectives.\n- Local reactions may occur at the injection site: alternate the areas.",
+          "title": "Optimising results"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-16T17:36:25.035Z",
+  "updatedAt": "2026-11-24T19:58:47.138Z",
+  "publishedAt": "2026-11-24T19:58:46.758Z",
+  "image": {
+    "id": 72,
+    "documentId": "atpitkatjckbjqg0eocx5pl4",
+    "name": "b04cda65-2426-4f6e-a13a-d81759384c3f.jpeg",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".jpeg",
+        "url": "/uploads/large_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3.jpeg",
+        "hash": "large_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3",
+        "mime": "image/jpeg",
+        "name": "large_b04cda65-2426-4f6e-a13a-d81759384c3f.jpeg",
+        "path": null,
+        "size": 167.16,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 167156
+      },
+      "small": {
+        "ext": ".jpeg",
+        "url": "/uploads/small_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3.jpeg",
+        "hash": "small_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3",
+        "mime": "image/jpeg",
+        "name": "small_b04cda65-2426-4f6e-a13a-d81759384c3f.jpeg",
+        "path": null,
+        "size": 59.17,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 59167
+      },
+      "medium": {
+        "ext": ".jpeg",
+        "url": "/uploads/medium_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3.jpeg",
+        "hash": "medium_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3",
+        "mime": "image/jpeg",
+        "name": "medium_b04cda65-2426-4f6e-a13a-d81759384c3f.jpeg",
+        "path": null,
+        "size": 108.97,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 108965
+      },
+      "thumbnail": {
+        "ext": ".jpeg",
+        "url": "/uploads/thumbnail_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3.jpeg",
+        "hash": "thumbnail_b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3",
+        "mime": "image/jpeg",
+        "name": "thumbnail_b04cda65-2426-4f6e-a13a-d81759384c3f.jpeg",
+        "path": null,
+        "size": 10,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 9998
+      }
+    },
+    "hash": "b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3",
+    "ext": ".jpeg",
+    "mime": "image/jpeg",
+    "size": 216.04,
+    "url": "/uploads/b04cda65_2426_4f6e_a13a_d81759384c3f_baa1c9ecc3.jpeg",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T21:20:53.861Z",
+    "updatedAt": "2026-11-16T21:20:53.861Z",
+    "publishedAt": "2026-11-16T21:20:53.862Z"
+  },
+  "facts": [
+    {
+      "label": "Structure",
+      "value": "Tripeptide composé de trois acides aminés"
+    },
+    {
+      "label": "Séquence",
+      "value": "Lys-Pro-Val (lysine–proline–valine)"
+    },
+    {
+      "label": "Domaines étudiés",
+      "value": "Signalisation inflammatoire, muqueuse intestinale, barrières épithéliales et modulation immunitaire"
+    },
+    {
+      "label": "Niveau de preuve",
+      "value": "Données principalement précliniques ; données cliniques humaines insuffisantes"
+    }
+  ],
+  "chemistry": [
+    {
+      "id": 91,
+      "label": "Séquence",
+      "value": "KPV (Lys-Pro-Val)"
+    },
+    {
+      "id": 92,
+      "label": "Formule moléculaire",
+      "value": "C16H30N4O4"
+    },
+    {
+      "id": 93,
+      "label": "Poids moléculaire",
+      "value": "342.43 g/mol"
+    },
+    {
+      "id": 94,
+      "label": "N° CAS",
+      "value": "67727-97-3"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Signalisation inflammatoire",
+      "text": "Pourrait contribuer à éclairer la régulation de médiateurs impliqués dans les réponses inflammatoires."
+    },
+    {
+      "title": "Voie NF-κB",
+      "text": "Son interaction potentielle avec la voie NF-κB est étudiée dans plusieurs modèles expérimentaux de l’inflammation."
+    },
+    {
+      "title": "Barrière intestinale",
+      "text": "Des recherches précliniques évaluent son rôle possible dans le maintien de l’intégrité de la muqueuse et de la barrière intestinale."
+    },
+    {
+      "title": "Protection épithéliale",
+      "text": "Son influence éventuelle sur les mécanismes de protection des cellules épithéliales est explorée dans des modèles cutanés et digestifs."
+    },
+    {
+      "title": "Modulation immunitaire",
+      "text": "Le KPV est étudié pour sa capacité potentielle à moduler certains signaux associés à la réponse immunitaire."
+    },
+    {
+      "title": "Réparation tissulaire",
+      "text": "Des travaux expérimentaux examinent ses liens possibles avec des processus de réparation et de réponse cellulaire."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 562,
+      "text": "Modulation des cytokines : les études expérimentales évaluent l’influence du KPV sur plusieurs médiateurs pro-inflammatoires, dont TNF-α, IL-6, IL-1β et IFN-γ."
+    },
+    {
+      "id": 563,
+      "text": "Protection cellulaire : des travaux précliniques examinent ses interactions avec les mécanismes associés au stress oxydatif et aux réponses inflammatoires."
+    },
+    {
+      "id": 564,
+      "text": "Réparation tissulaire : son éventuel rôle dans l’activité des fibroblastes et les processus liés au collagène est exploré expérimentalement."
+    },
+    {
+      "id": 565,
+      "text": "Barrières épithéliales : des modèles étudient ses effets potentiels sur l’intégrité des barrières cutanée et intestinale ainsi que sur les jonctions serrées."
+    },
+    {
+      "id": 566,
+      "text": "Réponse immunitaire : le KPV est étudié pour sa capacité potentielle à moduler certains signaux immunitaires impliqués dans l’inflammation."
+    }
+  ],
+  "history": [
+    {
+      "id": 104,
+      "year": "Années 1980",
+      "title": "α-MSH et inflammation",
+      "text": "Des travaux de Catania, Lipton et collaborateurs ont contribué à documenter les effets de l’α-MSH sur la fièvre et l’inflammation, au-delà de son rôle dans la pigmentation."
+    },
+    {
+      "id": 105,
+      "year": "1989",
+      "title": "Étude du fragment KPV",
+      "text": "Hiltz et Lipton ont étudié le tripeptide Lys-Pro-Val, associé à l’activité anti-inflammatoire de l’α-MSH sans reproduire son effet pigmentaire."
+    },
+    {
+      "id": 106,
+      "year": "Années 1990-2000",
+      "title": "Piste NF-κB",
+      "text": "Des études précliniques ont examiné l’interaction du KPV avec la voie NF-κB dans différents modèles d’inflammation."
+    },
+    {
+      "id": 107,
+      "year": "2008",
+      "title": "Transport intestinal",
+      "text": "Les travaux de Dalmasso, Merlin et leurs collègues ont étudié l’absorption du KPV par le transporteur PepT1 et ses effets dans des modèles intestinaux."
+    },
+    {
+      "id": 108,
+      "year": "Années 2010-2020",
+      "title": "Recherche en cours",
+      "text": "Le KPV reste un objet de recherche préclinique, notamment dans les modèles inflammatoires digestifs et cutanés ; aucun médicament à base de KPV n’est approuvé."
+    }
+  ],
+  "handling": [
+    {
+      "id": 567,
+      "text": "Les manipulations doivent suivre les procédures de laboratoire et les indications du fabricant."
+    },
+    {
+      "id": 568,
+      "text": "Privilégier une organisation constante des manipulations et une traçabilité précise des échantillons."
+    },
+    {
+      "id": 569,
+      "text": "Les conditions expérimentales doivent être définies à partir de la documentation scientifique et non extrapolées à un usage personnel."
+    },
+    {
+      "id": 570,
+      "text": "Limiter les contaminations en utilisant du matériel adapté et des conditions de travail appropriées."
+    },
+    {
+      "id": 571,
+      "text": "Les paramètres alimentaires ou de mode de vie ne constituent pas des protocoles validés pour ce composé."
+    },
+    {
+      "id": 572,
+      "text": "Les durées et conditions d’étude dépendent du modèle expérimental retenu."
+    }
+  ],
+  "storage": [
+    {
+      "id": 83,
+      "label": "Avant reconstitution",
+      "text": "Conserver la poudre lyophilisée au réfrigérateur, entre 2 et 8 °C, à l’abri de la lumière."
+    },
+    {
+      "id": 84,
+      "label": "Après reconstitution",
+      "text": "Maintenir au réfrigérateur, entre 2 et 8 °C, à l’abri de la lumière ; respecter la durée de conservation documentée."
+    },
+    {
+      "id": 85,
+      "label": "Note",
+      "text": "Éviter les cycles répétés de congélation et de décongélation et appliquer les règles de manipulation stérile."
+    }
+  ],
+  "safety": [
+    {
+      "id": 573,
+      "text": "Éviter toute exposition en cas d’hypersensibilité connue au KPV ou à l’un des excipients."
+    },
+    {
+      "id": 574,
+      "text": "Les données disponibles chez l’être humain sont insuffisantes pour établir la sécurité pendant la grossesse ou l’allaitement."
+    },
+    {
+      "id": 575,
+      "text": "Une prudence particulière s’impose dans les contextes de maladie auto-immune ou de traitement qui modifie la réponse immunitaire."
+    },
+    {
+      "id": 576,
+      "text": "Composé non approuvé et réservé à la recherche ; il ne remplace pas la prise en charge médicale d’une MICI ou de toute autre affection inflammatoire."
+    }
+  ],
+  "references": [
+    {
+      "id": 78,
+      "label": "Recherche PubMed : KPV alpha-MSH anti-inflammatory",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=KPV+alpha-MSH+anti-inflammatory"
+    },
+    {
+      "id": 79,
+      "label": "Recherche PubMed : KPV PepT1 intestinal inflammation",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=KPV+PepT1+intestinal+inflammation"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 101,
+      "number": "01",
+      "period": "1 à 2 semaines",
+      "text": "Les premières observations sont issues de modèles expérimentaux portant sur les marqueurs de l’inflammation ; elles ne définissent pas un délai d’effet clinique."
+    },
+    {
+      "id": 102,
+      "number": "02",
+      "period": "Avec la régularité",
+      "text": "Les travaux poursuivent l’étude de la signalisation inflammatoire et de certains paramètres de réparation tissulaire."
+    },
+    {
+      "id": 103,
+      "number": "03",
+      "period": "Cure de 8 à 12 semaines",
+      "text": "Les recherches précliniques évaluent notamment les barrières intestinales et la réponse des tissus dans différents modèles."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 248,
+      "title": "BPC-157",
+      "text": "Accélère la réparation des tissus, des tendons et de l'intestin. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 249,
+      "title": "TB-500",
+      "text": "Favorise la régénération cellulaire et la réparation des blessures. Voir la fiche & ajouter →"
+    },
+    {
+      "id": 250,
+      "title": "Collagène / Vitamine C",
+      "text": "Soutient la synthèse de collagène et la cicatrisation."
+    },
+    {
+      "id": 251,
+      "title": "Zinc / Magnésium",
+      "text": "Soutiennent la réponse immunitaire et la réparation cellulaire."
+    },
+    {
+      "id": 252,
+      "title": "Oméga-3",
+      "text": "Renforce l'effet anti-inflammatoire et la santé cellulaire."
+    }
+  ],
+  "stacks": [
+    {
+      "id": 253,
+      "title": "Peau, éclat & anti-âge",
+      "text": "Régénération cutanée en deux temps : le GHK-Cu remodèle le collagène pendant que le KPV apaise l'inflammation de la peau.\nGHK-Cu Collagène, fermeté, cicatrisation, éclat KPV Anti-inflammatoire cutané — apaise rougeurs et irritations\nPourquoi ça marche Le GHK-Cu stimule le remodelage du collagène et la réparation cutanée tandis que le KPV calme l'inflammation : l'association vise une peau plus nette, ferme et apaisée. Deux molécules distinctes, sans recouvrement.\nCycler le GHK-Cu pour gérer la charge en cuivre (~4 sem on / 4 sem off).\nGHK-Cu topique possible en complément de l'injectable."
+    }
+  ],
+  "sideEffects": [
+    {
+      "id": 577,
+      "text": "Les données de tolérance disponibles restent limitées et proviennent principalement de travaux expérimentaux."
+    },
+    {
+      "id": 578,
+      "text": "Des réactions locales, telles qu’une rougeur ou une gêne, peuvent être rapportées selon le mode d’application étudié."
+    },
+    {
+      "id": 579,
+      "text": "Des réactions d’hypersensibilité sont possibles, même si elles ne sont pas fréquemment documentées."
+    },
+    {
+      "id": 580,
+      "text": "Le manque de données cliniques humaines ne permet pas de définir précisément le profil de sécurité du composé."
+    }
+  ],
+  "extraSections": [
+    {
+      "id": 50,
+      "title": "Qu'est-ce que le KPV ?",
+      "level": 2,
+      "position": 1,
+      "text": "KPV est un tripeptide naturel (Lysine – Proline – Valine) correspondant à la séquence C-terminale de l'α-MSH. Il cible les processus inflammatoires et régénératifs à la source.\n- Composition : Lysine (réparation tissulaire), Proline (collagène), Valine (récupération).\n- Formule C16H30N4O4, ~342,4 Da ; stable en usage systémique ou local.\n- Action multi-systémique : peau, intestins, articulations, muscles, immunité.\n- Sans effet hormonal : n'influence pas les récepteurs androgéniques ou thyroïdiens.\n- Agit à la racine plutôt que sur les symptômes."
+    },
+    {
+      "id": 51,
+      "title": "Domaines et cibles d'action",
+      "level": 2,
+      "position": 2,
+      "text": "- Santé intestinale : maladies inflammatoires (Crohn, RCH), intestin irritable, perméabilité, dysbiose.\n- Santé de la peau : acné, eczéma / dermatite, psoriasis, cicatrisation, régénération cutanée.\n- Santé articulaire : arthrite, tendinite, douleurs articulaires, réparation du cartilage.\n- Soutien immunitaire : modulation de l'inflammation, auto-immunité, phase de récupération.\n- Récupération : réduction des courbatures, réparation des tissus, performance durable.\n- Santé globale : anti-inflammatoire systémique, protection cellulaire, bien-être général."
+    },
+    {
+      "id": 52,
+      "title": "Optimiser les résultats",
+      "level": 2,
+      "position": 3,
+      "text": "Les effets du KPV sont décrits comme optimisés par une approche globale.\n- La cohérence prime sur le moment exact : intégrer l'injection à la routine.\n- Alimentation anti-inflammatoire riche en antioxydants, oméga-3 et polyphénols.\n- Hydratation optimale, sommeil réparateur (7 à 9 h), gestion du stress.\n- Peut être utilisé en continu ou par cycles selon les besoins et objectifs.\n- Réactions locales possibles au site d'injection : alterner les zones."
+    }
+  ],
+  "sourceInfo": {
+    "id": 27,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/kpv",
+    "sourceSlug": "kpv",
+    "sourceSku": "KPV10",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Réparation & Régénération",
+    "editorialCategory": "Anti-inflammatoire & Immunité",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": true,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 16,
+    "documentId": "caz3586t3yc9ohfjb8rkkmlo",
+    "slug": "anti-inflammatoire-immunite",
+    "label": "Anti-inflammatoire & immunité",
+    "icon": "shield",
+    "translations": {
+      "en": {
+        "label": "Anti-inflammatory & immunity"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.826Z",
+    "updatedAt": "2026-11-16T17:36:16.826Z",
+    "publishedAt": "2026-11-16T17:36:16.820Z",
+    "parent": null
+  },
+  "variants": [
+    {
+      "id": 46,
+      "label": "10 mg",
+      "price": 44.99,
+      "image": {
+        "id": 139,
+        "documentId": "ffph7bvq9yvr6dz3a49ii5zs",
+        "name": "WhatsApp Image 2026-11-11 at 17.01.58.jpeg",
+        "alternativeText": null,
+        "caption": null,
+        "focalPoint": null,
+        "width": 1254,
+        "height": 1254,
+        "formats": {
+          "large": {
+            "ext": ".jpeg",
+            "url": "/uploads/large_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f.jpeg",
+            "hash": "large_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f",
+            "mime": "image/jpeg",
+            "name": "large_WhatsApp Image 2026-11-11 at 17.01.58.jpeg",
+            "path": null,
+            "size": 167.16,
+            "width": 1000,
+            "height": 1000,
+            "sizeInBytes": 167156
+          },
+          "small": {
+            "ext": ".jpeg",
+            "url": "/uploads/small_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f.jpeg",
+            "hash": "small_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f",
+            "mime": "image/jpeg",
+            "name": "small_WhatsApp Image 2026-11-11 at 17.01.58.jpeg",
+            "path": null,
+            "size": 59.17,
+            "width": 500,
+            "height": 500,
+            "sizeInBytes": 59167
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "/uploads/medium_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f.jpeg",
+            "hash": "medium_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f",
+            "mime": "image/jpeg",
+            "name": "medium_WhatsApp Image 2026-11-11 at 17.01.58.jpeg",
+            "path": null,
+            "size": 108.97,
+            "width": 750,
+            "height": 750,
+            "sizeInBytes": 108965
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "/uploads/thumbnail_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f.jpeg",
+            "hash": "thumbnail_Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f",
+            "mime": "image/jpeg",
+            "name": "thumbnail_WhatsApp Image 2026-11-11 at 17.01.58.jpeg",
+            "path": null,
+            "size": 10,
+            "width": 156,
+            "height": 156,
+            "sizeInBytes": 9998
+          }
+        },
+        "hash": "Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 216.04,
+        "url": "/uploads/Whats_App_Image_2026_11_11_at_17_01_58_8316c6f97f.jpeg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-18T13:07:41.914Z",
+        "updatedAt": "2026-11-18T13:07:41.914Z",
+        "publishedAt": "2026-11-18T13:07:41.914Z"
+      }
+    }
+  ],
+  "dosage": {
+    "id": 27,
+    "cycleLabel": "12 sem. + 4 pause",
+    "cycleWeeks": 12,
+    "pauseWeeks": 4,
+    "timing": "Matin à jeun, idéal pour un effet anti-inflammatoire tout au long de la journée",
+    "halfLife": "Demi-vie plasmatique estimée à environ 2-4 h (plus longue que l'α-MSH native, ~10 min) ; la cascade anti-inflammatoire se prolonge 12-24 h après la clairance.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n250 mcg\nUsage courant\nDosage le plus utilisé\n250–500 mcg\nÉlevé\nUtilisateurs expérimentés\n500 mcg\nCycle 12 sem. + 4 pause\nTiming Matin à jeun, idéal pour un effet anti-inflammatoire tout au long de la journée\nDemi-vie Demi-vie plasmatique estimée à environ 2-4 h (plus longue que l'α-MSH native, ~10 min) ; la cascade anti-inflammatoire se prolonge 12-24 h après la clairance.\nReconstitution\n10 mg\nfiole\n+\n2 ml\neau BAC\n=\n5\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/kpv#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 79,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "250 mcg",
+        "valueMin": 250,
+        "valueMax": 250,
+        "unit": "mcg",
+        "position": 1
+      },
+      {
+        "id": 80,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "250–500 mcg",
+        "valueMin": 250,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 2
+      },
+      {
+        "id": 81,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "500 mcg",
+        "valueMin": 500,
+        "valueMax": 500,
+        "unit": "mcg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 15,
+      "vialAmountText": "10 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "2 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "5 mg/ml",
+      "resultValue": 5,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=kpv",
+      "originalText": "10 mg fiole + 2 ml eau BAC = 5 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 44,
+        "title": "Logique des protocoles de recherche",
+        "text": "- Débuter à la dose la plus basse efficace, ajustée selon la réponse individuelle.\n- Objectif anti-inflammatoire : 250 à 500 mcg par jour, cure de 8 à 12 semaines.\n- Réparation tissulaire : 500 mcg par jour, cure de 8 à 16 semaines.\n- Soutien intestinal ou peau : 250 à 500 mcg par jour, cure de 4 à 12 semaines.\n- Cycle décrit : 8 à 12 semaines d'utilisation puis 2 à 4 semaines de pause."
+      }
+    ],
+    "extraStats": []
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "id": 48,
+  "documentId": "earm7l8jkda3hrch59hto6h2",
+  "slug": "glutathion",
+  "name": "Glutathion (GSH)",
+  "description": "Tripeptide présent dans toutes les cellules, souvent cité comme antioxydant endogène majeur et étudié pour l'équilibre redox.",
+  "short": null,
+  "price": 50,
+  "featured": false,
+  "subtitle": "Tripeptide antioxydant (GSH)",
+  "status": null,
+  "intro": "Le glutathion associe trois acides aminés : glutamate, cystéine et glycine. Toutes les cellules en produisent, et on le range parmi les principaux antioxydants de l'organisme. La recherche l'examine pour son rôle face au stress oxydatif, dans les mécanismes de détoxification du foie et dans le maintien de l'équilibre redox à l'intérieur de la cellule. Réservé à la recherche en laboratoire.Le glutathion associe trois acides aminés : glutamate, cystéine et glycine. Toutes les cellules en produisent, et on le range parmi les principaux antioxydants de l'organisme. La recherche l'examine pour son rôle face au stress oxydatif, dans les mécanismes de détoxification du foie et dans le maintien de l'équilibre redox à l'intérieur de la cellule. Réservé à la recherche en laboratoire.",
+  "purityNote": "La pureté (HPLC) évalue la proportion de peptide cible par rapport aux impuretés présentes dans l’échantillon. Elle doit être distinguée de la teneur réelle en peptide : la masse totale du flacon peut également inclure des sels et contre-ions (acétate, TFA). Cette distinction est essentielle pour interpréter correctement le dosage indiqué et déterminer la concentration réelle après reconstitution.",
+  "translations": {
+    "en": {
+      "facts": [],
+      "intro": "Glutathione (GSH) is a tripeptide composed of glutamate, cysteine and glycine, and is regarded as the body’s primary naturally occurring antioxidant. Found in all cells, it plays a role in defending against oxidative stress, in liver detoxification and in maintaining intracellular redox balance.",
+      "dosage": {
+        "notes": [],
+        "timing": "On an empty stomach in the morning (twice a week)",
+        "halfLife": "Injected glutathione has a very short plasma half-life (approximately 10–15 minutes when administered intravenously in humans); its effect is based on maintaining the antioxidant network rather than on its prolonged presence.",
+        "cycleLabel": "8 weeks + 4 weeks’ break",
+        "disclaimer": "Information taken from the cited source: figures published for information purposes only; not medically validated. These are neither recommendations nor treatment instructions.",
+        "extraStats": [],
+        "reconstitution": {
+          "vialLabel": "vial",
+          "diluentLabel": "BAC water",
+          "originalText": "600 mg vial + 3 ml water BAC = 200 mg/ml"
+        },
+        "relatedSections": [
+          {
+            "text": "Glutathione is present in virtually all cells and acts as a major intracellular antioxidant. Its level partly reflects the body’s oxidative status and tends to decrease with age, stress and certain types of exposure.",
+            "title": "Physiological role"
+          },
+          {
+            "text": "- GSH (reduced) → GSSG (oxidised) during the neutralisation of free radicals.\n- GSSG → GSH via NADPH-dependent glutathione reductase.\n- Works closely with vitamin C, vitamin E and NAC to maintain antioxidant capacity.",
+            "title": "Redox cycle and regeneration"
+          },
+          {
+            "text": "- Positive aspects: overall comfort, a more radiant complexion, good local tolerance.\n- Areas for improvement: reactions at the injection site, digestive discomfort, skin rash.",
+            "title": "Signs to look out for"
+          },
+          {
+            "text": "Glutathione forms part of an overall healthy lifestyle (sleep, diet, reducing exposure to oxidative stress) rather than being a stand-alone solution. This is for information purposes only; it is not a substitute for medical advice.",
+            "title": "Golden Rule"
+          }
+        ],
+        "titrationPhases": [],
+        "referenceDosages": [
+          {
+            "level": "Beginner",
+            "description": "Assessing tolerance"
+          },
+          {
+            "level": "Common usage",
+            "description": "Most commonly used dosage"
+          },
+          {
+            "level": "High",
+            "description": "Experienced users"
+          }
+        ]
+      },
+      "safety": [
+        {
+          "text": "Known hypersensitivity to reduced glutathione or to any of the excipients."
+        },
+        {
+          "text": "Pregnancy and breastfeeding (safety not established)."
+        },
+        {
+          "text": "Severe liver or kidney impairment: safety not established; medical supervision required."
+        },
+        {
+          "text": "Asthma: rare cases of bronchospasm have been reported; caution is advised."
+        },
+        {
+          "text": "Skin lightening with prolonged use: there is little evidence regarding long-term safety."
+        }
+      ],
+      "stacks": [],
+      "history": [
+        {
+          "text": "The French chemist de Rey-Pailhade identified a reactive sulphur-containing substance in yeast, which he named philothion.",
+          "title": "The discovery of ‘philothion’"
+        },
+        {
+          "text": "Frederick Gowland Hopkins isolated the compound from tissue, renamed it glutathione and initially misidentified it as a dipeptide.",
+          "title": "Hopkins’ isolation"
+        },
+        {
+          "text": "Hopkins re-examined the molecule and confirmed that it is a tripeptide consisting of glutamate, cysteine and glycine.",
+          "title": "Tripeptide structure determined"
+        },
+        {
+          "text": "Harington and Mead carried out the total synthesis of glutathione, definitively confirming its structure.",
+          "title": "First chemical synthesis"
+        }
+      ],
+      "storage": [
+        {
+          "text": "Store the freeze-dried powder in the fridge (2–8 °C), protected from light and air.",
+          "label": "Before reconstitution"
+        },
+        {
+          "text": "Store in the fridge (2–8 °C), away from light; use within a short period (reduced glutathione oxidises easily).",
+          "label": "After reconstruction"
+        },
+        {
+          "text": "Avoid heat, light and freeze-thaw cycles; discard any solution that has turned yellow or become cloudy.",
+          "label": "Note"
+        }
+      ],
+      "handling": [
+        {
+          "text": "Combine with precursors (N-acetylcysteine) that provide cysteine, the limiting amino acid in GSH synthesis."
+        },
+        {
+          "text": "Vitamin C helps to maintain glutathione in its reduced (active) form."
+        },
+        {
+          "text": "A diet rich in sulphur (cruciferous vegetables, garlic, eggs) supports the body’s own production."
+        },
+        {
+          "text": "Minimise factors that deplete glutathione: alcohol, tobacco and chronic oxidative stress."
+        },
+        {
+          "text": "Sleep and regular physical activity help to maintain the antioxidant defence system."
+        },
+        {
+          "text": "Keep a diary: how you feel, sleep, energy levels, skin condition."
+        }
+      ],
+      "subtitle": "Antioxidant tripeptide (GSH)",
+      "timeline": [
+        {
+          "text": "Initial phase: support for antioxidant capacity; subjective effects vary from person to person.",
+          "period": "Weeks 1–2"
+        },
+        {
+          "text": "Stabilisation: some users report a more radiant complexion and a feeling of increased energy or improved recovery.",
+          "period": "Weeks 3–6"
+        },
+        {
+          "text": "Maintenance: gradual effects on general well-being; the benefits depend on one’s baseline oxidative status and lifestyle.",
+          "period": "Weeks 6+"
+        }
+      ],
+      "chemistry": [
+        {
+          "label": "Sequence",
+          "value": "γ-Glu-Cys-Gly (γ-isopeptide bond)"
+        },
+        {
+          "label": "Molecular formula"
+        },
+        {
+          "label": "Molecular weight",
+          "value": "307.32 g/mol"
+        },
+        {
+          "label": "CAS No."
+        }
+      ],
+      "mechanism": [
+        {
+          "text": "Reduced glutathione (GSH) donates an electron to neutralise free radicals and is converted into oxidised glutathione (GSSG)."
+        },
+        {
+          "text": "Glutathione peroxidase uses GSH to detoxify hydrogen peroxide and lipid hydroperoxides."
+        },
+        {
+          "text": "Cofactor for glutathione-S-transferases: conjugation of xenobiotics and toxins to facilitate their elimination (phase II metabolism in the liver)."
+        },
+        {
+          "text": "Regeneration of GSSG to GSH by NADPH-dependent glutathione reductase; recycling is facilitated by the cellular redox cycle."
+        },
+        {
+          "text": "It regenerates and is regenerated by other antioxidants (vitamin C, vitamin E) within the antioxidant network."
+        }
+      ],
+      "synergies": [
+        {
+          "text": "Provides cysteine, a rate-limiting amino acid, and promotes the endogenous synthesis of glutathione."
+        },
+        {
+          "text": "Helps to regenerate glutathione in its reduced form and strengthens the antioxidant defence system."
+        },
+        {
+          "text": "An antioxidant that plays a role in the recycling of glutathione and other antioxidants."
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Neutralises free radicals and reactive oxygen species, protecting cells from oxidative stress.",
+          "title": "Antioxidant defence"
+        },
+        {
+          "text": "Supports hepatic conjugation and the elimination of certain toxins and metabolites.",
+          "title": "Liver detoxification"
+        },
+        {
+          "text": "Helps maintain the reduced/oxidised glutathione ratio, which is essential for cellular homeostasis.",
+          "title": "Redox balance"
+        },
+        {
+          "text": "It is often associated with a more even and radiant complexion, due to its effect on oxidative stress.",
+          "title": "Skin radiance"
+        }
+      ],
+      "purityNote": "Purity (HPLC) measures the absence of relevant impurities; it is distinct from the net peptide content, as salts and counter-ions (acetate, TFA) contribute to the total mass of the vial. This must be taken into account when calculating the actual concentration upon reconstitution.",
+      "description": "A tripeptide composed of glutamate, cysteine and glycine, described as an antioxidant naturally present in the body. It is associated with defence against oxidative stress and with redox balance.",
+      "sideEffects": [
+        {
+          "text": "Generally well tolerated; local reactions may occur at the injection site (redness, tenderness)."
+        },
+        {
+          "text": "Bloating or temporary digestive discomfort in some people."
+        },
+        {
+          "text": "Rare skin or allergic reactions (itching, rash)."
+        },
+        {
+          "text": "Skin lightening may occur with prolonged use; its long-term safety remains poorly documented."
+        },
+        {
+          "text": "Things to watch out for (seek medical advice if severe or persistent): a severe allergic reaction, a widespread rash, breathing difficulties."
+        }
+      ],
+      "extraSections": []
+    }
+  },
+  "createdAt": "2026-11-16T17:36:22.649Z",
+  "updatedAt": "2026-11-24T19:55:50.740Z",
+  "publishedAt": "2026-11-24T19:55:50.212Z",
+  "image": {
+    "id": 91,
+    "documentId": "axnpx8u2xrw61ipsxf3rtabf",
+    "name": "2691455B-F0AB-48AC-8272-AABA341ED2A0.png",
+    "alternativeText": null,
+    "caption": null,
+    "focalPoint": null,
+    "width": 1254,
+    "height": 1254,
+    "formats": {
+      "large": {
+        "ext": ".png",
+        "url": "/uploads/large_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e.png",
+        "hash": "large_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e",
+        "mime": "image/png",
+        "name": "large_2691455B-F0AB-48AC-8272-AABA341ED2A0.png",
+        "path": null,
+        "size": 1815.52,
+        "width": 1000,
+        "height": 1000,
+        "sizeInBytes": 1815517
+      },
+      "small": {
+        "ext": ".png",
+        "url": "/uploads/small_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e.png",
+        "hash": "small_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e",
+        "mime": "image/png",
+        "name": "small_2691455B-F0AB-48AC-8272-AABA341ED2A0.png",
+        "path": null,
+        "size": 515.78,
+        "width": 500,
+        "height": 500,
+        "sizeInBytes": 515782
+      },
+      "medium": {
+        "ext": ".png",
+        "url": "/uploads/medium_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e.png",
+        "hash": "medium_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e",
+        "mime": "image/png",
+        "name": "medium_2691455B-F0AB-48AC-8272-AABA341ED2A0.png",
+        "path": null,
+        "size": 1082.66,
+        "width": 750,
+        "height": 750,
+        "sizeInBytes": 1082663
+      },
+      "thumbnail": {
+        "ext": ".png",
+        "url": "/uploads/thumbnail_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e.png",
+        "hash": "thumbnail_2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e",
+        "mime": "image/png",
+        "name": "thumbnail_2691455B-F0AB-48AC-8272-AABA341ED2A0.png",
+        "path": null,
+        "size": 61.42,
+        "width": 156,
+        "height": 156,
+        "sizeInBytes": 61416
+      }
+    },
+    "hash": "2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e",
+    "ext": ".png",
+    "mime": "image/png",
+    "size": 634.77,
+    "url": "/uploads/2691455_B_F0_AB_48_AC_8272_AABA_341_ED_2_A0_c3974bd26e.png",
+    "previewUrl": null,
+    "provider": "local",
+    "provider_metadata": null,
+    "createdAt": "2026-11-16T22:34:02.756Z",
+    "updatedAt": "2026-11-16T22:34:02.756Z",
+    "publishedAt": "2026-11-16T22:34:02.757Z"
+  },
+  "variants": [],
+  "facts": [],
+  "chemistry": [
+    {
+      "id": 64,
+      "label": "Séquence",
+      "value": "γ-Glu-Cys-Gly (liaison isopeptidique γ)"
+    },
+    {
+      "id": 65,
+      "label": "Formule moléculaire",
+      "value": "C10H17N3O6S"
+    },
+    {
+      "id": 66,
+      "label": "Poids moléculaire",
+      "value": "307.32 g/mol"
+    },
+    {
+      "id": 67,
+      "label": "N° CAS",
+      "value": "70-18-8"
+    }
+  ],
+  "highlights": [
+    {
+      "id": 156,
+      "title": "Défense antioxydante",
+      "text": "Neutralise les radicaux libres et les espèces réactives de l'oxygène, protégeant les cellules du stress oxydatif."
+    },
+    {
+      "id": 157,
+      "title": "Détoxification hépatique",
+      "text": "Soutient la conjugaison hépatique et l'élimination de certaines toxines et métabolites."
+    },
+    {
+      "id": 158,
+      "title": "Équilibre redox",
+      "text": "Contribue au maintien du rapport glutathion réduit/oxydé, central pour l'homéostasie cellulaire."
+    },
+    {
+      "id": 159,
+      "title": "Éclat cutané",
+      "text": "Souvent associé à un teint plus uniforme et lumineux, en lien avec son activité sur le stress oxydatif."
+    }
+  ],
+  "mechanism": [
+    {
+      "id": 367,
+      "text": "Le glutathion réduit (GSH) cède un électron pour neutraliser les radicaux libres et se transforme en glutathion oxydé (GSSG)."
+    },
+    {
+      "id": 368,
+      "text": "La glutathion peroxydase utilise le GSH pour détoxifier le peroxyde d'hydrogène et les hydroperoxydes lipidiques."
+    },
+    {
+      "id": 369,
+      "text": "Cofacteur des glutathion-S-transférases : conjugaison des xénobiotiques et toxines pour faciliter leur élimination (phase II hépatique)."
+    },
+    {
+      "id": 370,
+      "text": "Régénération du GSSG en GSH par la glutathion réductase, dépendante du NADPH ; recyclage assuré par le cycle redox cellulaire."
+    },
+    {
+      "id": 371,
+      "text": "Régénère et est régénéré par d'autres antioxydants (vitamine C, vitamine E) au sein du réseau antioxydant."
+    }
+  ],
+  "history": [
+    {
+      "id": 71,
+      "year": "1888",
+      "title": "Découverte de la « philothion »",
+      "text": "Le chimiste français de Rey-Pailhade identifie dans la levure une substance soufrée réactive qu'il nomme philothion."
+    },
+    {
+      "id": 72,
+      "year": "1921",
+      "title": "Isolement par Hopkins",
+      "text": "Frederick Gowland Hopkins extrait le composé des tissus, le renomme glutathion et le décrit d'abord à tort comme un dipeptide."
+    },
+    {
+      "id": 73,
+      "year": "1929",
+      "title": "Structure tripeptidique établie",
+      "text": "Hopkins réexamine la molécule et confirme qu'il s'agit d'un tripeptide de glutamate, cystéine et glycine."
+    },
+    {
+      "id": 74,
+      "year": "1935",
+      "title": "Première synthèse chimique",
+      "text": "Harington et Mead réalisent la synthèse totale du glutathion, confirmant définitivement sa structure."
+    }
+  ],
+  "handling": [
+    {
+      "id": 372,
+      "text": "Associer à des précurseurs (N-acétylcystéine) qui apportent la cystéine, acide aminé limitant de la synthèse du GSH."
+    },
+    {
+      "id": 373,
+      "text": "La vitamine C aide à maintenir le glutathion sous sa forme réduite (active)."
+    },
+    {
+      "id": 374,
+      "text": "Une alimentation riche en soufre (crucifères, ail, œufs) soutient la production endogène."
+    },
+    {
+      "id": 375,
+      "text": "Limiter les facteurs qui épuisent le glutathion : alcool, tabac, stress oxydatif chronique."
+    },
+    {
+      "id": 376,
+      "text": "Sommeil et activité physique régulière participent au maintien du réseau antioxydant."
+    },
+    {
+      "id": 377,
+      "text": "Tenir un journal : ressenti, sommeil, énergie, état cutané."
+    }
+  ],
+  "storage": [
+    {
+      "id": 55,
+      "label": "Avant reconstitution",
+      "text": "poudre lyophilisée au réfrigérateur (2-8 °C), à l'abri de la lumière et de l'air."
+    },
+    {
+      "id": 56,
+      "label": "Après reconstitution",
+      "text": "conserver au réfrigérateur (2-8 °C), à l'abri de la lumière ; utiliser dans un délai court (le glutathion réduit s'oxyde facilement)."
+    },
+    {
+      "id": 57,
+      "label": "Note",
+      "text": "Éviter chaleur, lumière et cycles de congélation/décongélation ; jeter toute solution jaunie ou trouble."
+    }
+  ],
+  "safety": [
+    {
+      "id": 378,
+      "text": "Hypersensibilité connue au glutathion réduit ou à un excipient."
+    },
+    {
+      "id": 379,
+      "text": "Grossesse et allaitement (sécurité non établie)."
+    },
+    {
+      "id": 380,
+      "text": "Insuffisance hépatique ou rénale sévère : sécurité non établie, surveillance médicale requise."
+    },
+    {
+      "id": 381,
+      "text": "Asthme : de rares réactions bronchospastiques ont été décrites, prudence."
+    },
+    {
+      "id": 382,
+      "text": "Éclaircissement cutané avec usage prolongé : innocuité à long terme peu documentée."
+    }
+  ],
+  "references": [
+    {
+      "id": 53,
+      "label": "Glutathion IV — pharmacocinétique (PubMed)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/1907548/"
+    },
+    {
+      "id": 54,
+      "label": "Recherche PubMed : glutathione antioxidant metabolism",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/?term=glutathione+antioxidant+metabolism"
+    },
+    {
+      "id": 55,
+      "label": "Glutathione — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Glutathione"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 61,
+      "number": "01",
+      "period": "Semaines 1-2",
+      "text": "Phase initiale : soutien de la charge antioxydante, effets subjectifs variables selon les individus."
+    },
+    {
+      "id": 62,
+      "number": "02",
+      "period": "Semaines 3-6",
+      "text": "Stabilisation : certains rapportent un teint plus lumineux et une sensation d'énergie ou de récupération améliorée."
+    },
+    {
+      "id": 63,
+      "number": "03",
+      "period": "Semaines 6+",
+      "text": "Entretien : effets progressifs sur le confort général ; l'intérêt dépend du statut oxydatif de base et de l'hygiène de vie."
+    }
+  ],
+  "synergies": [
+    {
+      "id": 160,
+      "title": "N-acétylcystéine (NAC)",
+      "text": "Fournit la cystéine, acide aminé limitant, et favorise la synthèse endogène de glutathion."
+    },
+    {
+      "id": 161,
+      "title": "Vitamine C",
+      "text": "Aide à régénérer le glutathion sous sa forme réduite et renforce le réseau antioxydant."
+    },
+    {
+      "id": 162,
+      "title": "Acide alpha-lipoïque",
+      "text": "Antioxydant qui participe au recyclage du glutathion et d'autres antioxydants."
+    }
+  ],
+  "stacks": [],
+  "sideEffects": [
+    {
+      "id": 383,
+      "text": "Généralement bien toléré ; réactions locales possibles au point d'injection (rougeur, sensibilité)."
+    },
+    {
+      "id": 384,
+      "text": "Ballonnements ou inconfort digestif transitoire chez certaines personnes."
+    },
+    {
+      "id": 385,
+      "text": "Réactions cutanées ou allergiques rares (démangeaisons, éruption)."
+    },
+    {
+      "id": 386,
+      "text": "Un éclaircissement cutané peut survenir avec un usage prolongé ; son innocuité à long terme reste peu documentée."
+    },
+    {
+      "id": 387,
+      "text": "À surveiller (consulter si sévère/persistant) : réaction allergique marquée, éruption étendue, gêne respiratoire."
+    }
+  ],
+  "extraSections": [],
+  "sourceInfo": {
+    "id": 18,
+    "sourceName": "RAL Pep",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/glutathione",
+    "sourceSlug": "glutathione",
+    "sourceSku": "GTT600",
+    "scrapedAt": "2026-10-31T13:04:31.255Z",
+    "shopCategory": "Longévité & Santé cellulaire",
+    "editorialCategory": "Longévité & Énergie",
+    "sourceBadge": null,
+    "sourceStage": "Recherche",
+    "bestsellerCandidate": false,
+    "sourceDisclaimer": "⚠ Produit destiné à la recherche uniquement (research use only). NON destiné à une utilisation sur l'homme ni sur l'animal. Les valeurs affichées sont indicatives et à visée informative ; chaque personne réagit différemment. Ce guide ne remplace pas un avis médical — consultez un professionnel de santé en cas de doute.",
+    "rightsNote": "Contenu issu d'une source tierce : vérifier les droits de réutilisation des textes et des images avant toute publication."
+  },
+  "category": {
+    "id": 13,
+    "documentId": "ks5mmnnwbm9av0urzfkz3g4d",
+    "slug": "longevite-energie",
+    "label": "Longévité & énergie",
+    "icon": "hourglass",
+    "translations": {
+      "en": {
+        "label": "Longevity & energy"
+      }
+    },
+    "createdAt": "2026-11-16T17:36:16.789Z",
+    "updatedAt": "2026-11-16T17:36:16.789Z",
+    "publishedAt": "2026-11-16T17:36:16.786Z",
+    "parent": null
+  },
+  "dosage": {
+    "id": 18,
+    "cycleLabel": "8 sem. + 4 pause",
+    "cycleWeeks": 8,
+    "pauseWeeks": 4,
+    "timing": "À jeun le matin (2 fois par semaine)",
+    "halfLife": "Le glutathion injecté a une demi-vie plasmatique très courte (environ 10-15 min en IV chez l'humain) ; l'effet repose sur le maintien du réseau antioxydant plutôt que sur une présence prolongée.",
+    "applicationText": null,
+    "sourceContent": "5\nDosages & protocole\nDosages de référence\nDébutant\nÉvaluer la tolérance\n300 mg\nUsage courant\nDosage le plus utilisé\n600 mg\nÉlevé\nUtilisateurs expérimentés\n1200 mg\nCycle 8 sem. + 4 pause\nTiming À jeun le matin (2 fois par semaine)\nDemi-vie Le glutathion injecté a une demi-vie plasmatique très courte (environ 10-15 min en IV chez l'humain) ; l'effet repose sur le maintien du réseau antioxydant plutôt que sur une présence prolongée.\nReconstitution\n600 mg\nfiole\n+\n3 ml\neau BAC\n=\n200\nmg/ml\nOuvrir le calculateur →",
+    "sourceUrl": "https://ral-pep.com/fr/peptides/glutathione#sec-dosing",
+    "disclaimer": "Données documentaires reprises de la source citée : repères publiés à titre informatif, non validés médicalement. Ce ne sont ni des recommandations ni des instructions de traitement.",
+    "referenceDosages": [
+      {
+        "id": 52,
+        "level": "Débutant",
+        "description": "Évaluer la tolérance",
+        "valueText": "300 mg",
+        "valueMin": 300,
+        "valueMax": 300,
+        "unit": "mg",
+        "position": 1
+      },
+      {
+        "id": 53,
+        "level": "Usage courant",
+        "description": "Dosage le plus utilisé",
+        "valueText": "600 mg",
+        "valueMin": 600,
+        "valueMax": 600,
+        "unit": "mg",
+        "position": 2
+      },
+      {
+        "id": 54,
+        "level": "Élevé",
+        "description": "Utilisateurs expérimentés",
+        "valueText": "1200 mg",
+        "valueMin": 1200,
+        "valueMax": 1200,
+        "unit": "mg",
+        "position": 3
+      }
+    ],
+    "titrationPhases": [],
+    "reconstitution": {
+      "id": 11,
+      "vialAmountText": "600 mg",
+      "vialLabel": "fiole",
+      "diluentAmountText": "3 ml",
+      "diluentLabel": "eau BAC",
+      "resultText": "200 mg/ml",
+      "resultValue": 200,
+      "resultUnit": "mg/ml",
+      "calculatorLabel": "Ouvrir le calculateur →",
+      "calculatorHref": "/fr/outils?peptide=glutathione",
+      "originalText": "600 mg fiole + 3 ml eau BAC = 200 mg/ml"
+    },
+    "notes": [],
+    "relatedSections": [
+      {
+        "id": 31,
+        "title": "Rôle physiologique",
+        "text": "Le glutathion est présent dans quasiment toutes les cellules et agit comme antioxydant intracellulaire majeur. Son niveau reflète en partie l'état oxydatif de l'organisme et tend à diminuer avec l'âge, le stress et certaines expositions."
+      },
+      {
+        "id": 32,
+        "title": "Cycle redox et régénération",
+        "text": "- GSH (réduit) → GSSG (oxydé) lors de la neutralisation des radicaux libres.\n- GSSG → GSH via la glutathion réductase, dépendante du NADPH.\n- Interaction étroite avec vitamine C, vitamine E et NAC pour maintenir la capacité antioxydante."
+      },
+      {
+        "id": 33,
+        "title": "Signes à surveiller",
+        "text": "- Positifs : confort général, teint plus lumineux, bonne tolérance locale.\n- À ajuster : réactions au point d'injection, inconfort digestif, éruption cutanée."
+      },
+      {
+        "id": 34,
+        "title": "Règle d'or",
+        "text": "Le glutathion s'inscrit dans une hygiène de vie globale (sommeil, alimentation, réduction des expositions oxydantes) plutôt que comme solution isolée. Contenu informatif ; ne remplace pas un avis médical."
+      }
+    ],
+    "extraStats": []
+  }
+}
