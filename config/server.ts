@@ -3,6 +3,11 @@ import type { Core } from '@strapi/strapi';
 const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Server => ({
   host: env('HOST', '0.0.0.0'),
   port: env.int('PORT', 1337),
+  // URL publique (HTTPS) : nécessaire derrière le proxy d'Easypanel
+  url: env('PUBLIC_URL', 'https://backoffice-peptide-house-cms.8ul9z2.easypanel.host'),
+  // Fait confiance au proxy (X-Forwarded-Proto) : sans cela, Strapi refuse d'envoyer
+  // les cookies sécurisés de session à la connexion (erreur 500 sur /api/auth/local)
+  proxy: true,
   app: {
     keys: env.array('APP_KEYS')!,
   },
