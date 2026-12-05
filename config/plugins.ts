@@ -38,6 +38,7 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Plugin =>
       },
     },
   },
+
   upload: {
     config: {
       security: {
@@ -45,24 +46,26 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Plugin =>
         deniedTypes,
       },
     },
-  },email: {
-  config: {
-    provider: "nodemailer",
-    providerOptions: {
-      host: env("SMTP_HOST"),
-      port: env.int("SMTP_PORT", 465),
-      secure: true,
-      auth: {
-        user: env("SMTP_USERNAME"),
-        pass: env("SMTP_PASSWORD"),
+  },
+
+  email: {
+    config: {
+      provider: 'nodemailer',
+      providerOptions: {
+        host: env('SMTP_HOST', 'ssl0.ovh.net'),
+        port: env.int('SMTP_PORT', 465),
+        secure: env.bool('SMTP_SECURE', true),
+        auth: {
+          user: env('SMTP_USERNAME'),
+          pass: env('SMTP_PASSWORD'),
+        },
+      },
+      settings: {
+        defaultFrom: env('SMTP_FROM', 'Peptide House <contact@peptide-house.fr>'),
+        defaultReplyTo: env('SMTP_REPLY_TO', 'contact@peptide-house.fr'),
       },
     },
-    settings: {
-      defaultFrom: env("SMTP_FROM", "Peptide House <contact@peptide-house.fr>"),
-      defaultReplyTo: env("SMTP_REPLY_TO", "contact@peptide-house.fr"),
-    },
   },
-},
 });
 
 export default config;
