@@ -43,6 +43,23 @@ const config = ({ env }) => ({
                 deniedTypes,
             },
         },
+    }, email: {
+        config: {
+            provider: "nodemailer",
+            providerOptions: {
+                host: env("SMTP_HOST"),
+                port: env.int("SMTP_PORT", 465),
+                secure: true,
+                auth: {
+                    user: env("SMTP_USERNAME"),
+                    pass: env("SMTP_PASSWORD"),
+                },
+            },
+            settings: {
+                defaultFrom: env("SMTP_FROM", "Peptide House <contact@peptide-house.fr>"),
+                defaultReplyTo: env("SMTP_REPLY_TO", "contact@peptide-house.fr"),
+            },
+        },
     },
 });
 exports.default = config;
